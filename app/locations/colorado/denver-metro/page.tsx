@@ -654,6 +654,8 @@ export default function DenverMetroPage() {
                 <Link href="/resources/home-cleanout-dumpster-rental" className="text-[12px] font-semibold text-orange hover:opacity-80 underline underline-offset-2">Home cleanout guide</Link>
                 <Link href="/resources/roofing-dumpster-rental" className="text-[12px] font-semibold text-orange hover:opacity-80 underline underline-offset-2">Roofing dumpster guide</Link>
                 <Link href="/resources/kitchen-remodel-dumpster-rental" className="text-[12px] font-semibold text-orange hover:opacity-80 underline underline-offset-2">Kitchen remodel guide</Link>
+                <Link href="/resources/10-yard-dumpster-rental-denver" className="text-[12px] font-semibold text-orange hover:opacity-80 underline underline-offset-2">Denver 10-yard guide</Link>
+                <Link href="/resources/20-yard-dumpster-rental-denver" className="text-[12px] font-semibold text-orange hover:opacity-80 underline underline-offset-2">Denver 20-yard guide</Link>
               </div>
             </div>
 

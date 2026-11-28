@@ -19,6 +19,8 @@ export interface Provider {
   verified: boolean
   listingStatus?: string
   sourceNote?: string
+  /** City page slugs where a featured (paid) partner card renders. */
+  featuredCitySlugs?: string[]
 }
 
 export const coloradoProviders: Provider[] = [
@@ -6392,6 +6394,25 @@ export const wyomingProviders: Provider[] = [
 ]
 
 export const texasProviders: Provider[] = [
+  // ─── PREFERRED PARTNERS ────────────────────────────────────────────────────
+  // Rental Growth Systems Preferred Partner Membership signed 2026-11-27.
+  // Covers directory featured placement, Houston-area city/regional page visibility,
+  // and tracked links to the partner website. Not an exclusive placement.
+  // Service areas and size below are taken from the partner's own site (nobullwaste.com).
+  {
+    id: 'tx-pp-001', slug: 'no-bull-waste-solutions', name: 'No Bull Waste Solutions',
+    state: 'Texas', primaryRegion: 'Houston Metro / Southeast Texas',
+    serviceAreas: ['Baytown', 'Pasadena', 'La Porte', 'Crosby', 'Huffman', 'Mont Belvieu', 'Anahuac', 'Winnie', 'Dayton'],
+    cities: ['Baytown', 'Mont Belvieu'], dumpsterSizes: ['20 Yard'], debrisTypes: [],
+    serviceType: 'Roll-Off Dumpster Rental', ownershipType: 'Local Independent',
+    phone: null, website: 'https://nobullwaste.com/', featured: true,
+    description:
+      'Locally owned roll-off company based in the Cove and Mont Belvieu area. Rents a 20-yard roll-off across east Harris County, Chambers County, and Liberty County.',
+    logoUrl: null, ctaLink: null, verified: true,
+    listingStatus: 'Preferred Partner',
+    sourceNote: 'Preferred Partner agreement signed 2026-11-27. Service areas from the partner website.',
+    featuredCitySlugs: ['houston-tx-dumpster-rental'],
+  },
   // ─── DALLAS-FORT WORTH / NORTH TEXAS ───────────────────────────────────────
   {
     id: 'tx-001', slug: 'junk-queen-tx', name: 'Junk Queen TX',
@@ -11579,4 +11600,13 @@ export const texasProviders: Provider[] = [
     listingStatus: 'Public Listing — Not Yet Confirmed',
     sourceNote: 'Public business listing data; not yet confirmed by provider.',
   },
+]
+
+export const allProviders: Provider[] = [
+  ...coloradoProviders,
+  ...arizonaProviders,
+  ...utahProviders,
+  ...oklahomaProviders,
+  ...wyomingProviders,
+  ...texasProviders,
 ]

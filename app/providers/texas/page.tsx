@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { texasProviders } from '@/content/providers'
+import { partnerLink } from '@/lib/partner-links'
+import { cityLocations } from '@/content/locations'
 
 export const metadata: Metadata = {
   title: 'Texas Dumpster Rental Companies',
@@ -87,10 +89,12 @@ const regions = [
 const featuredSlots = [
   {
     position: 'A',
+    region: 'Dallas-Fort Worth / North Texas',
     areas: 'Dallas–Fort Worth · Plano · Irving · Fort Worth',
   },
   {
     position: 'B',
+    region: 'Houston Metro / Southeast Texas',
     areas: 'Houston Metro · Katy · Sugar Land · The Woodlands',
   },
 ]
@@ -98,6 +102,10 @@ const featuredSlots = [
 export default function TexasProvidersPage() {
   const featured = texasProviders.filter((p) => p.featured)
   const standard = texasProviders.filter((p) => !p.featured)
+  // Placeholder slots stay visible only for regions without a featured partner.
+  const openSlots = featuredSlots.filter(
+    (slot) => !featured.some((p) => p.primaryRegion === slot.region),
+  )
 
   return (
     <>
@@ -201,84 +209,101 @@ export default function TexasProvidersPage() {
           </p>
         </div>
 
-        {featured.length > 0 ? (
-          <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5">
-            {featured.map((provider) => (
-              <article
-                key={provider.id}
-                className="bg-white border border-[#E0DEDA] border-t-[3px] border-t-orange rounded-sm p-7 flex flex-col"
-              >
-                <p className="text-[9px] font-bold uppercase tracking-[.12em] text-orange mb-4">
-                  ● Featured Partner — Texas
+        <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5">
+          {featured.map((provider) => (
+            <article
+              key={provider.id}
+              className="bg-white border border-[#E0DEDA] border-t-[3px] border-t-orange rounded-sm p-7 flex flex-col"
+            >
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <p className="text-[9px] font-bold uppercase tracking-[.12em] text-orange">
+                  ● Preferred Partner — {provider.primaryRegion?.replace(' / ', ' · ')}
                 </p>
-                <h3 className="text-[22px] font-extrabold text-charcoal tracking-tight leading-[1.2] mb-2">
-                  {provider.name}
-                </h3>
-                {provider.description && (
-                  <p className="text-[13px] text-[#566070] leading-[1.65] mb-4 flex-1">
-                    {provider.description}
+                <span className="text-[9px] font-bold uppercase tracking-[.08em] bg-[#F3F2EF] text-[#6B7280] px-[8px] py-[3px] rounded-sm border border-[#E5E3DE]">
+                  Sponsored
+                </span>
+              </div>
+              <h3 className="text-[22px] font-extrabold text-charcoal tracking-tight leading-[1.2] mb-2">
+                {provider.name}
+              </h3>
+              {provider.description && (
+                <p className="text-[13px] text-[#566070] leading-[1.65] mb-4 flex-1">
+                  {provider.description}
+                </p>
+              )}
+              <div className="space-y-2 mb-6">
+                {provider.dumpsterSizes.length > 0 && (
+                  <p className="text-[12px] text-[#566070]">
+                    <span className="font-semibold text-charcoal">Container size: </span>
+                    {provider.dumpsterSizes.join(', ')}
                   </p>
                 )}
-                <div className="space-y-2 mb-6">
-                  {provider.serviceAreas.length > 0 && (
-                    <p className="text-[12px] text-[#566070]">
-                      <span className="font-semibold text-charcoal">Service areas: </span>
-                      {provider.serviceAreas.join(', ')}
-                    </p>
-                  )}
-                </div>
+                {provider.serviceAreas.length > 0 && (
+                  <p className="text-[12px] text-[#566070]">
+                    <span className="font-semibold text-charcoal">Service areas: </span>
+                    {provider.serviceAreas.join(', ')}
+                  </p>
+                )}
+              </div>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
                 {provider.website && (
                   <a
-                    href={provider.website}
+                    href={partnerLink(provider.website, 'providers-texas')}
                     target="_blank"
-                    rel="sponsored nofollow noopener noreferrer"
-                    className="inline-block bg-orange text-black font-bold text-[12px] px-[18px] py-[9px] rounded-full hover:opacity-90 transition-opacity self-start"
+                    rel="sponsored noopener"
+                    className="inline-block bg-orange text-black font-bold text-[12px] px-[18px] py-[9px] rounded-full hover:opacity-90 transition-opacity"
                   >
                     Visit Website
                   </a>
                 )}
-              </article>
-            ))}
-          </div>
-        ) : (
-          <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5">
-            {featuredSlots.map((slot) => (
-              <div
-                key={slot.position}
-                className="bg-white border border-[#E0DEDA] border-t-[3px] border-t-orange rounded-sm p-7 flex flex-col"
-              >
-                <div className="flex items-center justify-between mb-4">
-                  <p className="text-[9px] font-bold uppercase tracking-[.12em] text-orange">
-                    ● Featured Partner — Texas
-                  </p>
-                  <span className="text-[9px] font-bold uppercase tracking-[.08em] bg-[#F3F2EF] text-[#9CA3AF] px-[8px] py-[3px] rounded-sm border border-[#E5E3DE]">
-                    Available
-                  </span>
-                </div>
-                <h3 className="text-[18px] font-extrabold text-charcoal tracking-tight leading-[1.2] mb-2">
-                  Featured Partner Slot
-                </h3>
-                <p className="text-[13px] text-[#566070] leading-[1.65] mb-5 flex-1">
-                  This position is reserved for a confirmed roll-off dumpster rental company serving{' '}
-                  {slot.areas}. Featured placement includes first-position on all matching city pages
-                  and direct contact display.
-                </p>
-                <div className="space-y-[6px] mb-6">
-                  <p className="text-[12px] text-[#9CA3AF]">
-                    <span className="font-semibold text-[#B0B8C1]">Coverage: </span>
-                    {slot.areas}
-                  </p>
-                </div>
-                <Link
-                  href="/for-rental-companies"
-                  className="inline-block bg-orange text-black font-bold text-[12px] px-[18px] py-[9px] rounded-full hover:opacity-90 transition-opacity self-start"
-                >
-                  Get Featured on Rolloff Dumpster Finder
-                </Link>
+                {provider.featuredCitySlugs?.map((slug) => (
+                  <Link
+                    key={slug}
+                    href={`/locations/${slug}`}
+                    className="text-[12px] font-semibold text-orange underline underline-offset-2 hover:no-underline"
+                  >
+                    {cityLocations.find((c) => c.slug === slug)?.cityName} dumpster rental guide
+                  </Link>
+                ))}
               </div>
-            ))}
-          </div>
-        )}
+            </article>
+          ))}
+          {openSlots.map((slot) => (
+            <div
+              key={slot.position}
+              className="bg-white border border-[#E0DEDA] border-t-[3px] border-t-orange rounded-sm p-7 flex flex-col"
+            >
+              <div className="flex items-center justify-between mb-4">
+                <p className="text-[9px] font-bold uppercase tracking-[.12em] text-orange">
+                  ● Featured Partner — Texas
+                </p>
+                <span className="text-[9px] font-bold uppercase tracking-[.08em] bg-[#F3F2EF] text-[#9CA3AF] px-[8px] py-[3px] rounded-sm border border-[#E5E3DE]">
+                  Available
+                </span>
+              </div>
+              <h3 className="text-[18px] font-extrabold text-charcoal tracking-tight leading-[1.2] mb-2">
+                Featured Partner Slot
+              </h3>
+              <p className="text-[13px] text-[#566070] leading-[1.65] mb-5 flex-1">
+                This position is reserved for a confirmed roll-off dumpster rental company serving{' '}
+                {slot.areas}. Featured placement includes first-position on all matching city pages
+                and direct contact display.
+              </p>
+              <div className="space-y-[6px] mb-6">
+                <p className="text-[12px] text-[#9CA3AF]">
+                  <span className="font-semibold text-[#B0B8C1]">Coverage: </span>
+                  {slot.areas}
+                </p>
+              </div>
+              <Link
+                href="/for-rental-companies"
+                className="inline-block bg-orange text-black font-bold text-[12px] px-[18px] py-[9px] rounded-full hover:opacity-90 transition-opacity self-start"
+              >
+                Get Featured on Rolloff Dumpster Finder
+              </Link>
+            </div>
+          ))}
+        </div>
       </section>
 
       {/* Standard listings by region — accordion */}

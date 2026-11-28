@@ -46,6 +46,8 @@ export interface CityLocation {
   longitude?: number
   youtubeVideoId?: string
   pricingPlacementNote?: string
+  /** City-specific planning guides rendered as crawlable links. External links need external: true. */
+  localGuides?: { label: string; href: string; external?: boolean }[]
 }
 
 export const cityLocations: CityLocation[] = [
@@ -273,6 +275,12 @@ export const cityLocations: CityLocation[] = [
     latitude: 39.7392,
     longitude: -104.9903,
     youtubeVideoId: 'd2G46Bdgcwo',
+    localGuides: [
+      { label: '10 yard dumpster rental in Denver', href: '/resources/10-yard-dumpster-rental-denver' },
+      { label: '20 yard dumpster rental in Denver', href: '/resources/20-yard-dumpster-rental-denver' },
+      { label: 'Denver dumpster permit rules (DOTI)', href: '/resources/denver-dumpster-permit' },
+      { label: 'Denver dumpster rental cost', href: '/resources/denver-dumpster-rental-cost' },
+    ],
   },
 
   // ─── COLORADO SPRINGS ─────────────────────────────────────
@@ -4016,7 +4024,7 @@ export const cityLocations: CityLocation[] = [
     stateAbbr: 'TX',
     metaTitle: 'Dumpster Rental in Houston, TX',
     metaDescription:
-      'Houston dumpster rental for post-flood gut-outs, roofing tear-offs, home cleanouts, and construction debris in the Greater Houston area. Get a quote.',
+      'Houston dumpster rental: sizes for flood gut-outs and roof tear-offs, what City heavy trash pickup will and will not take, and driveway placement tips.',
     primaryKeyword: 'houston dumpster rental',
     secondaryKeywords: [
       'dumpster rental houston tx',
@@ -4036,6 +4044,8 @@ export const cityLocations: CityLocation[] = [
       "Houston's Inner Loop neighborhoods have some of the most active renovation markets in Texas. The Heights has Victorian and Craftsman homes from the 1890s through the 1920s — many have been bought, gutted, and rebuilt in the past decade. Montrose, Midtown, and Timbergrove have mid-century bungalows hitting renovation age. Meyerland, Bellaire, and Spring Branch have 1950s and 1960s ranch houses turning over steadily as original owners downsize. And because Houston has no zoning law, teardowns and infill new builds happen constantly throughout established neighborhoods — no variance required.",
       'Hurricane Harvey dropped over 50 inches of rain on parts of Houston in 2017 — the highest rainfall total ever recorded from a U.S. tropical cyclone. Tens of thousands of homes were gutted and rebuilt. But Harvey was not a once-in-a-generation event here. Tropical Storm Allison in 2001, Imelda in 2019, and repeated Tax Day and Memorial Day flood events have inundated homes in Meyerland, Kashmere Gardens, and low-lying areas across the city. Post-flood gut-outs are a recurring demand driver in Houston that does not exist at the same scale anywhere else in Texas.',
       'Rolloff Dumpster Finder connects Houston customers with roll-off containers sized for the job. Houston site access varies a lot between dense Inner Loop neighborhoods and suburban master-planned communities. Get a quote based on what you are hauling and where the container needs to land.',
+      "Check City heavy trash before you rent. Houston collects heavy trash every other month, in even-numbered months, for homes on City curbside service. The limit is 8 cubic yards per set-out, which is most of a 10-yard bin. It takes furniture, carpet, mattresses, and up to 4 cubic yards of resident-generated building material. If your job is a couch, a mattress, and some carpet, wait for your month and keep the rental money.",
+      'Heavy trash stops where most rentals start. The City does not take shingles, brick, plaster, concrete, dirt, or anything a contractor tore out. A crew-led flood gut-out, a roof, or a slab job still needs a roll-off. So does anything that cannot sit at the curb until your week comes around, which in Houston can be a long wait.',
     ],
     pricingGuide: [
       {
@@ -4125,7 +4135,7 @@ export const cityLocations: CityLocation[] = [
     placementNotes: [
       'Driveway placement is the most common option in Houston. Unlike Dallas, most Houston neighborhoods have no alleys — the driveway is almost always the default landing spot.',
       'Use boards under the container to protect decorative driveways, stamped concrete, or pavers. This is particularly relevant in Heights and Montrose renovation projects where new driveways are part of the job.',
-      'Street placement in Houston requires a permit from the City of Houston Public Works department. Your rental provider can typically handle this; confirm before scheduling delivery.',
+      'Street placement puts the container in the public right-of-way. Ask the provider whether your street needs a City of Houston permit and who applies for it before you schedule delivery.',
       'The Heights and Montrose have narrow streets and active street parking. Coordinate the exact drop location with your provider before the driver arrives — there may not be room to reposition once the truck is onsite.',
       'HOAs in master-planned suburban communities — particularly in Katy, Sugar Land, and Pearland-adjacent neighborhoods — typically restrict container visibility from the street. Driveway placement is required in most cases.',
       'Post-flood gut-out sites may have compromised driveways or blocked access from storm damage. Confirm the driveway is intact and accessible before scheduling delivery on a flood-affected property.',
@@ -4166,7 +4176,12 @@ export const cityLocations: CityLocation[] = [
       {
         question: 'How much does dumpster rental cost in Houston?',
         answer:
-          'Your quote will vary by provider, delivery location, and debris type.',
+          'There is no single Houston price. A quote covers delivery, pickup, the rental period, and the included tons. Get the overage rate per ton in writing before you load. Flood debris, shingles, and concrete use up included tons fastest.',
+      },
+      {
+        question: 'Will City of Houston heavy trash pickup take my debris instead?',
+        answer:
+          'Sometimes. Heavy trash runs every other month for homes on City curbside service, with a limit of 8 cubic yards per set-out. It takes furniture, carpet, mattresses, and up to 4 cubic yards of resident-generated building material. It does not take shingles, brick, plaster, concrete, dirt, or contractor debris. Those jobs need a roll-off.',
       },
       {
         question: 'What size dumpster do I need for a Houston home cleanout?',
@@ -4191,12 +4206,12 @@ export const cityLocations: CityLocation[] = [
       {
         question: 'How quickly can I get dumpster delivery in Houston?',
         answer:
-          'After a major hurricane or flood event, lead times stretch significantly as providers fill with gut-out and cleanup work.',
+          'It depends on the provider and the week. Ask for a delivery date when you request the quote. After a major hurricane or flood, lead times stretch as providers fill with gut-out and cleanup work, so book once you know the scope.',
       },
       {
-        question: 'Do you serve Sugar Land, Pearland, and nearby Houston suburbs?',
+        question: 'Can I get a dumpster in Sugar Land, Pearland, and other Houston suburbs?',
         answer:
-          'Yes. Rolloff Dumpster Finder serves Houston and the wider Greater Houston area, including Sugar Land, Pearland, Pasadena, Baytown, Missouri City, Katy, Spring, League City, Friendswood, Stafford, Humble, and Webster. Pricing and availability vary by delivery location.',
+          'Roll-off companies in our Texas directory cover communities across Greater Houston, but each company sets its own service area. Confirm your delivery address when you request a quote. The Texas provider directory lists Houston-area companies by region.',
       },
       {
         question: 'How long can I keep a dumpster rental in Houston?',
@@ -4211,6 +4226,13 @@ export const cityLocations: CityLocation[] = [
     ],
     latitude: 29.7604,
     longitude: -95.3698,
+    localGuides: [
+      { label: 'Houston dumpster rental costs', href: '/resources/texas-dumpster-rental-cost#houston' },
+      { label: 'Houston-area roll-off companies', href: '/providers/texas' },
+      { label: '20 yard dumpster guide for gut-outs and roofs', href: '/resources/20-yard-dumpster-rental' },
+      { label: 'Junk removal vs. dumpster rental', href: '/resources/junk-removal-vs-dumpster-rental' },
+      { label: 'City of Houston heavy trash rules', href: 'https://www.houstontx.gov/solidwaste/heavytrash', external: true },
+    ],
   },
 
   // ─── AUSTIN ───────────────────────────────────────────────

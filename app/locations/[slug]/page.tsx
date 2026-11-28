@@ -2,6 +2,26 @@ import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { cityLocations } from '@/content/locations'
+import { allProviders } from '@/content/providers'
+import PreferredPartnerCard from '@/components/PreferredPartnerCard'
+
+const providerDirectoryByState: Record<string, string> = {
+  CO: '/providers/colorado',
+  AZ: '/providers/arizona',
+  UT: '/providers/utah',
+  OK: '/providers/oklahoma',
+  WY: '/providers/wyoming',
+  TX: '/providers/texas',
+}
+
+// Major Texas metro guides, cross-linked from every Texas city page.
+const texasMetroGuides = [
+  { label: 'Dallas', slug: 'dallas-tx-dumpster-rental' },
+  { label: 'Houston', slug: 'houston-tx-dumpster-rental' },
+  { label: 'Austin', slug: 'austin-tx-dumpster-rental' },
+  { label: 'San Antonio', slug: 'san-antonio-tx-dumpster-rental' },
+  { label: 'Fort Worth', slug: 'fort-worth-tx-dumpster-rental' },
+]
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -50,6 +70,10 @@ export default async function CityPage({ params }: Props) {
   const { slug } = await params
   const city = cityLocations.find((c) => c.slug === slug)
   if (!city) notFound()
+
+  const preferredPartner = allProviders.find(
+    (p) => p.featured && p.featuredCitySlugs?.includes(city.slug),
+  )
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -226,6 +250,16 @@ export default async function CityPage({ params }: Props) {
         </div>
       </section>
 
+      {/* ── 3b. Preferred partner (paid placement, when one covers this city) ── */}
+      {preferredPartner && (
+        <PreferredPartnerCard
+          provider={preferredPartner}
+          cityName={city.cityName}
+          placement={`city-${city.slug}`}
+          directoryHref={providerDirectoryByState[city.stateAbbr] ?? '/providers'}
+        />
+      )}
+
       {/* ── 4. Size Guide (short link to the shared size guide) ── */}
       <section className="bg-charcoal py-16 px-8" id="dumpster-sizes">
         <div className="max-w-[1200px] mx-auto">
@@ -324,6 +358,41 @@ export default async function CityPage({ params }: Props) {
         </div>
       </section>
 
+      {/* ── 7b. City planning guides (when provided) ───────── */}
+      {city.localGuides && city.localGuides.length > 0 && (
+        <section className="bg-white py-14 px-8 border-b border-[#E8E4DE]">
+          <div className="max-w-[1200px] mx-auto">
+            <div className="w-10 h-[3px] bg-orange rounded-sm mb-5" />
+            <h2 className="text-[clamp(20px,2.6vw,26px)] font-extrabold text-charcoal tracking-tight mb-5">
+              {city.cityName} planning guides
+            </h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-[840px]">
+              {city.localGuides.map((guide) => (
+                <li key={guide.href}>
+                  {guide.external ? (
+                    <a
+                      href={guide.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block h-full border border-[#E0DEDA] rounded-sm px-4 py-3 text-[14px] font-semibold text-charcoal hover:border-orange hover:text-orange transition-colors"
+                    >
+                      {guide.label}
+                    </a>
+                  ) : (
+                    <Link
+                      href={guide.href}
+                      className="block h-full border border-[#E0DEDA] rounded-sm px-4 py-3 text-[14px] font-semibold text-charcoal hover:border-orange hover:text-orange transition-colors"
+                    >
+                      {guide.label}
+                    </Link>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* ── 8. Neighborhoods & Service Area ───────────────── */}
       <section className="bg-[#F5F4F0] py-16 px-8">
         <div className="max-w-[1200px] mx-auto">
@@ -396,6 +465,24 @@ export default async function CityPage({ params }: Props) {
                     Browse all {s.label} dumpster rental locations
                   </Link>
                   .
+                  {city.stateAbbr === 'TX' && (
+                    <>
+                      {' '}Major Texas metro guides:{' '}
+                      {texasMetroGuides
+                        .filter((g) => g.slug !== city.slug)
+                        .map((g, i, arr) => (
+                          <span key={g.slug}>
+                            <Link
+                              href={`/locations/${g.slug}`}
+                              className="text-orange underline underline-offset-2 hover:no-underline"
+                            >
+                              {g.label}
+                            </Link>
+                            {i < arr.length - 1 ? ', ' : '.'}
+                          </span>
+                        ))}
+                    </>
+                  )}
                 </>
               )
             })()}

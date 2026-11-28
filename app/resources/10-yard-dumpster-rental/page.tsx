@@ -168,7 +168,7 @@ const faqSchema = {
 const bodyHtml = `
 <p>My rescue dog Bruiser once climbed into an empty 10-yard container and had to be retrieved with a step ladder. He fit. A garage cleanout does too &#8212; the step ladder, thankfully, is not required for the debris.</p>
 
-<p>The 10-yard is the smallest standard roll-off container. It handles single-room remodels, garage cleanouts, small landscaping jobs, and moderate amounts of heavy debris like concrete, tile, and brick. Used on the right project, it is the correct container and nobody thinks twice. Used on a project that outgrows it, the overweight charge arrives on the invoice three days after pickup and costs more than the size difference would have.</p>
+<p>The 10-yard is the smallest standard roll-off container. Quotes and websites also call it a 10 yd dumpster or a 10 cubic yard dumpster. Same bin, three spellings. It handles single-room remodels, garage cleanouts, small landscaping jobs, and moderate amounts of heavy debris like concrete, tile, and brick. Used on the right project, it is the correct container and nobody thinks twice. Used on a project that outgrows it, the overweight charge arrives on the invoice three days after pickup and costs more than the size difference would have.</p>
 
 <div class="not-prose my-8 rounded-lg border border-orange-200 bg-orange-50 p-6">
   <p class="text-sm font-semibold uppercase tracking-wide text-orange-700 mb-2">Quick answer</p>
@@ -365,7 +365,7 @@ const bodyHtml = `
   <li>Confirm street permit requirements &#8212; containers on private driveways rarely require a permit; containers on public property almost always do</li>
 </ul>
 
-<p>Permit requirements are city- and county-specific. For the full rundown on when a permit is required and how to get one before your delivery date, see the <a href="/resources/do-you-need-a-permit-for-a-dumpster-rental" class="text-orange hover:underline">dumpster permit guide</a>.</p>
+<p>Permit requirements are city- and county-specific. For the full rundown on when a permit is required and how to get one before your delivery date, see the <a href="/resources/do-you-need-a-permit-for-a-dumpster-rental" class="text-orange hover:underline">dumpster permit guide</a>. Renting in Denver? The <a href="/resources/10-yard-dumpster-rental-denver" class="text-orange hover:underline">10 yard dumpster rental Denver guide</a> covers the DOTI street permit and what fits on a Denver driveway.</p>
 
 <h2 id="rental-period">Rental Period and Extensions</h2>
 

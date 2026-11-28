@@ -6444,7 +6444,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>The 20-yard is the most commonly rented residential container in Denver. It handles most roofing jobs, kitchen remodels, and whole-home cleanouts without a second pull. For a detailed breakdown of when the 20-yard makes sense — and when a 10 or 30 is the better call for Denver projects specifically — see the <a href="/resources/20-yard-dumpster-rental-denver" class="text-orange hover:underline">Denver 20-yard dumpster rental guide</a>.</p>
 
-<p>Size guides for each container are at the <a href="/resources/10-yard-dumpster-rental" class="text-orange hover:underline">10-yard</a>, <a href="/resources/20-yard-dumpster-rental" class="text-orange hover:underline">20-yard</a>, <a href="/resources/30-yard-dumpster-rental" class="text-orange hover:underline">30-yard</a>, and <a href="/resources/40-yard-dumpster-rental" class="text-orange hover:underline">40-yard</a> guide pages.</p>
+<p>Size guides for each container are at the <a href="/resources/10-yard-dumpster-rental" class="text-orange hover:underline">10-yard</a>, <a href="/resources/20-yard-dumpster-rental" class="text-orange hover:underline">20-yard</a>, <a href="/resources/30-yard-dumpster-rental" class="text-orange hover:underline">30-yard</a>, and <a href="/resources/40-yard-dumpster-rental" class="text-orange hover:underline">40-yard</a> guide pages. For a Denver address, the <a href="/resources/10-yard-dumpster-rental-denver" class="text-orange hover:underline">Denver 10-yard dumpster guide</a> covers driveway fit and the DOTI street permit for the smallest bin.</p>
 
 <h2 id="weight-limits">Weight Limits and Overage Fees</h2>
 
@@ -6679,7 +6679,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Container size is the biggest single driver of the quoted price. Here is what each size handles in Colorado.</p>
 
-<p><strong>10-yard:</strong> Best for single-room remodels, garage cleanouts, and small roofing jobs. Dense material — tile, concrete, brick — hits weight limits before the bin looks half full. The <a href="/resources/10-yard-dumpster-rental" class="text-orange hover:underline">10-yard dumpster guide</a> covers weight limits and dimensions.</p>
+<p><strong>10-yard:</strong> Best for single-room remodels, garage cleanouts, and small roofing jobs. Dense material — tile, concrete, brick — hits weight limits before the bin looks half full. The <a href="/resources/10-yard-dumpster-rental" class="text-orange hover:underline">10-yard dumpster guide</a> covers weight limits and dimensions. Renting in Denver? The <a href="/resources/10-yard-dumpster-rental-denver" class="text-orange hover:underline">Denver 10-yard guide</a> adds the city permit and placement rules.</p>
 
 <p><strong>15-yard:</strong> Sits between the 10 and the 20. Not every Colorado provider carries this size, particularly outside the Front Range. Good for bathroom remodels, medium cleanouts, and flooring removal. Confirm availability when booking.</p>
 
@@ -7292,6 +7292,8 @@ export const blogPosts: BlogPost[] = [
 <h2 id="houston">Houston Dumpster Rental Costs</h2>
 
 <p> The Houston area generates substantial roll-off demand from residential construction, estate cleanouts, and storm-related debris — particularly in years with significant Gulf Coast weather activity.</p>
+
+<p>Before you pay for a container, check what City of Houston heavy trash pickup will take for free. The <a href="/locations/houston-tx-dumpster-rental" class="text-orange hover:underline">Houston dumpster rental guide</a> covers the heavy trash limits, flood gut-out sizing, and driveway placement.</p>
 
 <p>For construction contractors or large residential projects in the Houston area, the <a href="/resources/renting-a-construction-dumpster" class="text-orange hover:underline">construction dumpster rental guide</a> covers site logistics, weight limits, and planning multiple pulls on longer jobs.</p>
 
@@ -8612,14 +8614,16 @@ export const blogPosts: BlogPost[] = [
     body: `
 <p>My rescue dog Bruiser once climbed into an empty 10-yard container and had to be retrieved with a step ladder. He has never been prouder of anything. (The step ladder was my idea. The climbing was all him.) So yes, a 10-yard is small. It is not as small as you think.</p>
 
-<p>The short answer on 10 yard dumpster rental in Denver: it is the right container for a garage cleanout, a single bathroom, a flooring job, or a small yard project. It is the easiest size to fit on a Denver driveway or parking pad, which keeps you out of the city's street permit process. It is the wrong size for a full roof, a whole kitchen, or a whole house.</p>
+<p>The short answer on 10 yard dumpster rental in Denver: the 10-yard (quotes also say 10 yd or 10 cubic yard) is the right container for a garage cleanout, a single bathroom, a flooring job, or a small yard project. It is the easiest size to fit on a Denver driveway or parking pad, which keeps you out of the city's street permit process. It is the wrong size for a full roof, a whole kitchen, or a whole house.</p>
 
 <div class="not-prose my-8 rounded-lg border border-orange-200 bg-orange-50 p-6">
   <p class="text-sm font-semibold uppercase tracking-wide text-orange-700 mb-2">TL;DR</p>
   <p class="text-charcoal text-sm">A 10-yard is roughly 10 to 12 feet long and 8 feet wide, holds about three pickup truck loads, and usually includes 1 to 2 tons of weight. Use it for one-room jobs and heavy debris like concrete. Keep it on your driveway to skip the DOTI permit. Step up to a 20-yard for a roof, a kitchen, or a full-home cleanout.</p>
 </div>
 
-<h2 id="what-fits">A 10-Yard Holds About Three Pickup Loads</h2>
+<p>This page is about renting one at a Denver address. For the container in general, outside Denver rules, the <a href="/resources/10-yard-dumpster-rental">10 yard dumpster rental guide</a> covers dimensions, weight math, and booking questions.</p>
+
+<h2 id="what-fits">10 Yard Dumpster Size: About Three Pickup Loads</h2>
 
 <p>A 10-yard roll-off holds 10 cubic yards of debris. In practical terms that is about three full pickup truck loads of loose material. The container itself measures roughly 10 to 12 feet long, 8 feet wide, and 3 feet high. Exact dimensions vary by company.</p>
 
@@ -8709,7 +8713,19 @@ export const blogPosts: BlogPost[] = [
 
 <p>Paint, solvents, batteries, tires, propane tanks, and appliances with refrigerant are commonly prohibited in standard roll-offs. Restricted items vary by company and disposal facility, so ask for the list before you start.</p>
 
-<h2 id="pricing">How Denver 10-Yard Pricing Works</h2>
+<h2 id="pricing">What a 10 Yard Dumpster Costs in Denver</h2>
+
+<p>I am not going to print a Denver 10-yard price. Rates change by company and by month, and a number I cannot source is a number you cannot use. What I can tell you is what goes on the quote:</p>
+
+<ul>
+  <li>Delivery, pickup, and the rental period, usually as one flat rate</li>
+  <li>Included tons, commonly 1 to 2 on a 10-yard</li>
+  <li>The overage rate per ton past that allowance</li>
+  <li>Extra days past the rental period</li>
+  <li>A DOTI street permit, only if the bin goes in the street</li>
+</ul>
+
+<p>That last line is the one Denver number I can give you. DOTI's residential street fee is $125 for the first five days, then $4.50 a day. A driveway costs $0 in permit fees, which is the cheapest line item in the whole rental.</p>
 
 <p>Here is how the 10-yard compares with the next sizes up:</p>
 
@@ -8753,7 +8769,7 @@ export const blogPosts: BlogPost[] = [
   <li>Any job where you already filled a pickup three times and are not done</li>
 </ul>
 
-<p>Our <a href="/resources/20-yard-dumpster-rental-denver">20 yard dumpster rental Denver guide</a> covers that size in detail, and the national <a href="/resources/10-yard-dumpster-rental">10 yard dumpster rental guide</a> covers the container outside Denver. Suburban rules differ too. <a href="/locations/lone-tree-co-dumpster-rental">Lone Tree</a> wants a permit even for a driveway dumpster, and <a href="/locations/northglenn-co-dumpster-rental">Northglenn</a> rents residents a City roll-off for the weekend.</p>
+<p>Our <a href="/resources/20-yard-dumpster-rental-denver">20 yard dumpster rental Denver guide</a> covers that size in detail. The <a href="/locations/denver-co-dumpster-rental">Denver dumpster rental page</a> covers neighborhoods and placement across the city. Suburban rules differ too. <a href="/locations/lone-tree-co-dumpster-rental">Lone Tree</a> wants a permit even for a driveway dumpster, and <a href="/locations/northglenn-co-dumpster-rental">Northglenn</a> rents residents a City roll-off for the weekend.</p>
 
 <p>Sources: <a href="https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Large-Item-Pickup" target="_blank" rel="noopener noreferrer">Denver Large Item Pickup</a> and the <a href="https://www.denvergov.org/files/assets/public/v/3/doti/documents/permits/dotipt-104.1-dumpster-and-container.pdf" target="_blank" rel="noopener noreferrer">DOTI Dumpster and Container Information Sheet</a>.</p>
 
@@ -8763,7 +8779,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'How much does a 10 yard dumpster cost in Denver?',
         answer:
-          'Your quote depends on the company, rental period, included weight, and delivery address.',
+          'It depends on the company, rental period, included tons, and delivery address. Compare quotes on the included tons and the overage rate per ton, not just the flat rate. Street placement adds a DOTI permit: $125 for the first five days on a residential street, then $4.50 a day. Driveway placement has no permit fee.',
       },
       {
         question: 'How big is a 10 yard dumpster?',
@@ -8797,13 +8813,13 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     toc: [
-      { id: 'what-fits', title: 'A 10-Yard Holds About Three Pickup Loads' },
+      { id: 'what-fits', title: '10 Yard Dumpster Size: About Three Pickup Loads' },
       { id: 'denver-projects', title: 'The Denver Jobs a 10-Yard Handles Well' },
       { id: 'heavy-debris', title: 'Heavy Debris Is Where the 10-Yard Earns Its Keep' },
       { id: 'skip-it', title: 'When Denver Large Item Pickup Beats a Dumpster' },
       { id: 'placement', title: 'Keep It on the Driveway and Skip the Permit' },
       { id: 'loading', title: 'Load a 10-Yard Like You Mean It' },
-      { id: 'pricing', title: 'How Denver 10-Yard Pricing Works' },
+      { id: 'pricing', title: 'What a 10 Yard Dumpster Costs in Denver' },
       { id: 'step-up', title: 'When to Step Up to a 20-Yard' },
       { id: 'faq', title: 'Straight Answers' },
     ],
@@ -9030,7 +9046,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 </div>
 
-<p>For Denver 20-yard context, read <a href="/resources/20-yard-dumpster-rental-denver">20 yard dumpster rental Denver</a>. For general roofing mechanics, see <a href="/resources/roofing-dumpster-rental">roofing dumpster rental</a>. I am not publishing an unsourced "shingles cost $X per ton" table — ask the hauler for disposal and overage numbers that apply to your load.</p>
+<p>For Denver 20-yard context, read <a href="/resources/20-yard-dumpster-rental-denver">20 yard dumpster rental Denver</a>. For a shed or porch roof at the small end of the table, see <a href="/resources/10-yard-dumpster-rental-denver">10 yard dumpster rental Denver</a>. For general roofing mechanics, see <a href="/resources/roofing-dumpster-rental">roofing dumpster rental</a>. I am not publishing an unsourced "shingles cost $X per ton" table — ask the hauler for disposal and overage numbers that apply to your load.</p>
 
 <h2 id="placement">Driveway Placement Beats Street Drama</h2>
 
