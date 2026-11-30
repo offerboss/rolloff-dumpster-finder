@@ -216,13 +216,6 @@ export default async function CityPage({ params }: Props) {
             ))}
           </div>
         </div>
-        {bannerPartner?.banner && bannerPartner.website && (
-          <PartnerBanner
-            provider={{ ...bannerPartner, banner: bannerPartner.banner, website: bannerPartner.website }}
-            cityName={city.cityName}
-            pageSlug={city.slug}
-          />
-        )}
         <div className="max-w-[1200px] mx-auto mt-12 rounded-2xl overflow-hidden shadow-sm">
           <img
             src="/home-page-images/roll-off-dumpster-rental-residential-cleanout.png"
@@ -262,7 +255,7 @@ export default async function CityPage({ params }: Props) {
       </section>
 
       {/* ── 3b. Preferred partner (paid placement, when one covers this city) ── */}
-      {preferredPartner && (
+      {preferredPartner && preferredPartner.id !== bannerPartner?.id && (
         <PreferredPartnerCard
           provider={preferredPartner}
           cityName={city.cityName}
@@ -349,6 +342,15 @@ export default async function CityPage({ params }: Props) {
           </ul>
         </div>
       </section>
+
+      {/* ── 6b. Preferred partner banner (paid placement, between two text sections) ── */}
+      {bannerPartner?.banner && bannerPartner.website && (
+        <PartnerBanner
+          provider={{ ...bannerPartner, banner: bannerPartner.banner, website: bannerPartner.website }}
+          cityName={city.cityName}
+          pageSlug={city.slug}
+        />
+      )}
 
       {/* ── 7. What Can / Cannot Go In ─────────────────────── */}
       <section className="bg-white py-16 px-8 border-y border-[#E8E4DE]">
