@@ -73,10 +73,18 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-[#E0DEDA]">
-        <div className="max-w-[1200px] mx-auto px-8 py-4">
+        <div className="max-w-[1200px] mx-auto px-8 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
           <p className="text-[11px] text-[#9CA3AF]">
             &copy; 2025 Rolloff Dumpster Finder. All rights reserved.
           </p>
+          <nav aria-label="Legal" className="flex gap-5">
+            <Link href="/privacy-policy" className="text-[11px] text-[#6B7280] hover:text-orange transition-colors">
+              Privacy Policy
+            </Link>
+            <Link href="/terms-of-service" className="text-[11px] text-[#6B7280] hover:text-orange transition-colors">
+              Terms of Service
+            </Link>
+          </nav>
         </div>
       </div>
     </footer>
