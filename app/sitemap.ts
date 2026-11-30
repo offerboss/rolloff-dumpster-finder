@@ -239,6 +239,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://www.rolloffdumpsterfinder.com/locations/mont-belvieu-tx-dumpster-rental',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://www.rolloffdumpsterfinder.com/locations/austin-tx-dumpster-rental',
       lastModified: new Date(),
       changeFrequency: 'monthly',

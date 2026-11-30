@@ -4166,6 +4166,7 @@ export const cityLocations: CityLocation[] = [
       'Pearland',
       'Pasadena',
       'Baytown',
+      'Mont Belvieu',
       'Missouri City',
       'Katy',
       'Spring',
@@ -4449,12 +4450,240 @@ export const cityLocations: CityLocation[] = [
     longitude: -94.9774,
     localGuides: [
       { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
+      { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
       { label: 'Houston-area dumpster rental costs', href: '/resources/texas-dumpster-rental-cost#houston' },
       { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
       { label: '20 yard dumpster guide for roofs and gut-outs', href: '/resources/20-yard-dumpster-rental' },
       { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
       { label: 'City of Baytown Green Center rules', href: 'https://www.baytown.org/1227/Green-Center', external: true },
       { label: 'When Baytown requires a building permit', href: 'https://www.baytown.org/970', external: true },
+    ],
+  },
+
+  // ─── MONT BELVIEU ─────────────────────────────────────────
+  {
+    slug: 'mont-belvieu-tx-dumpster-rental',
+    cityName: 'Mont Belvieu',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Mont Belvieu, TX: City Rules & Costs',
+    metaDescription:
+      'Mont Belvieu dumpster rental: City roll-off rates, who can haul construction debris in city limits, the $50 Litter Critter, and sizes for roofs and cleanouts.',
+    primaryKeyword: 'mont belvieu dumpster rental',
+    secondaryKeywords: [
+      'dumpster rental mont belvieu tx',
+      'mont belvieu construction dumpster rental',
+      'roll off dumpster mont belvieu',
+      'roll off dumpster mont belvieu tx',
+      'roll-off dumpster rental mont belvieu',
+      'rolloff dumpsters mont belvieu',
+      'roll offs mont belvieu tx',
+      'residential dumpster rental mont belvieu',
+      '20 yard dumpster rental mont belvieu',
+      '30 yard dumpster rental mont belvieu',
+      'dumpster rental cost mont belvieu tx',
+    ],
+    heroH1: 'Dumpster Rental in Mont Belvieu, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Mont Belvieu for new construction, roofing, remodels, and home cleanouts, from Riceland and the Champions neighborhoods out to Cove and Chambers County.',
+    introParagraphs: [
+      'Start with the rule most people miss. Inside Mont Belvieu city limits, the City runs construction roll-offs itself. New residential and commercial construction sites have to use City dumpsters. A private company can haul construction and demolition debris in the city only with a City C&D hauler permit. That permit requires a Chambers County headquarters, a $1,000 yearly fee, and 5% of gross receipts. The City does not post the list of permit holders, so ask Public Works or ask the company to show its permit.',
+      'Mont Belvieu has grown fast. The City puts its population at 13,790, about 33 miles east of downtown Houston, with Barbers Hill ISD as a big part of the draw. Master-planned sections like Riceland and the Champions neighborhoods keep adding houses. New houses mean framing scrap, drywall, and packaging, which is exactly the debris the City’s roll-off rule was written for.',
+      'For a cleanout, check the City before you rent anything. Residents with a City utilities account can rent a Litter Critter, an 8-yard roll-off, for $50 plus tax per weekday or weekend period. Weekly special collection takes furniture, small appliances, cardboard, small home-project debris, and limbs cut under 4 feet. It does not take contractor building debris, tires, TVs, old refrigerators, or chemicals.',
+      'A Mont Belvieu mailing address does not mean the job is inside city limits. Cove and unincorporated Chambers County follow their own rules, and private roll-off companies work there as usual. Rolloff Dumpster Finder lists companies that cover the east side of the Houston area. Confirm whether the job site is inside city limits first, then compare included tons.',
+    ],
+    pricingGuide: [
+      {
+        size: '10 Yard',
+        uses: 'Garage cleanouts, small remodels, shed teardowns outside city limits',
+        range: 'Not offered by the City; residents can rent the 8-yard Litter Critter for $50 + tax per period',
+      },
+      {
+        size: '15 Yard',
+        uses: 'Bathroom remodels, flooring removal, medium cleanouts outside city limits',
+        range: 'Flat-rate quote from private providers; ask included tons',
+      },
+      {
+        size: '20 Yard',
+        uses: 'New home construction, roofing tear-offs, kitchen remodels, full-home cleanouts',
+        range: 'City of Mont Belvieu: $452.63 per pull + tax, 10-ton max',
+      },
+      {
+        size: '30 Yard',
+        uses: 'Larger new builds, additions, mixed construction debris',
+        range: 'City of Mont Belvieu: $532.50 per pull + tax, 10-ton max',
+      },
+      {
+        size: '40 Yard',
+        uses: 'Commercial construction, large demolition and site cleanup',
+        range: 'City of Mont Belvieu: $612.38 per pull + tax, 10-ton max',
+      },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'New Home Construction',
+        description:
+          'Every new residential and commercial construction site inside city limits has to use City roll-off service, or a City-permitted C&D hauler if the City cannot serve it. Permitted haulers must put at least a 20-yard dumpster on each structure. Order City service with the Roll-Off Agreement Form, and pay the first month before delivery.',
+      },
+      {
+        number: '02',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Mont Belvieu requires a permit for a new or replacement roof, built to the 2024 IRC and Texas Department of Insurance windstorm rules. The final inspection checks that the site is cleared of all waste and debris. Shingles are heavy, so a 20-yard with a 10-ton cap covers most houses without trouble.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Start with the Litter Critter. It is an 8-yard City roll-off for $50 plus tax per weekday or weekend period, with one empty included and extra empties at $50. It takes no appliances, concrete, dirt, paint, TVs, tires, or items over 50 pounds. A bigger cleanout may need two periods or a private 20-yard outside city limits.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Special collection takes small home-project debris, but not contractor building debris. A remodel with a crew produces construction and demolition debris, which only the City or a permitted hauler may collect inside city limits. Call Public Works before you book if you are unsure which side of that line your job falls on.',
+      },
+      {
+        number: '05',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'A weekend Litter Critter fits most one-garage cleanouts, picked up Monday morning. Bag loose items and keep anything over 50 pounds out of it. Old refrigerators and tires need another route, since neither the Litter Critter nor special collection takes them.',
+      },
+      {
+        number: '06',
+        name: 'Estate Cleanouts',
+        description:
+          'Clearing a whole house usually goes past one 8-yard period. Book back-to-back Litter Critter periods, or use a private 20-yard if the house is outside city limits. Sort out appliances and electronics first, because neither City program takes them.',
+      },
+      {
+        number: '07',
+        name: 'Yard Waste & Tree Debris',
+        description:
+          'Weekly special collection takes limbs cut shorter than 4 feet and vegetation no more than 24 inches thick. A full tree removal or a lot clearing goes past that. Ask any roll-off provider whether its disposal site takes green waste before you load it.',
+      },
+      {
+        number: '08',
+        name: 'Storm Cleanup',
+        description:
+          'Gulf storms bring down fences, limbs, and roofs here like anywhere on the upper coast. Re-roofing after a storm still needs a City permit and a final inspection. Watch City announcements for storm debris collection before you rent, because the rules can change after a declared event.',
+      },
+      {
+        number: '09',
+        name: 'Commercial Construction',
+        description:
+          'New commercial construction falls under the same City roll-off rule as homes. The City offers 20, 30, and 40-yard containers, each with a 10-ton maximum. Contractors licensed by the state must also register with the City before working inside city limits.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Mont Belvieu depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Check city limits first. Inside the city, construction and demolition debris goes in a City roll-off or a City-permitted hauler’s container. Outside the city, private providers work as usual.',
+      'Driveway placement is the default. Most Mont Belvieu subdivisions have curbside service and no alleys, so the bin sits on the driveway or another flat, solid spot.',
+      'Put boards under the container on new concrete, stamped driveways, or pavers. A loaded 20-yard can mark a driveway poured last year.',
+      'The City’s pages do not cover dumpsters in the street. Call Public Works at 281-576-6147 before a container goes in the right-of-way.',
+      'Litter Critter rentals start with a site visit from Public Works and a signed service agreement, so allow time before your weekday or weekend period.',
+      'Master-planned communities may have HOA rules on how long a bin can sit in a driveway. Check them before you book a long rental.',
+      'Leave room at the curb for your trash cart and special collection. Carts go out by 7 a.m. on your collection day, at least three feet apart.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Riceland',
+      'Lakes of Champions',
+      'Reserve at Champions Estates',
+      'The Villages at Champions Gate',
+      'Champions Forest',
+      'Eagle Creek',
+      'Eagle Ridge',
+      'Crown Colony',
+      'Magnolia Landing',
+      'Brookstone',
+      'Kings Point',
+      'Cherry Point',
+      'Grand Oaks',
+      'Old River Country',
+      'Fisher’s Landing',
+      'South Lake',
+    ],
+    nearbyCities: [
+      'Baytown',
+      'Houston',
+      'Cove',
+      'Old River-Winfree',
+      'Beach City',
+      'Highlands',
+      'Crosby',
+      'Huffman',
+      'Dayton',
+      'Liberty',
+      'Anahuac',
+      'Winnie',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Mont Belvieu?',
+        answer:
+          'Inside city limits, the City charges $452.63 for a 20-yard, $532.50 for a 30-yard, and $612.38 for a 40-yard, per pull, plus tax. Each has a 10-ton maximum, and the first month is paid before delivery. Outside city limits, private providers quote flat rates with their own included tons, so get the overage rate in writing.',
+      },
+      {
+        question: 'Can I hire any roll-off company inside Mont Belvieu city limits?',
+        answer:
+          'Not for construction debris. The City says it is the exclusive provider of construction roll-off services within city limits, and new construction sites must use City dumpsters. A private company may haul construction and demolition debris only with a City C&D hauler permit. The City does not post the list of permit holders, so ask Public Works at 281-576-6147.',
+      },
+      {
+        question: 'Is there a cheaper option than a roll-off for a home cleanout?',
+        answer:
+          'Usually, yes. Residents with a City utilities account can rent a Litter Critter, an 8-yard roll-off, for $50 plus tax per weekday or weekend period. It does not take appliances, concrete, dirt, paint, TVs, tires, or items over 50 pounds. Call Public Works at 281-576-6147 to set up the site visit.',
+      },
+      {
+        question: 'What will City special collection pick up?',
+        answer:
+          'City crews collect special collection waste weekly on your regular trash day. That covers furniture, small household appliances, cardboard, small home-project debris, and limbs or vegetation cut under 4 feet. It does not cover contractor building debris, tires, TVs, computer monitors, old refrigerators, liquids, wet paint, chemicals, or vehicle batteries.',
+      },
+      {
+        question: 'Do I need a permit to replace my roof in Mont Belvieu?',
+        answer:
+          'Yes. The City requires a permit for a new or replacement roof, applied for through its online permit system. Work must meet the 2024 IRC and Texas Department of Insurance windstorm requirements. The final inspection checks that the site is cleared of all waste and debris.',
+      },
+      {
+        question: 'What size dumpster does a new home build need?',
+        answer:
+          'Inside city limits, plan on a City 20, 30, or 40-yard container. If a permitted private hauler serves the site instead, the City requires at least a 20-yard dumpster for each structure. Most single-family builds start with a 20 or 30-yard and swap it as it fills.',
+      },
+      {
+        question: 'What about concrete, dirt, or other heavy debris?',
+        answer:
+          'Dense material hits weight limits at about half the container volume. City roll-offs cap out at 10 tons, and the Litter Critter takes no concrete or dirt at all. Tell the provider exactly what you are hauling before you order.',
+      },
+      {
+        question: 'Where can I haul debris myself?',
+        answer:
+          'The Chambers County landfill at 7505 Hwy 65 in Anahuac is open Monday through Saturday, 8 a.m. to 3:30 p.m., at $0.025 per pound. That works out to $50 a ton. County citizen stations need a residential sticker, which contractors may not use, and they do not take shingles or paint. Mont Belvieu’s recycling drop-off at 4031 Perry Avenue takes recyclables only.',
+      },
+      {
+        question: 'Do you cover Baytown, Cove, Dayton, and nearby towns?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Mont Belvieu, but each company sets its own service area. Outside Mont Belvieu city limits, the City roll-off rule does not apply. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'Are there items I cannot put in a Mont Belvieu dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, chemicals, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. The City’s recycling drop-off does not take household hazardous waste, batteries, or electronics either. Ask your provider about anything you are unsure of before loading.',
+      },
+    ],
+    pricingPlacementNote:
+      'Inside Mont Belvieu city limits, City construction roll-offs run $452.63 for a 20-yard, $532.50 for a 30-yard, and $612.38 for a 40-yard per pull, plus tax, with a 10-ton maximum. Outside city limits, private providers set their own prices.',
+    latitude: 29.8477,
+    longitude: -94.891,
+    localGuides: [
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
+      { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
+      { label: 'Texas dumpster rental costs', href: '/resources/texas-dumpster-rental-cost' },
+      { label: '20 yard dumpster guide for builds and roofs', href: '/resources/20-yard-dumpster-rental' },
+      { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
+      { label: 'City of Mont Belvieu roll-off service and rates', href: 'https://www.montbelvieu.net/575/Roll-Off-Dumpsters', external: true },
+      { label: 'City of Mont Belvieu Litter Critter rentals', href: 'https://www.montbelvieu.net/501/Litter-Critters', external: true },
     ],
   },
 

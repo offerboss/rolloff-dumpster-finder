@@ -112,6 +112,11 @@ const cityCards = [
     desc: 'Baytown dumpster rental for storm cleanup, roofing tear-offs, fence replacement, and remodel debris on the east side of Harris County.',
   },
   {
+    city: 'Mont Belvieu',
+    slug: 'mont-belvieu-tx-dumpster-rental',
+    desc: 'Mont Belvieu dumpster rental for new home construction, roofing, remodels, and cleanouts, including how City roll-off rules work inside city limits.',
+  },
+  {
     city: 'Austin',
     slug: 'austin-tx-dumpster-rental',
     desc: 'Austin dumpster rental for home cleanouts, kitchen and bath remodels, construction debris, and renovation projects across the rapidly growing Austin metro.',
