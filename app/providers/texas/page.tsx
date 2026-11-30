@@ -210,64 +210,6 @@ export default function TexasProvidersPage() {
         </div>
 
         <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5">
-          {featured.map((provider) => (
-            <article
-              key={provider.id}
-              className="bg-white border border-[#E0DEDA] border-t-[3px] border-t-orange rounded-sm p-7 flex flex-col"
-            >
-              <div className="flex items-center justify-between gap-3 mb-4">
-                <p className="text-[9px] font-bold uppercase tracking-[.12em] text-orange">
-                  ● Preferred Partner — {provider.primaryRegion?.replace(' / ', ' · ')}
-                </p>
-                <span className="text-[9px] font-bold uppercase tracking-[.08em] bg-[#F3F2EF] text-[#6B7280] px-[8px] py-[3px] rounded-sm border border-[#E5E3DE]">
-                  Sponsored
-                </span>
-              </div>
-              <h3 className="text-[22px] font-extrabold text-charcoal tracking-tight leading-[1.2] mb-2">
-                {provider.name}
-              </h3>
-              {provider.description && (
-                <p className="text-[13px] text-[#566070] leading-[1.65] mb-4 flex-1">
-                  {provider.description}
-                </p>
-              )}
-              <div className="space-y-2 mb-6">
-                {provider.dumpsterSizes.length > 0 && (
-                  <p className="text-[12px] text-[#566070]">
-                    <span className="font-semibold text-charcoal">Container size: </span>
-                    {provider.dumpsterSizes.join(', ')}
-                  </p>
-                )}
-                {provider.serviceAreas.length > 0 && (
-                  <p className="text-[12px] text-[#566070]">
-                    <span className="font-semibold text-charcoal">Service areas: </span>
-                    {provider.serviceAreas.join(', ')}
-                  </p>
-                )}
-              </div>
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-                {provider.website && (
-                  <a
-                    href={partnerLink(provider.website, 'providers-texas')}
-                    target="_blank"
-                    rel="sponsored noopener"
-                    className="inline-block bg-orange text-black font-bold text-[12px] px-[18px] py-[9px] rounded-full hover:opacity-90 transition-opacity"
-                  >
-                    Visit Website
-                  </a>
-                )}
-                {provider.featuredCitySlugs?.map((slug) => (
-                  <Link
-                    key={slug}
-                    href={`/locations/${slug}`}
-                    className="text-[12px] font-semibold text-orange underline underline-offset-2 hover:no-underline"
-                  >
-                    {cityLocations.find((c) => c.slug === slug)?.cityName} dumpster rental guide
-                  </Link>
-                ))}
-              </div>
-            </article>
-          ))}
           {openSlots.map((slot) => (
             <div
               key={slot.position}
@@ -329,7 +271,8 @@ export default function TexasProvidersPage() {
           <div className="border border-[#E8E4DE] rounded-sm overflow-hidden divide-y divide-[#E8E4DE]">
             {regions.map((region) => {
               const regionProviders = standard.filter((p) => p.primaryRegion === region.key)
-              const hasFeatured = featured.some((p) => p.primaryRegion === region.key)
+              const regionFeatured = featured.filter((p) => p.primaryRegion === region.key)
+              const hasFeatured = regionFeatured.length > 0
 
               return (
                 <details key={region.key} className="group">
@@ -375,6 +318,68 @@ export default function TexasProvidersPage() {
                   </summary>
 
                   <div className="border-t border-[#E8E4DE] bg-[#FAFAF8]">
+                    {hasFeatured && (
+                      <div className="px-4 sm:px-6 pt-5 pb-5 border-b border-[#EEEAE4] grid grid-cols-1 gap-4">
+                        {regionFeatured.map((provider) => (
+                          <article
+                            key={provider.id}
+                            className="bg-white border border-[#E0DEDA] border-t-[3px] border-t-orange rounded-sm p-7 flex flex-col"
+                          >
+                            <div className="flex items-center justify-between gap-3 mb-4">
+                              <p className="text-[9px] font-bold uppercase tracking-[.12em] text-orange">
+                                ● Preferred Partner — {provider.primaryRegion?.replace(' / ', ' · ')}
+                              </p>
+                              <span className="text-[9px] font-bold uppercase tracking-[.08em] bg-[#F3F2EF] text-[#6B7280] px-[8px] py-[3px] rounded-sm border border-[#E5E3DE]">
+                                Sponsored
+                              </span>
+                            </div>
+                            <h3 className="text-[22px] font-extrabold text-charcoal tracking-tight leading-[1.2] mb-2">
+                              {provider.name}
+                            </h3>
+                            {provider.description && (
+                              <p className="text-[13px] text-[#566070] leading-[1.65] mb-4 flex-1">
+                                {provider.description}
+                              </p>
+                            )}
+                            <div className="space-y-2 mb-6">
+                              {provider.dumpsterSizes.length > 0 && (
+                                <p className="text-[12px] text-[#566070]">
+                                  <span className="font-semibold text-charcoal">Container size: </span>
+                                  {provider.dumpsterSizes.join(', ')}
+                                </p>
+                              )}
+                              {provider.serviceAreas.length > 0 && (
+                                <p className="text-[12px] text-[#566070]">
+                                  <span className="font-semibold text-charcoal">Service areas: </span>
+                                  {provider.serviceAreas.join(', ')}
+                                </p>
+                              )}
+                            </div>
+                            <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+                              {provider.website && (
+                                <a
+                                  href={partnerLink(provider.website, 'providers-texas')}
+                                  target="_blank"
+                                  rel="sponsored noopener"
+                                  className="inline-block bg-orange text-black font-bold text-[12px] px-[18px] py-[9px] rounded-full hover:opacity-90 transition-opacity"
+                                >
+                                  Visit Website
+                                </a>
+                              )}
+                              {provider.featuredCitySlugs?.map((slug) => (
+                                <Link
+                                  key={slug}
+                                  href={`/locations/${slug}`}
+                                  className="text-[12px] font-semibold text-orange underline underline-offset-2 hover:no-underline"
+                                >
+                                  {cityLocations.find((c) => c.slug === slug)?.cityName} dumpster rental guide
+                                </Link>
+                              ))}
+                            </div>
+                          </article>
+                        ))}
+                      </div>
+                    )}
                     {regionProviders.length > 0 ? (
                       <div className="divide-y divide-[#EEEAE4]">
                         {regionProviders.map((provider) => (
