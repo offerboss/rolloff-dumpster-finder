@@ -106,6 +106,11 @@ const cityCards = [
     desc: 'Houston roll-off dumpster rental for home cleanouts, construction debris, storm cleanup, and renovation projects across the greater Houston area.',
   },
   {
+    city: 'Baytown',
+    slug: 'baytown-tx-dumpster-rental',
+    desc: 'Baytown dumpster rental for storm cleanup, roofing tear-offs, fence replacement, and remodel debris on the east side of Harris County.',
+  },
+  {
     city: 'Austin',
     slug: 'austin-tx-dumpster-rental',
     desc: 'Austin dumpster rental for home cleanouts, kitchen and bath remodels, construction debris, and renovation projects across the rapidly growing Austin metro.',

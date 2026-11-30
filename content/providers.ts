@@ -6426,7 +6426,7 @@ export const texasProviders: Provider[] = [
       height: 941,
       utmCampaign: 'no_bull_preferred_partner',
       // Only RDF pages inside the partner's confirmed service area.
-      citySlugs: ['houston-tx-dumpster-rental'],
+      citySlugs: ['houston-tx-dumpster-rental', 'baytown-tx-dumpster-rental'],
     },
   },
   // ─── DALLAS-FORT WORTH / NORTH TEXAS ───────────────────────────────────────

@@ -4235,6 +4235,225 @@ export const cityLocations: CityLocation[] = [
     ],
   },
 
+  // ─── BAYTOWN ──────────────────────────────────────────────
+  {
+    slug: 'baytown-tx-dumpster-rental',
+    cityName: 'Baytown',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Baytown, TX: Sizes, Costs & City Rules',
+    metaDescription:
+      'Baytown dumpster rental: what City trash pickup and the Green Center will not take, sizes for roofs and storm cleanup, permits, and driveway placement tips.',
+    primaryKeyword: 'baytown dumpster rental',
+    secondaryKeywords: [
+      'dumpster rental baytown tx',
+      'baytown construction dumpster rental',
+      'roll off dumpster baytown',
+      'roll off dumpster baytown tx',
+      'rolloff dumpsters baytown',
+      'roll offs baytown tx',
+      'roll-off dumpster rental baytown tx',
+      'residential dumpster rental baytown',
+      '10 yard dumpster rental baytown',
+      '20 yard dumpster rental baytown tx',
+      '30 yard dumpster rental baytown',
+      'dumpster rental prices baytown',
+    ],
+    heroH1: 'Dumpster Rental in Baytown, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Baytown for storm cleanup, roofing tear-offs, home cleanouts, and remodel debris, from Goose Creek to Cedar Bayou and out to Mont Belvieu.',
+    introParagraphs: [
+      'Baytown is a refinery town that grew into a suburb. The ExxonMobil Baytown complex has run on the Houston Ship Channel for more than a century, and Goose Creek, Pelly, and old Baytown merged into one city in the late 1940s. A lot of the houses near Texas Avenue and Goose Creek date from that era. They are on their second or third remodel now. Newer subdivisions along Garth Road and out toward I-10 are reaching the age where roofs and kitchens come due.',
+      'Storm cleanup is routine here. Baytown sits on Galveston Bay between Goose Creek and Cedar Bayou. Hurricane Ike pushed surge into bayfront homes in 2008. Harvey flooded homes across town in 2017. Beryl dropped trees and fences all over the city in 2024. The extreme case is Brownwood, a bayfront subdivision that sank from subsidence until Hurricane Alicia finished it in 1983. It is now the Baytown Nature Center, which is one way to clear a lot.',
+      "Check what the City will haul before you rent. Baytown's trash contractor, Best Trash, takes 1 or 2 large items on a collection day. It does not take construction debris, shingles, sheetrock, insulation, concrete, brick, tile, or anything a private contractor tore out. The Green Center takes household debris and brush from Baytown residents for $10 a pickup load, cash only, with a driver's license and a City water bill. It does not take lumber, landscape timbers, or fencing.",
+      'So a couch and a recliner do not need a roll-off. A roof, a gut-out, or a fence line does. Rolloff Dumpster Finder lists roll-off companies that cover Baytown and east Harris County. Some are based in Baytown, Cove, or Mont Belvieu. Others run trucks from Houston. Confirm the delivery address and the included tons before you book.',
+    ],
+    pricingGuide: [
+      {
+        size: '10 Yard',
+        uses: 'Garage cleanouts, single-room remodels, small fence sections, shed teardowns',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '15 Yard',
+        uses: 'Bathroom remodels, medium cleanouts, flooring removal, yard and landscaping debris',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '20 Yard',
+        uses: 'Residential roofing tear-offs, kitchen remodels, storm gut-outs, full-home and estate cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '30 Yard',
+        uses: 'Large renovations, whole-house flood gut-outs, mixed construction waste, property cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '40 Yard',
+        uses: 'New construction, commercial renovation, large demolition jobs',
+        range: 'Flat-rate quote; ask included tons',
+      },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Storm & Flood Gut-Outs',
+        description:
+          'Wet drywall, insulation, carpet, and cabinets come out fast after a Gulf storm. The City asks residents not to mix construction material with storm brush, and its trash contractor does not take storm waste. A 20-yard handles most single-story gut-outs. Size up to a 30-yard for a full two-story job.',
+      },
+      {
+        number: '02',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Baytown does not require a permit for a shingle-only replacement, but it does for roof deck work. Shingles are construction debris, so curbside pickup will not take them. A 20-yard handles most residential tear-offs. Ask how many tons are included, because two layers of shingles weigh more than people expect.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Older homes near Texas Avenue, Goose Creek, and Pelly often hold decades of furniture, tools, and storage. Curbside pickup takes 1 or 2 large items a day. A full house at that pace takes a while. A 15 or 20-yard bin clears it in a weekend.',
+      },
+      {
+        number: '04',
+        name: 'Construction Debris',
+        description:
+          'Framing lumber, drywall, and mixed C&D waste from new subdivisions along Garth Road and the I-10 corridor. Contractor waste is excluded from City pickup and the Green Center is residents-only, not commercial. A roll-off is the standard answer on a build site.',
+      },
+      {
+        number: '05',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Cabinets, counters, tile, and fixtures from remodels in 1950s and 1960s homes. Baytown requires a permit for remodeling and sheetrock work, but not for replacing cabinets and counters alone. Tile is dense, so tell the provider before they quote.',
+      },
+      {
+        number: '06',
+        name: 'Fence Replacement',
+        description:
+          'Wood fences take a beating in Baytown storms. The Green Center does not accept fencing or lumber, and curbside pickup excludes construction debris. A 10-yard handles a typical backyard fence line. A corner lot with a long run may need a 15.',
+      },
+      {
+        number: '07',
+        name: 'Estate Cleanouts',
+        description:
+          'Clearing a family home after a sale or settlement. Long-held houses in Lakewood and Craigmont tend to have full garages, attics, and sheds. A 20-yard keeps the job to one delivery and one pull.',
+      },
+      {
+        number: '08',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'Like the rest of the Houston area, Baytown has no basements. The garage and the backyard shed take that job instead. A 10-yard handles most single-garage cleanouts. Add a shed teardown and a 15-yard makes more sense.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Tree Debris',
+        description:
+          'City brush pickup takes limbs 8 feet or shorter on a rotating zone schedule, with no lumber or bagged leaves mixed in. A large tree removal or a lot clearing goes past that. Ask the provider whether the disposal site accepts green waste in a roll-off before loading.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Baytown depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default in Baytown. Most residential streets have no alleys, so the bin sits on the driveway or another flat, solid spot.',
+      'Put boards under the container on newer concrete, stamped driveways, or pavers. Ask whether the provider brings them or you need your own.',
+      "Street placement puts the bin in the public right-of-way. The City's residential permit page does not cover dumpsters, so call Building Services at 281-420-6537 before the bin goes on the street.",
+      'Your project may need a permit even when the bin does not. Baytown requires building permits for demolition, remodeling, sheetrock, and roof deck work. A shingle-only re-roof does not need one.',
+      'Leave room at the curb for brush and trash. City brush piles cannot sit in front of hydrants, meters, utility poles, or signs, so do not park the bin where the pile has to go.',
+      'Some HOA subdivisions limit how long a bin can sit in the driveway. Check the rules before you book a long rental.',
+      'Low bayfront lots near Cedar Bayou and Galveston Bay can stay soft after heavy rain. A loaded roll-off on wet ground leaves ruts, so ask the driver to place it on pavement.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Historic Texas Avenue',
+      'Goose Creek',
+      'Pelly',
+      'Wooster',
+      'Lakewood',
+      'Craigmont',
+      'Cedar Bayou',
+      'Bayway Drive area',
+      'Garth Road corridor',
+      'San Jacinto Marketplace area',
+    ],
+    nearbyCities: [
+      'Houston',
+      'Highlands',
+      'Mont Belvieu',
+      'La Porte',
+      'Crosby',
+      'Channelview',
+      'Pasadena',
+      'Deer Park',
+      'Huffman',
+      'Cove',
+      'Dayton',
+      'Anahuac',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Baytown?',
+        answer:
+          'It depends on the size, the rental days, and the tons included. Baytown quotes are usually flat-rate, covering delivery, pickup, and a weight allowance. Get the overage rate per ton and the extra-day rate in writing before you load. Shingles, wet drywall, and tile use up included tons fastest.',
+      },
+      {
+        question: 'Will Baytown trash pickup take my debris instead of a dumpster?',
+        answer:
+          "For a few big items, yes. The City's contractor, Best Trash, takes 1 or 2 large items on a collection day. It does not take construction debris, shingles, sheetrock, insulation, concrete, brick, tile, or contractor waste. If your job is mostly furniture, skip the rental. If it is a remodel or a roof, you need a roll-off.",
+      },
+      {
+        question: 'Can I take remodel debris to the Baytown Green Center?',
+        answer:
+          'Partly. The Green Center takes household debris, brush, electronics, and recyclables from Baytown residents. It costs $10 for a pickup truck or a trailer up to 8 feet, cash only, and you need a driver\'s license and a City water bill with matching names. It does not take lumber, landscape timbers, or fencing, and it is not for commercial use.',
+      },
+      {
+        question: 'What size dumpster do I need for a Baytown home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10-yard. A whole-house gut-out after a flood often needs a 30-yard. If you are between sizes, size up. A second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Baytown?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Baytown does not require a permit for shingle-only replacement, but roof deck work does need one. Shingles are heavy, so confirm the included tons before the crew starts loading.',
+      },
+      {
+        question: 'What about concrete, dirt, or brick in Baytown?',
+        answer:
+          'Dense material hits the weight limit at about half the container volume. Some providers do not accept concrete or dirt in a standard bin, and others need a heads-up first. Tell the provider exactly what you are hauling before they quote. City pickup does not take concrete, brick, or dirt.',
+      },
+      {
+        question: 'How quickly can I get dumpster delivery in Baytown?',
+        answer:
+          'It depends on the provider and the week. Some local companies deliver the same or next day in normal weeks. After a hurricane or a big storm, lead times stretch as every bin in east Harris County goes out at once. Book as soon as you know the scope.',
+      },
+      {
+        question: 'Do you cover Mont Belvieu, La Porte, Highlands, and nearby towns?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Baytown, but each company sets its own service area. Some are based in Baytown, Cove, or Mont Belvieu. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in Baytown?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask what the extra-day rate is before you book. Storm gut-outs and remodels almost always run longer than planned.',
+      },
+      {
+        question: 'Are there items I cannot put in a Baytown dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, pool chemicals, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Baytown holds a household hazardous waste event twice a year for residents. Homes built before 1978 may have lead paint, so test before you demo.',
+      },
+    ],
+    latitude: 29.7355,
+    longitude: -94.9774,
+    localGuides: [
+      { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
+      { label: 'Houston-area dumpster rental costs', href: '/resources/texas-dumpster-rental-cost#houston' },
+      { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
+      { label: '20 yard dumpster guide for roofs and gut-outs', href: '/resources/20-yard-dumpster-rental' },
+      { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
+      { label: 'City of Baytown Green Center rules', href: 'https://www.baytown.org/1227/Green-Center', external: true },
+      { label: 'When Baytown requires a building permit', href: 'https://www.baytown.org/970', external: true },
+    ],
+  },
+
   // ─── AUSTIN ───────────────────────────────────────────────
   {
     slug: 'austin-tx-dumpster-rental',
