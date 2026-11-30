@@ -48,7 +48,7 @@ export interface CityLocation {
   pricingPlacementNote?: string
   /** City-specific planning guides rendered as crawlable links. External links need external: true. */
   localGuides?: { label: string; href: string; external?: boolean }[]
-  /** Embed the RDF GHL quote survey on this page and point quote CTAs at it. */
+  /** The GHL quote survey is embedded on every city page; set false to opt a page out. */
   leadSurvey?: boolean
 }
 

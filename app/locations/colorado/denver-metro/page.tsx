@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { quoteHref } from '@/lib/quote-link'
 
 export const metadata: Metadata = {
   title: 'Denver Metro Roll-Off Dumpster Rentals',
@@ -962,7 +963,7 @@ export default function DenverMetroPage() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <a
-            href="https://www.rolloffdumpsterfinder.com/#section-i0tmdJpJCs"
+            href={quoteHref('/locations/colorado/denver-metro')}
             className="inline-block bg-orange text-black font-bold text-[14px] px-[28px] py-[13px] rounded-full hover:opacity-90 transition-opacity"
           >
             Get a Quote

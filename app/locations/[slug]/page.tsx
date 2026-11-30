@@ -6,6 +6,7 @@ import { allProviders } from '@/content/providers'
 import PreferredPartnerCard from '@/components/PreferredPartnerCard'
 import PartnerBanner from '@/components/PartnerBanner'
 import RDFLeadSurvey from '@/components/RDFLeadSurvey'
+import { quoteHref } from '@/lib/quote-link'
 
 const providerDirectoryByState: Record<string, string> = {
   CO: '/providers/colorado',
@@ -80,8 +81,10 @@ export default async function CityPage({ params }: Props) {
     (p) => p.featured && p.website && p.banner?.citySlugs.includes(city.slug),
   )
   const hasBanner = Boolean(bannerPartner?.banner && bannerPartner.website)
-  // Pages with the embedded GHL survey send every quote CTA to it (#get-quote).
-  const hasSurvey = Boolean(city.leadSurvey)
+  // Every city page embeds the GHL survey unless its entry sets leadSurvey: false;
+  // quote CTAs then point to it (#get-quote), otherwise to the /get-quote page.
+  const hasSurvey = city.leadSurvey !== false
+  const offPageQuoteHref = quoteHref(`/locations/${city.slug}`)
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -267,9 +270,7 @@ export default async function CityPage({ params }: Props) {
             </a>
           ) : (
             <a
-              href="https://form.typeform.com/to/vgtrPHz6"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={offPageQuoteHref}
               className="inline-block mt-8 bg-orange text-black font-bold text-[14px] px-7 py-[13px] rounded-full hover:opacity-90 transition-opacity"
             >
               Get a {city.cityName} Dumpster Quote
@@ -288,7 +289,6 @@ export default async function CityPage({ params }: Props) {
               placement="city_page"
               sourcePage={`/locations/${city.slug}`}
               sourceTitle={`Dumpster Rental in ${city.cityName}, ${city.stateAbbr}`}
-              note="Rolloff Dumpster Finder is a directory, not a rental company. When you submit this form, we share your project details and contact information with dumpster rental providers serving your area so they can respond to your request."
             />
           </div>
         </section>
@@ -675,9 +675,7 @@ export default async function CityPage({ params }: Props) {
               </a>
             ) : (
               <a
-                href="https://form.typeform.com/to/vgtrPHz6"
-                target="_blank"
-                rel="noopener noreferrer"
+                href={offPageQuoteHref}
                 className="inline-block bg-orange text-black font-bold text-[15px] px-8 py-4 rounded-full hover:opacity-90 transition-opacity"
               >
                 Get Dumpster Rental Pricing

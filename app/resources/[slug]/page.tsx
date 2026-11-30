@@ -133,6 +133,14 @@ export default async function ResourcePostPage({ params }: Props) {
         }
       : null
 
+  // One survey anchor per article: the mid-article survey when configured,
+  // otherwise the bottom survey (a default one when the post has none).
+  const hasMidSurvey = Boolean(post.midSurvey && post.body?.includes('<!--survey-mid-->'))
+  const bottomSurvey = post.bottomSurvey ?? (hasMidSurvey ? null : {
+    headline: 'Get a Free Dumpster Rental Quote',
+    description: "Tell us about your project and we'll help connect you with a local dumpster rental provider serving your area.",
+  })
+
   const formattedDate = new Date(post.date).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
@@ -250,11 +258,20 @@ export default async function ResourcePostPage({ params }: Props) {
           </nav>
         )}
 
+        {/* Contextual quote CTA */}
+        <p className="mb-10 rounded-lg border border-[#E8E4DE] bg-[#F5F4F0] px-5 py-4 text-sm text-charcoal">
+          Need a price for your own project?{' '}
+          <a href="#get-quote" className="font-semibold text-orange underline underline-offset-2 hover:no-underline">
+            Get a free dumpster rental quote
+          </a>
+          .
+        </p>
+
         {/* Body — split around <!--survey-mid--> if a mid-article survey is configured */}
         {post.body ? (
           (() => {
             const SPLIT_MARKER = '<!--survey-mid-->'
-            const hasSplit = post.midSurvey && post.body.includes(SPLIT_MARKER)
+            const hasSplit = hasMidSurvey
             const proseClasses = `prose prose-lg max-w-none
               prose-headings:text-charcoal prose-headings:font-bold
               prose-h2:text-2xl prose-h2:mt-12 prose-h2:mb-4
@@ -276,6 +293,7 @@ export default async function ResourcePostPage({ params }: Props) {
                     sourcePage={`/resources/${post.slug}`}
                     sourceTitle={post.title}
                     className="my-12"
+                    anchorId="get-quote"
                   />
                   <div className={proseClasses} dangerouslySetInnerHTML={{ __html: part2 }} />
                 </>
@@ -312,14 +330,15 @@ export default async function ResourcePostPage({ params }: Props) {
         )}
 
         {/* Bottom survey — after FAQ, before CTA */}
-        {post.bottomSurvey && (
+        {bottomSurvey && (
           <RDFLeadSurvey
-            headline={post.bottomSurvey.headline}
-            description={post.bottomSurvey.description}
+            headline={bottomSurvey.headline}
+            description={bottomSurvey.description}
             placement="bottom_article"
             sourcePage={`/resources/${post.slug}`}
             sourceTitle={post.title}
             className="mt-12"
+            anchorId={hasMidSurvey ? undefined : 'get-quote'}
           />
         )}
 
@@ -330,7 +349,7 @@ export default async function ResourcePostPage({ params }: Props) {
             Compare quotes from vetted local companies. No hidden fees, no oversized containers.
           </p>
           <a
-            href="https://www.rolloffdumpsterfinder.com/#get-quote"
+            href="#get-quote"
             className="inline-block bg-orange text-black font-semibold px-8 py-3 rounded-full hover:opacity-90 transition-opacity"
           >
             Get a Free Quote

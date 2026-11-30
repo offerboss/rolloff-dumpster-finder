@@ -1,12 +1,13 @@
 'use client'
 
 import { useEffect, useState, type ReactNode } from 'react'
+import Link from 'next/link'
 import Script from 'next/script'
 import { getLandingPage, getUtmParams, getReferrer } from '@/lib/rdf-attribution'
 
-// RDF survey pilot — two resource articles. Each instance gets a unique DOM id
-// (survey ID + placement) so form_embed.js resizes and routes postMessage
-// traffic for every copy independently.
+// RDF GHL quote survey. Used on city pages, resource articles, and /get-quote.
+// Each instance gets a unique DOM id (survey ID + placement) so form_embed.js
+// resizes and routes postMessage traffic for every copy independently.
 const SURVEY_ID = 'WgVkZYl4tP4ayvQI11V1'
 const SITE_NAME = 'Rolloff Dumpster Finder'
 
@@ -32,13 +33,38 @@ interface RDFLeadSurveyProps {
   headline: string
   description: string
   placement: SurveyPlacement
-  /** URL path of the article, e.g. "/resources/20-yard-dumpster-rental". */
+  /** URL path of the page, e.g. "/resources/20-yard-dumpster-rental". */
   sourcePage: string
-  /** Clean article title for attribution — not the full <title> tag. */
+  /** Clean page title for attribution — not the full <title> tag. */
   sourceTitle: string
   className?: string
-  /** Optional notice rendered under the survey (e.g. how submitted details are shared). */
+  /** DOM id for in-page quote CTAs to scroll to (e.g. "get-quote"). */
+  anchorId?: string
+  /**
+   * On /get-quote: use the "from" query param (the RDF page whose CTA sent the
+   * visitor here) as the source page, so GHL records where the inquiry started.
+   */
+  sourcePageFromQuery?: boolean
+  /** Overrides the default provider-sharing disclosure under the survey. */
   note?: ReactNode
+}
+
+const defaultNote = (
+  <>
+    Rolloff Dumpster Finder is a directory, not a rental company. When you submit this form, we share
+    your project details and contact information with dumpster rental providers serving your area so
+    they can respond to your request. See our{' '}
+    <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-orange">
+      Privacy Policy
+    </Link>
+    .
+  </>
+)
+
+/** Accepts only same-site paths like "/locations/x", never full or protocol-relative URLs. */
+function safeFromPath(value: string | null): string | null {
+  if (!value || !value.startsWith('/') || value.startsWith('//') || value.length > 200) return null
+  return value
 }
 
 export default function RDFLeadSurvey({
@@ -48,7 +74,9 @@ export default function RDFLeadSurvey({
   sourcePage,
   sourceTitle,
   className = '',
-  note,
+  anchorId,
+  sourcePageFromQuery = false,
+  note = defaultNote,
 }: RDFLeadSurveyProps) {
   const instanceId = `${SURVEY_ID}-${placement}`
   const baseSrc = `https://api.leadconnectorhq.com/widget/survey/${SURVEY_ID}`
@@ -61,9 +89,13 @@ export default function RDFLeadSurvey({
   const [src, setSrc] = useState<string | null>(null)
 
   useEffect(() => {
+    const fromPath = sourcePageFromQuery
+      ? safeFromPath(new URLSearchParams(window.location.search).get('from'))
+      : null
+
     const params = new URLSearchParams()
     params.set('rdf_source_site', SITE_NAME)
-    params.set('rdf_source_page', sourcePage)
+    params.set('rdf_source_page', fromPath ?? sourcePage)
     params.set('rdf_source_title', sourceTitle)
     params.set('rdf_cta_placement', placement)
 
@@ -78,13 +110,12 @@ export default function RDFLeadSurvey({
     if (referrer) params.set('rdf_referrer', referrer)
 
     setSrc(`${baseSrc}?${params.toString()}`)
-    // sourcePage/sourceTitle/placement are stable per instance — intentionally
-    // run once on mount.
+    // Props are stable per instance — intentionally run once on mount.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   return (
-    <div className={className}>
+    <div id={anchorId} className={`${anchorId ? 'scroll-mt-[140px] sm:scroll-mt-[190px] ' : ''}${className}`}>
       <div className="bg-[#F5F4F0] border border-[#E8E4DE] rounded-2xl p-4 sm:p-6">
         <div className="w-8 h-[3px] bg-orange rounded-sm mb-4" />
         <h2 className="text-xl sm:text-2xl font-bold text-charcoal mb-1.5">{headline}</h2>

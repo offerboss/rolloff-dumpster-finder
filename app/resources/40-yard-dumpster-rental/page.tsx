@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
+import RDFLeadSurvey from '@/components/RDFLeadSurvey'
 
 const TITLE = '40 Yard Dumpster Rental: When the Biggest Bin Makes Sense'
 const CANONICAL = 'https://www.rolloffdumpsterfinder.com/resources/40-yard-dumpster-rental'
@@ -500,6 +501,15 @@ export default function FortyYardDumpsterRentalPage() {
           </ol>
         </nav>
 
+        {/* Contextual quote CTA */}
+        <p className="mb-10 rounded-lg border border-[#E8E4DE] bg-[#F5F4F0] px-5 py-4 text-sm text-charcoal">
+          Need a price for your own project?{' '}
+          <a href="#get-quote" className="font-semibold text-orange underline underline-offset-2 hover:no-underline">
+            Get a free dumpster rental quote
+          </a>
+          .
+        </p>
+
         {/* Body */}
         <div
           className="prose prose-lg max-w-none
@@ -532,6 +542,17 @@ export default function FortyYardDumpsterRentalPage() {
           </dl>
         </section>
 
+        {/* Bottom survey — after FAQ, before CTA */}
+        <RDFLeadSurvey
+          headline="Get a Free 40 Yard Dumpster Rental Quote"
+          description="Tell us about your project and we'll help connect you with a local dumpster rental provider serving your area."
+          placement="bottom_article"
+          sourcePage="/resources/40-yard-dumpster-rental"
+          sourceTitle="40 Yard Dumpster Rental"
+          className="mt-12"
+          anchorId="get-quote"
+        />
+
         {/* CTA */}
         <div className="mt-16 rounded-xl bg-charcoal text-white p-8 text-center">
           <h2 className="text-2xl font-bold mb-3">Ready to Find the Best Price?</h2>
@@ -539,7 +560,7 @@ export default function FortyYardDumpsterRentalPage() {
             Compare quotes from vetted local companies. No hidden fees, no oversized containers.
           </p>
           <a
-            href="https://www.rolloffdumpsterfinder.com/#get-quote"
+            href="#get-quote"
             className="inline-block bg-orange text-black font-semibold px-8 py-3 rounded-full hover:opacity-90 transition-opacity"
           >
             Get a Free Quote

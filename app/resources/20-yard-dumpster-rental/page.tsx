@@ -493,6 +493,15 @@ export default function TwentyYardDumpsterRentalPage() {
           </ol>
         </nav>
 
+        {/* Contextual quote CTA */}
+        <p className="mb-10 rounded-lg border border-[#E8E4DE] bg-[#F5F4F0] px-5 py-4 text-sm text-charcoal">
+          Need a price for your own project?{' '}
+          <a href="#get-quote" className="font-semibold text-orange underline underline-offset-2 hover:no-underline">
+            Get a free dumpster rental quote
+          </a>
+          .
+        </p>
+
         {/* Body — split at cost section to insert mid-article survey (~28% through) */}
         {(() => {
           const SPLIT_MARKER = '<h2 id="cost">'
@@ -520,6 +529,7 @@ export default function TwentyYardDumpsterRentalPage() {
                     sourcePage="/resources/20-yard-dumpster-rental"
                     sourceTitle="20 Yard Dumpster Rental"
                     className="my-12"
+                    anchorId="get-quote"
                   />
                   <div className={proseClasses} dangerouslySetInnerHTML={{ __html: body2 }} />
                 </>
@@ -563,7 +573,7 @@ export default function TwentyYardDumpsterRentalPage() {
             Compare quotes from vetted local companies. No hidden fees, no oversized containers.
           </p>
           <a
-            href="https://www.rolloffdumpsterfinder.com/#get-quote"
+            href="#get-quote"
             className="inline-block bg-orange text-black font-semibold px-8 py-3 rounded-full hover:opacity-90 transition-opacity"
           >
             Get a Free Quote

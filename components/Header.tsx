@@ -2,6 +2,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { QUOTE_ANCHOR, quoteHref } from '@/lib/quote-link'
 
 function NavLink({
   href,
@@ -35,6 +36,26 @@ function NavLink({
   )
 }
 
+// Book Now: scroll to the survey when this page has one, otherwise go to /get-quote.
+function BookNow({ className }: { className: string }) {
+  const pathname = usePathname()
+  return (
+    <a
+      href={quoteHref(pathname)}
+      onClick={(e) => {
+        const survey = document.getElementById(QUOTE_ANCHOR)
+        if (!survey) return
+        e.preventDefault()
+        survey.scrollIntoView()
+        history.replaceState(null, '', `#${QUOTE_ANCHOR}`)
+      }}
+      className={className}
+    >
+      Book Now
+    </a>
+  )
+}
+
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white border-b border-[#E8E6E1]">
@@ -59,22 +80,8 @@ export default function Header() {
           <NavLink href="/for-rental-companies">For Rental Companies</NavLink>
         </nav>
 
-        <a
-          href="https://form.typeform.com/to/vgtrPHz6"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hidden sm:inline-block bg-orange text-black font-bold text-[18px] px-[30px] py-[14px] rounded-full shrink-0 hover:opacity-90 transition-opacity"
-        >
-          Book Now
-        </a>
-        <a
-          href="https://form.typeform.com/to/vgtrPHz6"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="sm:hidden bg-orange text-black font-bold px-5 py-2 rounded-full text-sm hover:opacity-90 transition-opacity"
-        >
-          Book Now
-        </a>
+        <BookNow className="hidden sm:inline-block bg-orange text-black font-bold text-[18px] px-[30px] py-[14px] rounded-full shrink-0 hover:opacity-90 transition-opacity" />
+        <BookNow className="sm:hidden bg-orange text-black font-bold px-5 py-2 rounded-full text-sm hover:opacity-90 transition-opacity" />
 
       </div>
       {/* Mobile-only secondary nav */}
