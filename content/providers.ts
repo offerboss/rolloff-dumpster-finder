@@ -21,6 +21,14 @@ export interface Provider {
   sourceNote?: string
   /** City page slugs where a featured (paid) partner card renders. */
   featuredCitySlugs?: string[]
+  /** Clickable partner banner shown below the intro on the listed city pages. */
+  banner?: {
+    src: string
+    width: number
+    height: number
+    utmCampaign: string
+    citySlugs: string[]
+  }
 }
 
 export const coloradoProviders: Provider[] = [
@@ -6412,6 +6420,14 @@ export const texasProviders: Provider[] = [
     listingStatus: 'Preferred Partner',
     sourceNote: 'Preferred Partner agreement signed 2026-11-27. Service areas from the partner website.',
     featuredCitySlugs: ['houston-tx-dumpster-rental'],
+    banner: {
+      src: '/RDF-Images/no-bull-houston-dumpster-rental-banner.webp',
+      width: 1672,
+      height: 941,
+      utmCampaign: 'no_bull_preferred_partner',
+      // Only RDF pages inside the partner's confirmed service area.
+      citySlugs: ['houston-tx-dumpster-rental'],
+    },
   },
   // ─── DALLAS-FORT WORTH / NORTH TEXAS ───────────────────────────────────────
   {

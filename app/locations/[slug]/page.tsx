@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { cityLocations } from '@/content/locations'
 import { allProviders } from '@/content/providers'
 import PreferredPartnerCard from '@/components/PreferredPartnerCard'
+import PartnerBanner from '@/components/PartnerBanner'
 
 const providerDirectoryByState: Record<string, string> = {
   CO: '/providers/colorado',
@@ -73,6 +74,9 @@ export default async function CityPage({ params }: Props) {
 
   const preferredPartner = allProviders.find(
     (p) => p.featured && p.featuredCitySlugs?.includes(city.slug),
+  )
+  const bannerPartner = allProviders.find(
+    (p) => p.featured && p.website && p.banner?.citySlugs.includes(city.slug),
   )
 
   const breadcrumbSchema = {
@@ -212,6 +216,13 @@ export default async function CityPage({ params }: Props) {
             ))}
           </div>
         </div>
+        {bannerPartner?.banner && bannerPartner.website && (
+          <PartnerBanner
+            provider={{ ...bannerPartner, banner: bannerPartner.banner, website: bannerPartner.website }}
+            cityName={city.cityName}
+            pageSlug={city.slug}
+          />
+        )}
         <div className="max-w-[1200px] mx-auto mt-12 rounded-2xl overflow-hidden shadow-sm">
           <img
             src="/home-page-images/roll-off-dumpster-rental-residential-cleanout.png"
