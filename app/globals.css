@@ -1,3 +1,10 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Smooth scrolling for in-page quote CTAs, only on pages with the quote survey. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(#get-quote) {
+    scroll-behavior: smooth;
+  }
+}

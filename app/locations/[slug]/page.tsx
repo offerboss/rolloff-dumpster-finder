@@ -5,6 +5,7 @@ import { cityLocations } from '@/content/locations'
 import { allProviders } from '@/content/providers'
 import PreferredPartnerCard from '@/components/PreferredPartnerCard'
 import PartnerBanner from '@/components/PartnerBanner'
+import RDFLeadSurvey from '@/components/RDFLeadSurvey'
 
 const providerDirectoryByState: Record<string, string> = {
   CO: '/providers/colorado',
@@ -79,6 +80,8 @@ export default async function CityPage({ params }: Props) {
     (p) => p.featured && p.website && p.banner?.citySlugs.includes(city.slug),
   )
   const hasBanner = Boolean(bannerPartner?.banner && bannerPartner.website)
+  // Pages with the embedded GHL survey send every quote CTA to it (#get-quote).
+  const hasSurvey = Boolean(city.leadSurvey)
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -171,10 +174,10 @@ export default async function CityPage({ params }: Props) {
           </p>
           <div className="flex flex-wrap gap-4">
             <a
-              href="#cost-guide"
+              href={hasSurvey ? '#get-quote' : '#cost-guide'}
               className="inline-block bg-orange text-black font-bold text-[15px] px-7 py-4 rounded-full hover:opacity-90 transition-opacity"
             >
-              Get Dumpster Rental Pricing
+              {hasSurvey ? 'Get a Free Dumpster Rental Quote' : 'Get Dumpster Rental Pricing'}
             </a>
             <a
               href="#dumpster-sizes"
@@ -255,16 +258,41 @@ export default async function CityPage({ params }: Props) {
             explains what goes into a quote and what to compare between providers.
             {city.pricingPlacementNote ? <> {city.pricingPlacementNote}</> : null}
           </p>
-          <a
-            href="https://form.typeform.com/to/vgtrPHz6"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block mt-8 bg-orange text-black font-bold text-[14px] px-7 py-[13px] rounded-full hover:opacity-90 transition-opacity"
-          >
-            Get a {city.cityName} Dumpster Quote
-          </a>
+          {hasSurvey ? (
+            <a
+              href="#get-quote"
+              className="inline-block mt-8 bg-orange text-black font-bold text-[14px] px-7 py-[13px] rounded-full hover:opacity-90 transition-opacity"
+            >
+              Get a {city.cityName} Dumpster Quote
+            </a>
+          ) : (
+            <a
+              href="https://form.typeform.com/to/vgtrPHz6"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-8 bg-orange text-black font-bold text-[14px] px-7 py-[13px] rounded-full hover:opacity-90 transition-opacity"
+            >
+              Get a {city.cityName} Dumpster Quote
+            </a>
+          )}
         </div>
       </section>
+
+      {/* ── 3a. Quote survey (first-party GHL lead capture, when enabled) ── */}
+      {hasSurvey && (
+        <section id="get-quote" className="bg-white py-14 px-6 sm:px-8 border-b border-[#E8E4DE] scroll-mt-[140px] sm:scroll-mt-[180px]">
+          <div className="max-w-[800px] mx-auto">
+            <RDFLeadSurvey
+              headline={`Get a Free Dumpster Rental Quote in ${city.cityName}, ${city.stateAbbr}`}
+              description="Tell us about your project and we'll help connect you with a local dumpster rental provider serving your area."
+              placement="city_page"
+              sourcePage={`/locations/${city.slug}`}
+              sourceTitle={`Dumpster Rental in ${city.cityName}, ${city.stateAbbr}`}
+              note="Rolloff Dumpster Finder is a directory, not a rental company. When you submit this form, we share your project details and contact information with dumpster rental providers serving your area so they can respond to your request."
+            />
+          </div>
+        </section>
+      )}
 
       {/* ── 3b. Preferred partner (paid placement, when one covers this city) ── */}
       {preferredPartner && preferredPartner.id !== bannerPartner?.id && (
@@ -290,6 +318,15 @@ export default async function CityPage({ params }: Props) {
               dumpster size guide
             </Link>{' '}
             explains how those sizes compare and how to match one to a remodel, a roofing job, or a cleanout.
+            {hasSurvey && (
+              <>
+                {' '}Not sure which size fits?{' '}
+                <a href="#get-quote" className="text-orange underline underline-offset-2 hover:no-underline">
+                  Tell us about the job in the quote form
+                </a>
+                .
+              </>
+            )}
           </p>
         </div>
       </section>
@@ -540,6 +577,15 @@ export default async function CityPage({ params }: Props) {
               how long you can keep a rental dumpster
             </Link>{' '}
             covers the rental window and extensions.
+            {hasSurvey && (
+              <>
+                {' '}Ready to book?{' '}
+                <a href="#get-quote" className="text-orange underline underline-offset-2 hover:no-underline">
+                  Request a free {city.cityName} quote
+                </a>
+                .
+              </>
+            )}
           </p>
         </div>
       </section>
@@ -620,14 +666,23 @@ export default async function CityPage({ params }: Props) {
             .
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a
-              href="https://form.typeform.com/to/vgtrPHz6"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-orange text-black font-bold text-[15px] px-8 py-4 rounded-full hover:opacity-90 transition-opacity"
-            >
-              Get Dumpster Rental Pricing
-            </a>
+            {hasSurvey ? (
+              <a
+                href="#get-quote"
+                className="inline-block bg-orange text-black font-bold text-[15px] px-8 py-4 rounded-full hover:opacity-90 transition-opacity"
+              >
+                Get a Free Dumpster Rental Quote
+              </a>
+            ) : (
+              <a
+                href="https://form.typeform.com/to/vgtrPHz6"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block bg-orange text-black font-bold text-[15px] px-8 py-4 rounded-full hover:opacity-90 transition-opacity"
+              >
+                Get Dumpster Rental Pricing
+              </a>
+            )}
             <Link
               href="/resources"
               className="inline-block border border-white/30 text-white font-semibold text-[15px] px-8 py-4 rounded-full hover:border-white/60 hover:bg-white/[.05] transition-all"

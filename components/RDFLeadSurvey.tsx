@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import Script from 'next/script'
 import { getLandingPage, getUtmParams, getReferrer } from '@/lib/rdf-attribution'
 
@@ -37,6 +37,8 @@ interface RDFLeadSurveyProps {
   /** Clean article title for attribution — not the full <title> tag. */
   sourceTitle: string
   className?: string
+  /** Optional notice rendered under the survey (e.g. how submitted details are shared). */
+  note?: ReactNode
 }
 
 export default function RDFLeadSurvey({
@@ -46,6 +48,7 @@ export default function RDFLeadSurvey({
   sourcePage,
   sourceTitle,
   className = '',
+  note,
 }: RDFLeadSurveyProps) {
   const instanceId = `${SURVEY_ID}-${placement}`
   const baseSrc = `https://api.leadconnectorhq.com/widget/survey/${SURVEY_ID}`
@@ -118,6 +121,7 @@ export default function RDFLeadSurvey({
             />
           )}
         </div>
+        {note && <p className="mt-4 text-[12px] leading-[1.6] text-[#6B7280]">{note}</p>}
       </div>
       <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="afterInteractive" />
     </div>

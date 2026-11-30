@@ -24,12 +24,12 @@ export function getLandingPage(): string | null {
   }
 }
 
-/** Reads utm_source / utm_medium / utm_campaign from the current URL, if present. */
+/** Reads utm_source / utm_medium / utm_campaign / utm_content from the current URL, if present. */
 export function getUtmParams(): Record<string, string> {
   if (typeof window === 'undefined') return {}
   const params = new URLSearchParams(window.location.search)
   const utm: Record<string, string> = {}
-  for (const key of ['utm_source', 'utm_medium', 'utm_campaign']) {
+  for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
     const value = params.get(key)
     if (value) utm[key] = value
   }

@@ -48,6 +48,8 @@ export interface CityLocation {
   pricingPlacementNote?: string
   /** City-specific planning guides rendered as crawlable links. External links need external: true. */
   localGuides?: { label: string; href: string; external?: boolean }[]
+  /** Embed the RDF GHL quote survey on this page and point quote CTAs at it. */
+  leadSurvey?: boolean
 }
 
 export const cityLocations: CityLocation[] = [
@@ -4019,6 +4021,7 @@ export const cityLocations: CityLocation[] = [
   // ─── HOUSTON ──────────────────────────────────────────────
   {
     slug: 'houston-tx-dumpster-rental',
+    leadSurvey: true,
     cityName: 'Houston',
     stateName: 'Texas',
     stateAbbr: 'TX',
@@ -4238,6 +4241,7 @@ export const cityLocations: CityLocation[] = [
   // ─── BAYTOWN ──────────────────────────────────────────────
   {
     slug: 'baytown-tx-dumpster-rental',
+    leadSurvey: true,
     cityName: 'Baytown',
     stateName: 'Texas',
     stateAbbr: 'TX',
