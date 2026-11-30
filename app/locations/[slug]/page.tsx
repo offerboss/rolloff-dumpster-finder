@@ -78,6 +78,7 @@ export default async function CityPage({ params }: Props) {
   const bannerPartner = allProviders.find(
     (p) => p.featured && p.website && p.banner?.citySlugs.includes(city.slug),
   )
+  const hasBanner = Boolean(bannerPartner?.banner && bannerPartner.website)
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -216,17 +217,28 @@ export default async function CityPage({ params }: Props) {
             ))}
           </div>
         </div>
-        <div className="max-w-[1200px] mx-auto mt-12 rounded-2xl overflow-hidden shadow-sm">
-          <img
-            src="/home-page-images/roll-off-dumpster-rental-residential-cleanout.png"
-            alt={`Roll-off dumpster rental for a home cleanout in ${city.cityName}, ${city.stateAbbr}`}
-            width={1448}
-            height={1086}
-            loading="lazy"
-            className="w-full h-[260px] sm:h-[320px] object-cover"
-          />
-        </div>
+        {!hasBanner && (
+          <div className="max-w-[1200px] mx-auto mt-12 rounded-2xl overflow-hidden shadow-sm">
+            <img
+              src="/home-page-images/roll-off-dumpster-rental-residential-cleanout.png"
+              alt={`Roll-off dumpster rental for a home cleanout in ${city.cityName}, ${city.stateAbbr}`}
+              width={1448}
+              height={1086}
+              loading="lazy"
+              className="w-full h-[260px] sm:h-[320px] object-cover"
+            />
+          </div>
+        )}
       </section>
+
+      {/* ── 2b. Preferred partner banner (paid placement; takes the intro image slot) ── */}
+      {hasBanner && (
+        <PartnerBanner
+          provider={{ ...bannerPartner!, banner: bannerPartner!.banner!, website: bannerPartner!.website! }}
+          cityName={city.cityName}
+          pageSlug={city.slug}
+        />
+      )}
 
       {/* ── 3. Cost (short link to the shared cost guide; local permit note only) ── */}
       <section className="bg-[#F5F4F0] py-16 px-8" id="cost-guide">
@@ -343,13 +355,20 @@ export default async function CityPage({ params }: Props) {
         </div>
       </section>
 
-      {/* ── 6b. Preferred partner banner (paid placement, between two text sections) ── */}
-      {bannerPartner?.banner && bannerPartner.website && (
-        <PartnerBanner
-          provider={{ ...bannerPartner, banner: bannerPartner.banner, website: bannerPartner.website }}
-          cityName={city.cityName}
-          pageSlug={city.slug}
-        />
+      {/* ── 6b. Intro image, relocated here on pages where a partner banner takes its slot ── */}
+      {hasBanner && (
+        <section className="bg-white py-10 px-8">
+          <div className="max-w-[1200px] mx-auto rounded-2xl overflow-hidden shadow-sm">
+            <img
+              src="/home-page-images/roll-off-dumpster-rental-residential-cleanout.png"
+              alt={`Roll-off dumpster rental for a home cleanout in ${city.cityName}, ${city.stateAbbr}`}
+              width={1448}
+              height={1086}
+              loading="lazy"
+              className="w-full h-[260px] sm:h-[320px] object-cover"
+            />
+          </div>
+        </section>
       )}
 
       {/* ── 7. What Can / Cannot Go In ─────────────────────── */}
