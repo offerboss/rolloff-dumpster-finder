@@ -33,6 +33,9 @@ export default function PartnerBanner({ provider, cityName, pageSlug }: Props) {
             className="block w-full h-auto"
           />
         </a>
+        {banner.disclaimer?.citySlugs.includes(pageSlug) && (
+          <p className="text-center mt-3 text-[11px] leading-[1.5] text-[#9CA3AF]">{banner.disclaimer.text}</p>
+        )}
         {provider.callTrackingPhone && (
           <p className="text-center mt-4 text-[15px] text-charcoal">
             <a

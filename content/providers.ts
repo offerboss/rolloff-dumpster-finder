@@ -34,6 +34,8 @@ export interface Provider {
     height: number
     utmCampaign: string
     citySlugs: string[]
+    /** Small note rendered directly below the banner on the listed city pages. */
+    disclaimer?: { text: string; citySlugs: string[] }
   }
 }
 
@@ -6437,15 +6439,21 @@ export const texasProviders: Provider[] = [
       height: 941,
       utmCampaign: 'no_bull_preferred_partner',
       // Only RDF pages inside the partner's confirmed service area.
-      // Intentionally excluded pending confirmation of municipal hauling restrictions:
-      // Mont Belvieu (City C&D hauler permit), Pasadena (Waste Management designated
-      // commercial provider), Dayton (City hauler contract with Frontier).
+      // Mont Belvieu is intentionally excluded (City C&D hauler permit); leave unchanged.
       citySlugs: [
         'houston-tx-dumpster-rental',
         'baytown-tx-dumpster-rental',
+        'pasadena-tx-dumpster-rental',
         'la-porte-tx-dumpster-rental',
         'crosby-tx-dumpster-rental',
+        'dayton-tx-dumpster-rental',
       ],
+      // Pasadena and Dayton have City hauler arrangements (Waste Management; Frontier).
+      // No Bull advertises both as service areas; the note tells readers to confirm availability.
+      disclaimer: {
+        text: 'Contact No Bull Waste Solutions directly to confirm dumpster availability at your project address. Local service restrictions may apply.',
+        citySlugs: ['pasadena-tx-dumpster-rental', 'dayton-tx-dumpster-rental'],
+      },
     },
   },
   // ─── DALLAS-FORT WORTH / NORTH TEXAS ───────────────────────────────────────
