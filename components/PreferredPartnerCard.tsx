@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Provider } from '@/content/providers'
-import { partnerLink } from '@/lib/partner-links'
+import { partnerLink, telHref } from '@/lib/partner-links'
 
 type Props = {
   provider: Provider
@@ -53,6 +53,16 @@ export default function PreferredPartnerCard({ provider, cityName, placement, di
                 </div>
               )}
             </dl>
+            {provider.callTrackingPhone && (
+              <p className="mt-4 text-[14px]">
+                <a
+                  href={telHref(provider.callTrackingPhone)}
+                  className="font-bold text-charcoal underline underline-offset-2 hover:text-orange transition-colors"
+                >
+                  Call {provider.callTrackingPhone}
+                </a>
+              </p>
+            )}
           </div>
           {provider.website && (
             <a

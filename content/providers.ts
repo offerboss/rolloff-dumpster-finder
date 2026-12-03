@@ -19,6 +19,12 @@ export interface Provider {
   verified: boolean
   listingStatus?: string
   sourceNote?: string
+  /**
+   * Call tracking number for paid placements. When set, it renders as a click-to-call link on
+   * every featured placement (city page banner and preferred partner card). Leave null until the
+   * tracking number is purchased; null renders nothing new.
+   */
+  callTrackingPhone?: string | null
   /** City page slugs where a featured (paid) partner card renders. */
   featuredCitySlugs?: string[]
   /** Clickable partner banner shown below the intro on the listed city pages. */
@@ -6419,6 +6425,11 @@ export const texasProviders: Provider[] = [
     logoUrl: null, ctaLink: null, verified: true,
     listingStatus: 'Preferred Partner',
     sourceNote: 'Preferred Partner agreement signed 2026-11-27. Service areas from the partner website.',
+    // Single source for No Bull's call tracking number across all featured placements.
+    // A Houston-area tracking number will be purchased through the Rental Growth Systems
+    // GoHighLevel account. Do not fill in until the number is supplied. The current banner
+    // image still shows (281) 413-7303; a reusable banner without it is being redesigned.
+    callTrackingPhone: null,
     featuredCitySlugs: ['houston-tx-dumpster-rental'],
     banner: {
       src: '/RDF-Images/no-bull-houston-dumpster-rental-banner.webp',
@@ -6426,7 +6437,15 @@ export const texasProviders: Provider[] = [
       height: 941,
       utmCampaign: 'no_bull_preferred_partner',
       // Only RDF pages inside the partner's confirmed service area.
-      citySlugs: ['houston-tx-dumpster-rental', 'baytown-tx-dumpster-rental'],
+      // Intentionally excluded pending confirmation of municipal hauling restrictions:
+      // Mont Belvieu (City C&D hauler permit), Pasadena (Waste Management designated
+      // commercial provider), Dayton (City hauler contract with Frontier).
+      citySlugs: [
+        'houston-tx-dumpster-rental',
+        'baytown-tx-dumpster-rental',
+        'la-porte-tx-dumpster-rental',
+        'crosby-tx-dumpster-rental',
+      ],
     },
   },
   // ─── DALLAS-FORT WORTH / NORTH TEXAS ───────────────────────────────────────

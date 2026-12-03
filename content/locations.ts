@@ -4687,6 +4687,880 @@ export const cityLocations: CityLocation[] = [
     ],
   },
 
+
+  // ─── PASADENA ─────────────────────────────────────────────
+  {
+    slug: 'pasadena-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Pasadena',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Pasadena, TX: Sizes, Costs & City Rules',
+    metaDescription:
+      'Pasadena dumpster rental: when a roof needs a City permit, what bulk pickup and the City landfill take, who handles roll-offs, and sizes for remodels.',
+    primaryKeyword: 'pasadena dumpster rental',
+    secondaryKeywords: [
+      'dumpster rental pasadena tx',
+      'pasadena construction dumpster rental',
+      'roll off dumpster pasadena',
+      'roll off dumpster pasadena tx',
+      'rolloff dumpsters pasadena',
+      'roll offs pasadena tx',
+      'residential dumpster rental pasadena tx',
+      '10 yard dumpster rental pasadena',
+      '20 yard dumpster rental pasadena tx',
+      '30 yard dumpster rental pasadena',
+    ],
+    heroH1: 'Dumpster Rental in Pasadena, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Pasadena for roofing tear-offs, remodels, storm cleanup, and home cleanouts, from Golden Acres and Deepwater to the Clear Lake side of town.',
+    introParagraphs: [
+      'Pasadena is a refinery town with 151,950 people. Refineries showed up on the Ship Channel by 1920, and the houses followed. The city went from 22,483 people in 1950 to 89,957 in 1970. That puts a lot of homes in Pasadena Gardens, Red Bluff Terrace, and Golden Acres at 55 to 75 years old. Original kitchens, second roofs, and garages full of somebody else\'s tools are the normal job here.',
+      'Weather adds work. An EF3 tornado hit northwestern Pasadena in January 2023, and Gulf storms take out fences and shingles across town most years. Roofing is the job where the City rule matters. Pasadena requires a permit when you replace or repair more than 25% of a roof. The residential roofing permit is $40 per structure. Start the job without one and the fee doubles, plus a $25 administrative fee.',
+      'Check what the City will haul before you rent. Pasadena has three trash collectors: City crews, Frontier Waste Solutions, and Waste Management. Frontier areas get bulk and brush pickup every two weeks, including furniture, mattresses, and fence material. None of them take debris from a contractor. Residents can also take one 2-cubic-yard load a month to the City landfill on Old Genoa-Red Bluff Road, with a driver\'s license and an original water bill. Bigger loads start at $140.',
+      'For roll-offs, the City\'s waste page points residents to Waste Management, which the City names its designated provider for commercial waste. It does not say other roll-off companies are barred. Ask the Permit Department at 713-475-5575 what your job needs, then confirm the company you hire serves inside Pasadena city limits. Rolloff Dumpster Finder lists roll-off companies that cover Pasadena and east Harris County.',
+    ],
+    pricingGuide: [
+      {
+        size: '10 Yard',
+        uses: 'Garage cleanouts, single-room remodels, fence replacement, shed teardowns',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '15 Yard',
+        uses: 'Bathroom remodels, flooring removal, medium cleanouts, yard debris',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '20 Yard',
+        uses: 'Residential roofing tear-offs, kitchen remodels, full-home and estate cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '30 Yard',
+        uses: 'Whole-house renovations, storm gut-outs, mixed construction waste',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '40 Yard',
+        uses: 'New construction, commercial renovation, large demolition jobs',
+        range: 'Flat-rate quote; ask included tons',
+      },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Pasadena requires a roofing permit when more than 25% of a roof is replaced or repaired, at $40 per house. Bulk pickup does not take contractor debris, and shingles are heavy. A 20-yard covers most single-story tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '02',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Homes from the 1950s and 1960s in Pasadena Gardens, Parkview Manor, and Red Bluff Terrace are on their second or third kitchen. Cabinets and counters fill a bin fast, and tile is dense. A 15-yard handles a bathroom. A full kitchen usually needs a 20.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Frontier bulk pickup takes furniture and mattresses every two weeks in its service areas. That works for a few pieces. A full house moves faster in one 15 or 20-yard bin than in six pickup cycles.',
+      },
+      {
+        number: '04',
+        name: 'Construction Debris',
+        description:
+          'Framing scrap, drywall, and packaging from builds and additions. City bulk pickup excludes contractor debris, and the City landfill allowance is for residents\' own household refuse. A roll-off is the standard answer on a job site.',
+      },
+      {
+        number: '05',
+        name: 'Storm & Tornado Cleanup',
+        description:
+          'Wind damage brings down fences, carports, and roofs together. Separate brush from building material, because pickup crews and disposal sites treat them differently. A 20 or 30-yard handles most single-home cleanups.',
+      },
+      {
+        number: '06',
+        name: 'Demolition',
+        description:
+          'Tearing down a garage, shed, or carport needs a City demolition permit. It is $50 for residential work, on top of the normal building permit fee, and it is good for 30 days. Concrete slabs go in a separate, smaller bin because of weight.',
+      },
+      {
+        number: '07',
+        name: 'Estate Cleanouts',
+        description:
+          'Long-held houses in Golden Acres and Deepwater tend to have full garages, sheds, and back rooms. A 20-yard usually handles a whole house with one delivery and one pull.',
+      },
+      {
+        number: '08',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'There are no basements here, so the garage takes that job. A 10-yard handles most one-car garages. Add a shed teardown and a 15-yard makes more sense.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Fence Lines',
+        description:
+          'Frontier takes fence material and brush on bulk weeks. A full fence replacement or a big tree job goes past what a curb pile should hold. Ask the provider whether the disposal site takes green waste before loading a bin with it.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Pasadena depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default in Pasadena. Most residential streets have no alleys, so the bin sits on the driveway or another flat, solid spot.',
+      'Put boards under the container on newer concrete or pavers. Ask whether the provider brings them.',
+      'For street placement or any permit question, call the Permit Department at 713-475-5575 before delivery. Permits are issued at City Hall, 1149 Ellsworth, and not after 4:30 p.m.',
+      'Leave the curb clear on bulk and brush weeks. Frontier collects piles set out by 7 a.m. on your scheduled day, so do not park the bin where the pile has to go.',
+      'Some deed-restricted subdivisions limit how long a bin can sit in view. Check before you book a long rental.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Old Downtown',
+      'Pasadena Gardens',
+      'Golden Acres',
+      'Deepwater',
+      'Red Bluff Terrace',
+      'Parkview Manor',
+      'Parkview Estates',
+      'Allendale',
+      'Burke Meadows',
+      'Burkeshire',
+      'Baywood Oaks',
+      'Brookwood',
+      'Country Meadows',
+      'Pasadena River Oaks',
+      'Village Grove',
+      'El Jardin del Mar',
+    ],
+    nearbyCities: [
+      'Houston',
+      'Deer Park',
+      'La Porte',
+      'South Houston',
+      'Baytown',
+      'Pearland',
+      'Galena Park',
+      'Channelview',
+      'Seabrook',
+      'Webster',
+      'League City',
+      'Friendswood',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Pasadena?',
+        answer:
+          'It depends on the size, the rental days, and the tons included. Most Pasadena quotes are flat-rate, covering delivery, pickup, and a weight allowance. Get the overage rate per ton and the extra-day rate in writing. Shingles, tile, and wet drywall use up included tons fastest.',
+      },
+      {
+        question: 'Do I need a permit to replace my roof in Pasadena?',
+        answer:
+          'Yes, if more than 25% of the roof is replaced or repaired. The residential roofing permit is $40 per structure. Work that starts before the permit is issued pays double the fee plus $25. Call the Permit Department at 713-475-5575.',
+      },
+      {
+        question: 'Can I use any roll-off company inside Pasadena city limits?',
+        answer:
+          'The City\'s waste page sends residents to Waste Management for roll-offs on residential construction, and names Waste Management its designated provider for commercial waste. It does not say other companies are barred. Ask the Permit Department what applies to your job, and ask the rental company whether it serves inside city limits.',
+      },
+      {
+        question: 'Can I haul debris to the Pasadena landfill myself?',
+        answer:
+          'For small loads, yes. Residents get one 2-cubic-yard load a month, about a half-ton pickup, with a Texas driver\'s license and an original Pasadena water bill. Loads must be tarped, or there is a $10 surcharge. You also need a hard hat and safety vest. Bigger loads start at $140.',
+      },
+      {
+        question: 'What size dumpster do I need for a Pasadena home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10-yard. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'What about concrete, dirt, or brick in Pasadena?',
+        answer:
+          'Dense material hits the weight limit at about half the container volume. Some providers want concrete and dirt in a separate, smaller bin. Tell the provider exactly what you are hauling before they quote.',
+      },
+      {
+        question: 'How quickly can I get dumpster delivery in Pasadena?',
+        answer:
+          'It depends on the provider and the week. Many companies deliver within a day or two in a normal week. After a storm, every bin in east Harris County goes out at once. Book as soon as you know the scope.',
+      },
+      {
+        question: 'Do you cover Deer Park, La Porte, South Houston, and nearby cities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Pasadena, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in Pasadena?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask for the extra-day rate before you book. Remodels almost always run longer than planned.',
+      },
+      {
+        question: 'Are there items I cannot put in a Pasadena dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. The City Sanitation Department at 713-475-7884 handles appliance pickup and household hazardous waste questions. Homes built before 1978 may have lead paint, so test before you demo.',
+      },
+    ],
+    latitude: 29.6911,
+    longitude: -95.2091,
+    localGuides: [
+      { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Houston-area dumpster rental costs', href: '/resources/texas-dumpster-rental-cost#houston' },
+      { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
+      { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
+      { label: 'City of Pasadena bulk pickup and roll-off guidance', href: 'https://www.pasadenatx.gov/926/Frontier-Waste-Solutions-Information', external: true },
+      { label: 'City of Pasadena permit fee schedule', href: 'https://www.pasadenatx.gov/2002/Fee-Schedule', external: true },
+    ],
+    pricingPlacementNote:
+      'In Pasadena, add permit costs to the bin price when the job needs one: $40 for a residential roofing permit, and $50 for a residential demolition permit on top of the building permit fee.',
+  },
+
+  // ─── LA PORTE ─────────────────────────────────────────────
+  {
+    slug: 'la-porte-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'La Porte',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in La Porte, TX: Sizes, Costs & City Rules',
+    metaDescription:
+      'La Porte dumpster rental: what the 10-cubic-yard heavy trash limit covers, what the City will not take, Shoreacres changes, and sizes for roofs and remodels.',
+    primaryKeyword: 'la porte dumpster rental',
+    secondaryKeywords: [
+      'dumpster rental la porte tx',
+      'la porte construction dumpster rental',
+      'roll off dumpster la porte',
+      'roll off dumpster la porte tx',
+      'rolloff dumpsters la porte',
+      'roll offs la porte tx',
+      'residential dumpster rental la porte',
+      '10 yard dumpster rental la porte',
+      '20 yard dumpster rental la porte tx',
+      '30 yard dumpster rental la porte',
+    ],
+    heroH1: 'Dumpster Rental in La Porte, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in La Porte for roofing, remodels, storm cleanup, and home cleanouts, from Sylvan Beach and Lomax to Shoreacres and the Fairmont Parkway corridor.',
+    introParagraphs: [
+      'La Porte sits on the northwest end of Galveston Bay, with 35,124 people at the 2020 census. It started in 1892 as a bay resort. Sylvan Beach drew crowds through the 1920s and 1930s, until a 1943 hurricane wrecked most of it. The town that grew up behind it now works at Barbours Cut, the Bayport Industrial District, and the Battleground Industrial District. Older homes near Main Street and the bay are due for roofs and kitchens. Newer subdivisions off Fairmont Parkway are not far behind.',
+      'La Porte\'s heavy trash pickup does more than most cities. It takes building debris, brush, appliances, and up to 2 small car tires. The limit is 10 cubic yards per pile, about 6 feet wide, 6 feet high, and 8 feet long. Anything over that is left at the curb. It does not take rocks, brick, ceramic tile, concrete, dirt, ashes, or paint.',
+      'That changes the math on small jobs. A fence line or a carpet tear-out can wait for your heavy trash date. Set it behind the curb no earlier than 5 days before, and by 7 a.m. on the first day. A tiled bathroom, a roof, or anything over 10 yards needs a roll-off. So does any job on a deadline, because heavy trash runs by zone on the City\'s schedule.',
+      'Shoreacres joined La Porte in 2026. Its trash moved from Decker Dispose-All to City crews on November 2, 2026, so heavy trash there now follows the La Porte schedule. Rolloff Dumpster Finder lists roll-off companies that cover La Porte and east Harris County. Confirm the delivery address and the included tons before you book.',
+    ],
+    pricingGuide: [
+      {
+        size: '10 Yard',
+        uses: 'Tiled bathroom demos, concrete and brick in small amounts, garage cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '15 Yard',
+        uses: 'Bathroom and flooring remodels, medium cleanouts, deck removal',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '20 Yard',
+        uses: 'Residential roofing tear-offs, kitchen remodels, full-home and estate cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '30 Yard',
+        uses: 'Whole-house renovations, storm gut-outs, mixed construction waste',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '40 Yard',
+        uses: 'New construction, commercial renovation, large demolition jobs',
+        range: 'Flat-rate quote; ask included tons',
+      },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'A roof is well past the 10-cubic-yard heavy trash limit, and two layers of shingles weigh more than people expect. A 20-yard covers most residential tear-offs. La Porte publishes a roofing policy and certification letter, so ask your roofer to handle the City paperwork.',
+      },
+      {
+        number: '02',
+        name: 'Tile & Bathroom Remodels',
+        description:
+          'City heavy trash will not take ceramic tile. That one rule sends most bathroom remodels to a roll-off. Tile is dense, so a 10 or 15-yard is usually enough by volume. Watch the weight.',
+      },
+      {
+        number: '03',
+        name: 'Storm & Surge Cleanup',
+        description:
+          'Bayfront homes near Sylvan Beach and Shoreacres take the first hit from Gulf storms. Wet drywall, insulation, and carpet come out fast. A 20-yard handles most single-story gut-outs, and a 30 handles a two-story.',
+      },
+      {
+        number: '04',
+        name: 'Home Cleanouts',
+        description:
+          'Heavy trash takes up to 10 cubic yards on your zone\'s dates. A full house is usually more than that, and the leftover pile sits until next time. A 15 or 20-yard clears it in one weekend.',
+      },
+      {
+        number: '05',
+        name: 'Construction Debris',
+        description:
+          'Framing scrap, drywall, and packaging from new homes and additions. The City\'s floodplain permit packet says roll-offs must sit on the construction site or a staging area. Plan the bin location with the rest of the site.',
+      },
+      {
+        number: '06',
+        name: 'Kitchen Remodels',
+        description:
+          'Cabinets and counters fill a pile fast, and a tiled backsplash or floor is excluded from heavy trash. A 20-yard handles most full kitchens. Tell the provider about tile before they quote.',
+      },
+      {
+        number: '07',
+        name: 'Estate Cleanouts',
+        description:
+          'Long-held homes in Lomax and near the bay tend to have full garages and sheds. A 20-yard keeps the job to one delivery and one pull, instead of waiting out several heavy trash cycles.',
+      },
+      {
+        number: '08',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements here, so the garage holds everything. A 10-yard handles most one-car garages. A small load of furniture and boxes may fit the heavy trash limit instead.',
+      },
+      {
+        number: '09',
+        name: 'Concrete, Brick & Dirt',
+        description:
+          'Patio slabs, brick borders, and fill dirt are all excluded from City pickup. They are also heavy. Most providers want them in a small, separate bin. Ask before you load.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in La Porte depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default in La Porte. Most residential streets have no alleys, so the bin goes on the driveway or another flat, solid spot.',
+      'Put boards under the container on newer concrete or pavers. Ask whether the provider brings them.',
+      'For street placement or permit questions, call Inspection Services at 281-470-5073 before delivery. The office is at 604 W. Fairmont Parkway.',
+      'On construction sites that need a floodplain development permit, the City requires roll-offs to sit on the site or a staging area.',
+      'Keep the bin off your heavy trash spot. Piles go behind the curb, not in the street, so leave room for them.',
+      'Low lots near the bay stay soft after heavy rain. A loaded roll-off on wet ground leaves ruts, so ask the driver to place it on pavement.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Downtown Main Street',
+      'Sylvan Beach',
+      'Lomax',
+      'Shoreacres',
+      'Bayshore',
+      'College Park',
+      'Fairmont Parkway corridor',
+      'Spencer Highway corridor',
+      'Highway 146 corridor',
+      'Battleground Road area',
+    ],
+    nearbyCities: [
+      'Pasadena',
+      'Deer Park',
+      'Baytown',
+      'Morgan\'s Point',
+      'Seabrook',
+      'Houston',
+      'League City',
+      'Webster',
+      'Kemah',
+      'Mont Belvieu',
+      'Highlands',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in La Porte?',
+        answer:
+          'It depends on the size, the rental days, and the tons included. Most quotes are flat-rate, covering delivery, pickup, and a weight allowance. Get the overage rate per ton and the extra-day rate in writing. Tile, concrete, and shingles use up included tons fastest.',
+      },
+      {
+        question: 'Will La Porte heavy trash pickup take my remodel debris?',
+        answer:
+          'Some of it. Heavy trash takes building debris up to 10 cubic yards per pile, about 6 by 6 by 8 feet. It does not take rocks, brick, ceramic tile, concrete, dirt, ashes, paint, or hazardous materials. Anything over 10 yards is left behind.',
+      },
+      {
+        question: 'Do I need a dumpster or can I wait for heavy trash day?',
+        answer:
+          'If the job is under 10 cubic yards, has no tile or masonry, and can wait for your zone\'s dates, wait. If it is a roof, a tiled room, or a deadline job, rent a roll-off. Public Works at 281-471-9650 can confirm your dates.',
+      },
+      {
+        question: 'Does Shoreacres follow La Porte trash rules now?',
+        answer:
+          'Yes. Shoreacres joined La Porte in 2026, and City crews took over its trash from Decker Dispose-All on November 2, 2026. Heavy trash in Shoreacres now follows the City schedule.',
+      },
+      {
+        question: 'What size dumpster do I need for a La Porte home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10-yard. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in La Porte?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, so confirm the included tons before the crew starts loading.',
+      },
+      {
+        question: 'How quickly can I get dumpster delivery in La Porte?',
+        answer:
+          'It depends on the provider and the week. Many companies deliver within a day or two in a normal week. After a Gulf storm, lead times stretch across the bay area. Book as soon as you know the scope.',
+      },
+      {
+        question: 'Do you cover Pasadena, Deer Park, Seabrook, and nearby cities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around La Porte, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in La Porte?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask for the extra-day rate before you book. Storm cleanups and remodels run long.',
+      },
+      {
+        question: 'Are there items I cannot put in a La Porte dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Homes built before 1978 may have lead paint, so test before you demo.',
+      },
+    ],
+    latitude: 29.6658,
+    longitude: -95.0194,
+    localGuides: [
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Houston-area dumpster rental costs', href: '/resources/texas-dumpster-rental-cost#houston' },
+      { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
+      { label: '20 yard dumpster guide for roofs and gut-outs', href: '/resources/20-yard-dumpster-rental' },
+      { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
+      { label: 'City of La Porte heavy trash rules', href: 'https://www.laportetx.gov/416/Heavy-Trash-Collection', external: true },
+      { label: 'City of La Porte building permits', href: 'https://www.laportetx.gov/1453/Building-Permit-Services-Center', external: true },
+    ],
+    pricingPlacementNote:
+      'In La Porte, City heavy trash takes up to 10 cubic yards of building debris per pile at no extra charge, but not tile, brick, or concrete. Small jobs without those materials may not need a roll-off at all.',
+  },
+
+  // ─── CROSBY ───────────────────────────────────────────────
+  {
+    slug: 'crosby-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Crosby',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Crosby, TX: Sizes, Costs & County Rules',
+    metaDescription:
+      'Crosby dumpster rental: no city trash service, Harris County floodplain permits near the San Jacinto River, HHW drop-off, and sizes for roofs and cleanouts.',
+    primaryKeyword: 'crosby dumpster rental',
+    secondaryKeywords: [
+      'dumpster rental crosby tx',
+      'crosby construction dumpster rental',
+      'roll off dumpster crosby',
+      'roll off dumpster crosby tx',
+      'rolloff dumpsters crosby',
+      'roll offs crosby tx',
+      'residential dumpster rental crosby tx',
+      '10 yard dumpster rental crosby',
+      '20 yard dumpster rental crosby tx',
+      '30 yard dumpster rental crosby',
+    ],
+    heroH1: 'Dumpster Rental in Crosby, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Crosby for roofing, flood repairs, land clearing, and home cleanouts, from Newport and Barrett Station to the FM 2100 corridor and out toward Huffman.',
+    introParagraphs: [
+      'Crosby is not a city. It is an unincorporated community in northeast Harris County, about 22 miles east-northeast of downtown Houston. There is no city trash department, no city heavy trash day, and no city permit office. Trash service comes from a MUD, an HOA contract, or a private hauler you pay yourself. So the first question on any Crosby job is who, if anyone, already picks up your bulk items.',
+      'The rules that do apply come from Harris County. Much of Crosby sits near the San Jacinto River. A Harris County floodplain development permit is required for all work in the floodplain. A home in the Special Flood Hazard Area needs a residential permit for any work, including grading, filling, and construction. A house that took significant flood damage may have to meet current standards before it is rebuilt. Call the County permit office at 713-274-3900 before you gut a flooded house.',
+      'Lots run bigger out here. Neighborhoods like Newport sit next to acreage along FM 2100 and US 90, and acreage brings different jobs. Barns, sheds, fence lines, and cleared brush show up more often than in Houston proper. Harris County\'s household hazardous waste program is free to unincorporated residents. It does not take shingles, wood, tile, construction debris, furniture, or appliances.',
+      'Rolloff Dumpster Finder lists roll-off companies that cover Crosby, Huffman, and east Harris County. Some are based in Crosby, Baytown, or Mont Belvieu. Others run trucks from Houston. Confirm the delivery address, the included tons, and whether the driver can reach a spot on a long or soft driveway before you book.',
+    ],
+    pricingGuide: [
+      {
+        size: '10 Yard',
+        uses: 'Garage cleanouts, small fence sections, shed teardowns, concrete in small amounts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '15 Yard',
+        uses: 'Bathroom remodels, flooring removal, medium cleanouts, brush and yard debris',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '20 Yard',
+        uses: 'Residential roofing tear-offs, kitchen remodels, flood gut-outs, full-home cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '30 Yard',
+        uses: 'Whole-house flood gut-outs, barn and outbuilding teardowns, property cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '40 Yard',
+        uses: 'New construction, land clearing, large demolition jobs',
+        range: 'Flat-rate quote; ask included tons',
+      },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Flood Gut-Outs',
+        description:
+          'Homes near the San Jacinto River flood in big storms. Wet drywall, insulation, carpet, and cabinets come out fast. Check the Harris County floodplain permit before rebuilding. A 20-yard handles most single-story gut-outs, and a 30 handles a two-story.',
+      },
+      {
+        number: '02',
+        name: 'Roofing Tear-Offs',
+        description:
+          'No city curbside service means nobody hauls shingles for you. A 20-yard covers most residential tear-offs. Ask how many tons are included, because two layers weigh more than people expect.',
+      },
+      {
+        number: '03',
+        name: 'Barn & Outbuilding Teardowns',
+        description:
+          'Old barns, sheds, and carports on acreage lots along FM 2100 and US 90. Wood framing and metal roofing fill a 30-yard quickly. Ask the provider about metal, because some disposal sites want it separate.',
+      },
+      {
+        number: '04',
+        name: 'Home Cleanouts',
+        description:
+          'Without a city heavy trash day, a full house goes in a bin or in many truck trips. A 15 or 20-yard clears most homes in a weekend. Check your MUD or HOA first, since some include bulk pickup.',
+      },
+      {
+        number: '05',
+        name: 'Construction Debris',
+        description:
+          'Framing scrap, drywall, and packaging from new homes around Crosby and Huffman. A builder or owner-builder needs a roll-off on site from the first framing load to final cleanup.',
+      },
+      {
+        number: '06',
+        name: 'Land Clearing & Brush',
+        description:
+          'Clearing a lot or a fence line produces brush faster than any curb pile can take. Ask the provider whether the disposal site accepts green waste in a roll-off before loading. Root balls and dirt are heavy.',
+      },
+      {
+        number: '07',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Cabinets, counters, tile, and fixtures. Tile is dense, so tell the provider before they quote. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '08',
+        name: 'Fence Replacement',
+        description:
+          'Long fence runs on acreage lots go past a typical backyard job. A 10-yard covers a standard backyard. A pasture fence with posts may need a 15 or 20.',
+      },
+      {
+        number: '09',
+        name: 'Estate Cleanouts',
+        description:
+          'Long-held family properties often have a house, a garage, and a shop or two. A 30-yard keeps the job to one delivery and one pull.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Crosby depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default. On acreage, the bin can go almost anywhere a roll-off truck can reach and back out of.',
+      'Long gravel or dirt driveways go soft after rain. A loaded roll-off on wet ground leaves ruts, and a stuck truck costs extra. Ask the driver to place it on a firm surface.',
+      'Crosby has no city permit office. For a county road right-of-way or floodplain question, call the Harris County permit office at 713-274-3900.',
+      'Deed-restricted subdivisions often limit how long a bin can sit in view. Check the HOA rules before you book a long rental.',
+      'Watch for overhead power lines on rural lots. A roll-off truck needs clear space above to lift and set the container.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Newport',
+      'Barrett Station',
+      'Downtown Crosby',
+      'FM 2100 corridor',
+      'US 90 corridor',
+      'Crosby-Lynchburg Road area',
+      'San Jacinto River area',
+      'Lake Houston area',
+    ],
+    nearbyCities: [
+      'Huffman',
+      'Highlands',
+      'Baytown',
+      'Channelview',
+      'Humble',
+      'Atascocita',
+      'Kingwood',
+      'Sheldon',
+      'Dayton',
+      'Mont Belvieu',
+      'Houston',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Crosby?',
+        answer:
+          'It depends on the size, the rental days, the tons included, and how far the truck drives. Most quotes are flat-rate, covering delivery, pickup, and a weight allowance. Get the overage rate per ton and the extra-day rate in writing.',
+      },
+      {
+        question: 'Does Crosby have city trash or heavy trash pickup?',
+        answer:
+          'No. Crosby is unincorporated, so there is no city service. Trash comes through a MUD, an HOA contract, or a private hauler. Check yours for bulk item rules before you rent. If it does not take construction debris, a remodel or a roof needs a roll-off.',
+      },
+      {
+        question: 'Do I need a permit to repair a flooded house in Crosby?',
+        answer:
+          'Often, yes. Harris County requires a floodplain development permit for all work in the floodplain. A home in the Special Flood Hazard Area needs a residential permit for any work. Significant flood damage can trigger current standards. Call the County at 713-274-3900 before you rebuild.',
+      },
+      {
+        question: 'Can I take shingles or remodel debris to the county HHW facility?',
+        answer:
+          'No. Harris County household hazardous waste collection is free for unincorporated residents, but it does not take shingles, wood, tile, construction debris, furniture, or appliances. It takes chemicals and up to 4 tires per household a month.',
+      },
+      {
+        question: 'What size dumpster do I need for a Crosby home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. If there is a barn or shop on the property too, a 30-yard is safer. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can a roll-off truck reach my property?',
+        answer:
+          'Usually, if the truck has firm ground, room to back in, and clear space overhead. Tell the provider about a long gravel driveway, a narrow gate, or a soft yard before delivery day.',
+      },
+      {
+        question: 'How quickly can I get dumpster delivery in Crosby?',
+        answer:
+          'It depends on the provider and the week. Companies based in east Harris County can often deliver within a day or two. After a flood, demand spikes across the area. Book as soon as you know the scope.',
+      },
+      {
+        question: 'Do you cover Huffman, Highlands, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Crosby, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in Crosby?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask for the extra-day rate before you book. Flood repairs and land clearing almost always run long.',
+      },
+      {
+        question: 'Are there items I cannot put in a Crosby dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Harris County household hazardous waste collection takes many of those for free. Homes built before 1978 may have lead paint, so test before you demo.',
+      },
+    ],
+    latitude: 29.9119,
+    longitude: -95.0622,
+    localGuides: [
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Dayton dumpster rental guide', href: '/locations/dayton-tx-dumpster-rental' },
+      { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
+      { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
+      { label: '20 yard dumpster guide for roofs and gut-outs', href: '/resources/20-yard-dumpster-rental' },
+      { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
+      { label: 'Harris County floodplain permits', href: 'https://oce.harriscountytx.gov/Services/Permits/Floodplain-Management', external: true },
+      { label: 'Harris County household hazardous waste FAQ', href: 'https://oce.harriscountytx.gov/Services/Household-Hazardous-Waste/FAQ', external: true },
+    ],
+    pricingPlacementNote:
+      'In Crosby, distance matters more than in the city. A long drive from the hauler\'s yard or a hard-to-reach acreage lot can change the quote, so give the exact address when you ask.',
+  },
+
+  // ─── DAYTON ───────────────────────────────────────────────
+  {
+    slug: 'dayton-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Dayton',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Dayton, TX: Sizes, Costs & City Rules',
+    metaDescription:
+      'Dayton, TX dumpster rental: new home construction off the Grand Parkway, City trash through Frontier Waste Solutions, and sizes for roofs and remodels.',
+    primaryKeyword: 'dayton dumpster rental',
+    secondaryKeywords: [
+      'dumpster rental dayton tx',
+      'dayton construction dumpster rental',
+      'roll off dumpster dayton',
+      'roll off dumpster dayton tx',
+      'rolloff dumpsters dayton',
+      'roll offs dayton tx',
+      'residential dumpster rental dayton tx',
+      '10 yard dumpster rental dayton tx',
+      '20 yard dumpster rental dayton tx',
+      '30 yard dumpster rental dayton tx',
+    ],
+    heroH1: 'Dumpster Rental in Dayton, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Dayton for new home construction, roofing, remodels, and cleanouts, from downtown and North Cleveland Street out to the Grand Parkway and US 90.',
+    introParagraphs: [
+      'Dayton is a Liberty County railroad town that is turning into a Houston suburb. It started in 1831 as West Liberty, three miles west of the Trinity River. It had 8,777 people at the 2020 census. US 90 runs west to Crosby and Houston, SH 146 runs south to Baytown, and the Grand Parkway now meets US 90 on the west side of town.',
+      'The Grand Parkway is why the builders came. Trinity Landing covers 309 acres along US 90 near the Parkway. M/I Homes and Meritage Homes bought the land in 2026 and plan about 1,000 homes on 45, 50, and 60-foot lots. New houses mean framing scrap, drywall, and packaging on every lot, and a roll-off on every site.',
+      'Older Dayton is a different job. Houses near downtown and North Cleveland Street are getting new roofs, new kitchens, and estate cleanouts. City trash is handled by Frontier Waste Solutions under a contract that started July 1, 2020. It covers weekly cart pickup plus bulky item and brush removal. Construction debris from a remodel or a roof is a roll-off job.',
+      'Inside city limits, ask before you book. Some Texas cities give their trash hauler the roll-off business too. The City of Dayton\'s rules on that were not available to check, so call City Hall and ask whether a private roll-off company may serve your address. Outside city limits, in Liberty County, private companies work as usual. Rolloff Dumpster Finder lists roll-off companies that cover Dayton, Crosby, and Mont Belvieu.',
+    ],
+    pricingGuide: [
+      {
+        size: '10 Yard',
+        uses: 'Garage cleanouts, small fence sections, shed teardowns, concrete in small amounts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '15 Yard',
+        uses: 'Bathroom remodels, flooring removal, medium cleanouts, yard debris',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '20 Yard',
+        uses: 'Residential roofing tear-offs, kitchen remodels, full-home and estate cleanouts',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '30 Yard',
+        uses: 'New home framing and drywall, whole-house renovations, outbuilding teardowns',
+        range: 'Flat-rate quote; ask included tons',
+      },
+      {
+        size: '40 Yard',
+        uses: 'Production home building, commercial renovation, large demolition jobs',
+        range: 'Flat-rate quote; ask included tons',
+      },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'New Home Construction',
+        description:
+          'Subdivisions near the Grand Parkway and US 90 produce framing scrap, drywall, and packaging on every lot. A 30-yard is common for a single house. Builders running several lots often swap bins on a schedule.',
+      },
+      {
+        number: '02',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Shingles are construction debris, so cart and bulk pickup will not take them. A 20-yard covers most residential tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Frontier handles bulky items for City customers. That works for a few pieces of furniture. A full house moves faster in one 15 or 20-yard bin.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Older homes near downtown are on their second or third kitchen. Cabinets, counters, and tile fill a bin fast, and tile is dense. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '05',
+        name: 'Estate Cleanouts',
+        description:
+          'Long-held family homes and properties outside town often come with a shop or barn. A 20 or 30-yard keeps the job to one delivery and one pull.',
+      },
+      {
+        number: '06',
+        name: 'Barn & Shed Teardowns',
+        description:
+          'Old outbuildings on Liberty County acreage. Wood framing and metal roofing take up a lot of space. Ask the provider about metal, because some disposal sites want it separate.',
+      },
+      {
+        number: '07',
+        name: 'Storm & Flood Cleanup',
+        description:
+          'Low ground toward the Trinity River floods in big storms, and Gulf wind takes down fences and roofs. A 20-yard handles most single-story gut-outs.',
+      },
+      {
+        number: '08',
+        name: 'Garage Cleanouts',
+        description:
+          'No basements here, so the garage holds decades of storage. A 10-yard handles most one-car garages.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Land Clearing',
+        description:
+          'Clearing brush or a fence line on a larger lot goes past what curb pickup should hold. Ask whether the disposal site accepts green waste in a roll-off before loading.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Dayton depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default. On larger lots, the bin can go anywhere a roll-off truck can reach and back out of.',
+      'Put boards under the container on new concrete. On new-build lots, set the bin where it will not block the driveway pour or utility work.',
+      'For street placement inside city limits, call City Hall before delivery to ask whether a permit applies.',
+      'New subdivisions usually have HOA rules on how long a bin can sit in view. Check them before you book a long rental.',
+      'Gravel and dirt drives go soft after rain. A loaded roll-off on wet ground leaves ruts, so ask for a firm spot.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Downtown Dayton',
+      'North Cleveland Street corridor',
+      'US 90 corridor',
+      'Grand Parkway corridor',
+      'Trinity Landing',
+      'SH 146 corridor',
+      'FM 1960 corridor',
+      'FM 1409 area',
+    ],
+    nearbyCities: [
+      'Liberty',
+      'Crosby',
+      'Huffman',
+      'Mont Belvieu',
+      'Baytown',
+      'Cleveland',
+      'Old River-Winfree',
+      'Dayton Lakes',
+      'Kenefick',
+      'Anahuac',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Dayton, TX?',
+        answer:
+          'It depends on the size, the rental days, the tons included, and how far the truck drives. Most quotes are flat-rate, covering delivery, pickup, and a weight allowance. Get the overage rate per ton and the extra-day rate in writing.',
+      },
+      {
+        question: 'Can I use any roll-off company inside Dayton city limits?',
+        answer:
+          'Ask the City first. Dayton contracts trash service to Frontier Waste Solutions, and some Texas cities extend that kind of contract to roll-offs. Call City Hall and ask whether a private roll-off company may serve your address. Outside city limits, private companies work as usual.',
+      },
+      {
+        question: 'Will Dayton trash pickup take my remodel debris?',
+        answer:
+          'No. Frontier\'s City service covers weekly cart pickup plus bulky items and brush. Construction debris from a remodel or roof is not part of it, so those jobs need a roll-off.',
+      },
+      {
+        question: 'What size dumpster do I need for a new home build in Dayton?',
+        answer:
+          'A 30-yard is common for a single house through framing and drywall. Some builders start with a 30 and swap it once. Tell the provider the square footage and the build stage.',
+      },
+      {
+        question: 'What size dumpster do I need for a Dayton home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10-yard. If there is a barn or shop too, a 30-yard is safer.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Dayton?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, so confirm the included tons before the crew starts loading.',
+      },
+      {
+        question: 'How quickly can I get dumpster delivery in Dayton?',
+        answer:
+          'It depends on the provider and the week. Companies based in east Harris County and Chambers County can often deliver within a day or two. Book early during a building boom or after a storm.',
+      },
+      {
+        question: 'Do you cover Liberty, Crosby, Mont Belvieu, and nearby towns?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Dayton, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in Dayton?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask for the extra-day rate before you book. New construction and remodels run long.',
+      },
+      {
+        question: 'Are there items I cannot put in a Dayton dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Homes built before 1978 may have lead paint, so test before you demo.',
+      },
+    ],
+    latitude: 30.0466,
+    longitude: -94.8852,
+    localGuides: [
+      { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
+      { label: 'Construction dumpster sizing guide', href: '/resources/how-to-choose-the-right-dumpster-size' },
+      { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
+      { label: 'Trinity Landing development report (Bluebonnet News)', href: 'https://bluebonnetnews.com/2026/03/16/m-i-homes-meritage-homes-purchase-land-for-new-trinity-landing-development-in-dayton', external: true },
+    ],
+    pricingPlacementNote:
+      'In Dayton, new-build sites often need a bin swapped more than once. Ask for the swap price along with the first delivery.',
+  },
   // ─── AUSTIN ───────────────────────────────────────────────
   {
     slug: 'austin-tx-dumpster-rental',

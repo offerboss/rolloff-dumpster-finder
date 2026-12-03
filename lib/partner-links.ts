@@ -14,3 +14,9 @@ export function partnerLink(
   url.searchParams.set('utm_content', placement)
   return url.toString()
 }
+
+// tel: href for a partner phone number, e.g. '(281) 555-0100' -> 'tel:+12815550100'.
+export function telHref(phone: string): string {
+  const digits = phone.replace(/\D/g, '')
+  return `tel:${digits.length === 10 ? `+1${digits}` : `+${digits}`}`
+}

@@ -117,6 +117,26 @@ const cityCards = [
     desc: 'Mont Belvieu dumpster rental for new home construction, roofing, remodels, and cleanouts, including how City roll-off rules work inside city limits.',
   },
   {
+    city: 'Pasadena',
+    slug: 'pasadena-tx-dumpster-rental',
+    desc: 'Pasadena dumpster rental for roofing tear-offs, remodels in older homes, storm cleanup, and cleanouts, including City roofing permit and landfill rules.',
+  },
+  {
+    city: 'La Porte',
+    slug: 'la-porte-tx-dumpster-rental',
+    desc: 'La Porte dumpster rental for roofing, tile remodels, storm cleanup, and cleanouts, including what the 10-cubic-yard heavy trash limit covers.',
+  },
+  {
+    city: 'Crosby',
+    slug: 'crosby-tx-dumpster-rental',
+    desc: 'Crosby dumpster rental for flood repairs, roofing, barn teardowns, and cleanouts in unincorporated northeast Harris County.',
+  },
+  {
+    city: 'Dayton',
+    slug: 'dayton-tx-dumpster-rental',
+    desc: 'Dayton dumpster rental for new home construction near the Grand Parkway, roofing, remodels, and cleanouts in Liberty County.',
+  },
+  {
     city: 'Austin',
     slug: 'austin-tx-dumpster-rental',
     desc: 'Austin dumpster rental for home cleanouts, kitchen and bath remodels, construction debris, and renovation projects across the rapidly growing Austin metro.',

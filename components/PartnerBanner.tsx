@@ -1,5 +1,5 @@
 import type { Provider } from '@/content/providers'
-import { partnerLink } from '@/lib/partner-links'
+import { partnerLink, telHref } from '@/lib/partner-links'
 
 type Props = {
   provider: Provider & { banner: NonNullable<Provider['banner']>; website: string }
@@ -33,6 +33,16 @@ export default function PartnerBanner({ provider, cityName, pageSlug }: Props) {
             className="block w-full h-auto"
           />
         </a>
+        {provider.callTrackingPhone && (
+          <p className="text-center mt-4 text-[15px] text-charcoal">
+            <a
+              href={telHref(provider.callTrackingPhone)}
+              className="font-bold underline underline-offset-2 hover:text-orange transition-colors"
+            >
+              Call {provider.name}: {provider.callTrackingPhone}
+            </a>
+          </p>
+        )}
       </div>
     </section>
   )
