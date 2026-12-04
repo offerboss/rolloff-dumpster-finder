@@ -4679,6 +4679,8 @@ export const cityLocations: CityLocation[] = [
     localGuides: [
       { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
       { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
+      { label: 'Anahuac dumpster rental guide', href: '/locations/anahuac-tx-dumpster-rental' },
+      { label: 'Winnie dumpster rental guide', href: '/locations/winnie-tx-dumpster-rental' },
       { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
       { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
       { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
@@ -5343,6 +5345,7 @@ export const cityLocations: CityLocation[] = [
     localGuides: [
       { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
       { label: 'Dayton dumpster rental guide', href: '/locations/dayton-tx-dumpster-rental' },
+      { label: 'Huffman dumpster rental guide', href: '/locations/huffman-tx-dumpster-rental' },
       { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
       { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
       { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
@@ -5559,6 +5562,7 @@ export const cityLocations: CityLocation[] = [
     longitude: -94.8852,
     localGuides: [
       { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'Huffman dumpster rental guide', href: '/locations/huffman-tx-dumpster-rental' },
       { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
       { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
       { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
@@ -5571,6 +5575,595 @@ export const cityLocations: CityLocation[] = [
     ],
     pricingPlacementNote:
       'In Dayton, new-build sites often need a bin swapped more than once. Ask for the swap price along with the first delivery.',
+  },
+  // ─── HUFFMAN ──────────────────────────────────────────────
+  {
+    slug: 'huffman-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Huffman',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Huffman, TX: Sizes, Costs & County Rules',
+    metaDescription:
+      'Huffman, TX dumpster rental on the east side of Lake Houston: no city permit office, Harris County floodplain rules, pine and brush cleanup, and bin sizes.',
+    primaryKeyword: 'dumpster rental huffman tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental huffman tx',
+      '20 yard dumpster rental huffman',
+      'residential dumpster rental huffman',
+      'huffman dumpster rental',
+      'huffman construction dumpster rental',
+      'roll off dumpster huffman',
+      'rolloff dumpsters huffman',
+      'roll offs huffman tx',
+      '30 yard dumpster rental huffman',
+    ],
+    heroH1: 'Dumpster Rental in Huffman, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Huffman for roofing, remodels, pine and storm debris, and home cleanouts, from the Lake Houston shoreline out along FM 2100 and FM 1960.',
+    introParagraphs: [
+      'Huffman sits on the east side of Lake Houston, about 25 miles northeast of downtown Houston. It is unincorporated Harris County. There is no city hall, no city trash day, and no city permit for a bin on your driveway. The community covers about 39 square miles of subdivisions, small farms, and pine woods along FM 2100 and FM 1960. The rules that do apply come from Harris County and, in most subdivisions, the HOA.',
+      'Lake Houston drives the paperwork. Harris County requires a floodplain development permit for any work in the floodplain, and that includes grading and filling, not only building. A house in the Special Flood Hazard Area needs a residential permit for any work at all. Significant flood damage can mean rebuilding to current standards. If your lot backs onto the lake or a creek, call the County permit office at 713-274-3900 before the crew starts tearing out walls.',
+      'The trees are the other story. Huffman is in the Piney Woods, and subdivisions like Lake Houston Forest, Huffman Hills, and Woodland Lakes come with tall pines. One storm can drop more limbs than a curb pile should hold. Ask the roll-off company whether its disposal site takes green waste before you fill a bin with branches. Keep stumps and dirt out unless the quote covers the weight.',
+      'Trash service comes through a MUD, an HOA contract, or a hauler you hire yourself. Check yours for bulk pickup before you rent. A couch and a few boxes do not need a roll-off. A roof, a gutted kitchen, or a cleared fence line does. Rolloff Dumpster Finder lists roll-off companies that cover Huffman from Crosby, Baytown, and the Cove and Mont Belvieu area. Give them the exact address, because some lots sit at the end of a long private drive.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, shed teardowns, small amounts of concrete', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts, brush cleanup', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts, storm debris', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, lot clearing, outbuilding teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, large land clearing, commercial cleanup', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Nobody in Huffman hauls shingles for you, because there is no city service to do it. A 20-yard covers most single-family tear-offs. Ask how many tons are included, because two layers of shingles weigh far more than one.',
+      },
+      {
+        number: '02',
+        name: 'Pine & Storm Debris',
+        description:
+          'Tall pines and Gulf storms are a bad mix. Limbs, trunk sections, and a crushed fence fill a bin fast. Ask whether the disposal site takes green waste before you load it, and cut long trunks so they lie flat.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Without a city heavy trash day, a full house goes in a bin or in a lot of truck trips. A 15 or 20-yard clears most homes in a weekend. Check your MUD or HOA first, since some contracts include bulk pickup.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Cabinets, counters, and tile from subdivisions like Fairway Crossing and The Commons of Lake Houston. Tile is dense, so mention it when you ask for a quote. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '05',
+        name: 'Lakeside Renovations',
+        description:
+          'Homes near Lake Houston need a Harris County floodplain permit for grading, filling, and building work. Get the permit question settled before demolition. A 20 or 30-yard handles most whole-floor renovations.',
+      },
+      {
+        number: '06',
+        name: 'Construction Debris',
+        description:
+          'Framing scrap, drywall, and packaging from new houses and additions. A builder needs a roll-off from the first framing load to final cleanup. Ask for the swap price along with the first delivery.',
+      },
+      {
+        number: '07',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements here, so the garage and the backyard shed hold everything. A 10-yard covers most one-car garages. A shed teardown with the contents usually needs a 15.',
+      },
+      {
+        number: '08',
+        name: 'Estate Cleanouts',
+        description:
+          'Long-held family places on acreage often come with a house, a shop, and a barn. A 30-yard keeps the job to one delivery and one pull.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Land Clearing',
+        description:
+          'Clearing underbrush or a fence line on a wooded lot goes past what any curb pile can take. Root balls and dirt are heavy, so tell the provider before they set the included tons.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Huffman depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default. Huffman has no city permit office, so a bin on your own driveway does not go through a city.',
+      'Look up before you look down. Pine limbs and power lines over a wooded drive can stop a roll-off truck, which tilts its bed to set the container.',
+      'Long gravel or dirt drives go soft after rain. A loaded bin on wet ground leaves ruts, and a stuck truck costs extra. Ask for a firm, level spot.',
+      'For a county road right-of-way or floodplain question, call the Harris County permit office at 713-274-3900.',
+      'Deed-restricted subdivisions often limit how long a bin can sit in view. Check the HOA rules before you book a long rental.',
+      'Put boards under the container on a newer concrete or paver driveway.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'The Commons of Lake Houston',
+      'Fairway Crossing',
+      'Huffman Hills',
+      'WildWood',
+      'Plantation',
+      'Lochshire',
+      'Lake Houston Forest',
+      'Woodland Lakes',
+      'FM 2100 corridor',
+      'FM 1960 corridor',
+      'Wolf Road area',
+    ],
+    nearbyCities: [
+      'Crosby',
+      'Atascocita',
+      'Humble',
+      'Kingwood',
+      'Dayton',
+      'Highlands',
+      'Baytown',
+      'Mont Belvieu',
+      'Sheldon',
+      'Houston',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Huffman?',
+        answer:
+          'Most companies quote a flat rate by address. It covers delivery, pickup, a set number of days, and a weight allowance. Distance from the hauler’s yard matters out here, so give the exact address and get the overage rate per ton in writing.',
+      },
+      {
+        question: 'Do I need a permit for a dumpster in Huffman?',
+        answer:
+          'Not from a city, because Huffman does not have one. A bin on your own driveway is between you, the hauler, and your HOA. If it has to sit in a county road right-of-way, call the Harris County permit office at 713-274-3900 first.',
+      },
+      {
+        question: 'Do I need a floodplain permit to remodel near Lake Houston?',
+        answer:
+          'Often, yes. Harris County requires a floodplain development permit for any work in the floodplain, including grading and filling. A home in the Special Flood Hazard Area needs a residential permit for any work. Check before demolition, not after.',
+      },
+      {
+        question: 'Can I put pine limbs and stumps in a roll-off?',
+        answer:
+          'Limbs, usually. Ask first, because some disposal sites want green waste kept separate. Stumps and root balls carry dirt and weigh far more than they look, so tell the provider before they quote the included tons.',
+      },
+      {
+        question: 'What size dumpster do I need for a Huffman home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10. If there is a shop or barn on the property too, a 30-yard is safer than paying for a second haul.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Huffman?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, and two layers weigh about twice as much as one, so confirm the included tons before the crew starts.',
+      },
+      {
+        question: 'What about concrete, dirt, or other heavy debris?',
+        answer:
+          'Dense material hits weight limits at about half the container volume. Some companies want it in its own bin, and some do not take it at all. Say exactly what you are hauling when you ask for a quote.',
+      },
+      {
+        question: 'Do you cover Crosby, Atascocita, Dayton, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Huffman, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in Huffman?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask for the extra-day rate before you book. Lot clearing and storm cleanup almost always run long.',
+      },
+      {
+        question: 'Are there items I cannot put in a Huffman dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Harris County household hazardous waste collection takes many of those free for unincorporated residents.',
+      },
+    ],
+    pricingPlacementNote:
+      'Huffman has no city rate card. Quotes are flat-rate by address, so give the exact address and ask what happens if the bin goes over its included tons.',
+    localGuides: [
+      { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'Dayton dumpster rental guide', href: '/locations/dayton-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'Harris County floodplain permits', href: 'https://oce.harriscountytx.gov/Services/Permits/Floodplain-Management', external: true },
+      { label: 'Harris County household hazardous waste FAQ', href: 'https://oce.harriscountytx.gov/Services/Household-Hazardous-Waste/FAQ', external: true },
+    ],
+  },
+
+  // ─── WINNIE ───────────────────────────────────────────────
+  {
+    slug: 'winnie-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Winnie',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Winnie, TX: County Rules, Sizes & Costs',
+    metaDescription:
+      'Winnie, TX dumpster rental: Chambers County permits for remodels, the 24-inch flood elevation rule, what the I-10 collection station takes, and bin sizes.',
+    primaryKeyword: 'dumpster rental winnie tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental winnie tx',
+      '20 yard dumpster rental winnie',
+      'construction dumpster rental winnie',
+      'winnie dumpster rental',
+      'roll off dumpster winnie',
+      'rolloff dumpsters winnie',
+      'roll offs winnie tx',
+      'residential dumpster rental winnie tx',
+    ],
+    heroH1: 'Dumpster Rental in Winnie, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Winnie for roofing, remodels, construction, and cleanouts, from the I-10 and SH 124 crossroads out to Stowell and east Chambers County.',
+    introParagraphs: [
+      'Winnie is not a city. It is a census-designated place in east Chambers County, with 3,162 people at the 2020 census. It started as a railroad town plat in 1895 and grew again with Interstate 10. There is no city hall, no city trash service, and no city building department. The rules for a Winnie job come from Chambers County.',
+      'The County rules are stricter than most people expect. Chambers County requires a permit for any residential or commercial development, including additions and remodeling. In the floodplain, development also means filling, grading, and paving. Since June 2025, new and substantially improved buildings must sit at least 24 inches above base flood elevation, in or out of a FEMA flood zone. Repairs worth 50% or more of a building’s market value count as new construction. Call County Permitting at 409-267-2700 before a big remodel.',
+      'For a small load, you may not need a roll-off at all. The County’s Winnie collection station at 47414 I-10 takes household trash, brush, bulky items like couches and mattresses, and white goods from residents with a County permit sticker. The sticker costs $50 and lasts 2 years. The station does not take shingles, paint, dump trailers, or commercial trash, and contractors may not use a resident’s sticker.',
+      'A roof, a gutted room, or a new build is a roll-off job. Contractors and commercial haulers can use the County landfill in Anahuac, which charges $0.025 a pound. That is $50 a ton. Rolloff Dumpster Finder lists roll-off companies that cover east Chambers County from Mont Belvieu, Cove, and Baytown. Give them the exact address, since the drive from the hauler’s yard can change the price.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Flood repairs, whole-house renovations, barn teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, commercial cleanup, large demolition jobs', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'The County collection stations do not take shingles, so a roof goes in a roll-off or to the landfill. A 20-yard covers most residential tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '02',
+        name: 'Flood Repairs & Elevation Work',
+        description:
+          'Repairs worth half a building’s market value or more are held to new-construction standards, which can mean raising the house. Get the County permit answer first, then size the bin. A 30-yard is common for a whole-house job.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Residents with a County sticker can take bulky items and household trash to the Winnie station a trailer load at a time. Trailers over 10 feet and dump trailers are turned away. A full house usually moves faster in one 15 or 20-yard bin.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Chambers County requires a permit for remodeling, so the permit and the bin go on the same checklist. Tile is dense. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '05',
+        name: 'Construction Debris',
+        description:
+          'Framing scrap, drywall, and packaging from new houses and shops along the I-10 and SH 124 corridors. Contractors cannot use the residential stations, so a roll-off or a landfill run is the plan.',
+      },
+      {
+        number: '06',
+        name: 'Fence Replacement',
+        description:
+          'The County stations refuse wood fencing wider than 4 feet. A backyard fence fits a 10-yard. A long pasture fence with posts may need a 15 or 20.',
+      },
+      {
+        number: '07',
+        name: 'Garage & Barn Cleanouts',
+        description:
+          'Rural lots around Winnie often have a barn or equipment shed full of decades of storage. A 20-yard handles most of them. Ask about scrap metal, because some disposal sites want it separate.',
+      },
+      {
+        number: '08',
+        name: 'Estate Cleanouts',
+        description:
+          'A family home plus outbuildings is usually more than one trailer trip a day can clear. A 20 or 30-yard keeps it to one delivery and one pull.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Brush',
+        description:
+          'Residents can take brush to the station. A big clearing job goes past that. Ask whether the disposal site takes green waste in a roll-off before loading.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Winnie depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default. On larger rural lots, the bin can go anywhere a roll-off truck can reach and back out of.',
+      'Winnie has no city government, so there is no city permit for a bin on private property. For a County road right-of-way question, call Chambers County Road & Bridge at 409-267-2708.',
+      'Flat, low ground stays wet after heavy rain. A loaded roll-off on soft ground leaves ruts, so ask the driver for a firm spot.',
+      'Watch for overhead power lines on rural lots. The truck needs clear space above to lift and set the container.',
+      'Put boards under the container on a concrete driveway.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Downtown Winnie',
+      'I-10 corridor',
+      'SH 124 corridor',
+      'Winnie Stowell Airport area',
+      'East Chambers County farm roads',
+    ],
+    nearbyCities: [
+      'Stowell',
+      'Hamshire',
+      'Hankamer',
+      'Anahuac',
+      'Wallisville',
+      'High Island',
+      'Beaumont',
+      'Mont Belvieu',
+      'Baytown',
+      'Houston',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Winnie?',
+        answer:
+          'Most companies quote a flat rate by address, covering delivery, pickup, a set number of days, and a weight allowance. Distance from the hauler’s yard can change the price. Compare the overage rate per ton against the County landfill’s $50 a ton.',
+      },
+      {
+        question: 'Does Winnie have city trash pickup?',
+        answer:
+          'No. Winnie is unincorporated, so trash service comes from a private hauler you hire. Residents can also use the County collection station at 47414 I-10 with a $50 County permit sticker that lasts 2 years.',
+      },
+      {
+        question: 'Can I take remodel debris to the Winnie collection station?',
+        answer:
+          'Not most of it. The station is for residential trash only and does not take shingles, paint, or dump trailers. Contractors may not use a resident’s sticker. The County landfill in Anahuac takes contractor loads at $0.025 a pound.',
+      },
+      {
+        question: 'Do I need a permit to remodel in Winnie?',
+        answer:
+          'Yes. Chambers County requires a permit for any residential or commercial development, including additions and remodeling. Apply through the County’s online portal or call Permitting at 409-267-2700.',
+      },
+      {
+        question: 'What is the County’s 24-inch flood rule?',
+        answer:
+          'New and substantially improved buildings must sit at least 24 inches above base flood elevation, whether or not the lot is in a FEMA flood zone. Repairs or improvements worth 50% or more of the building’s market value fall under it. That can turn a repair into an elevation job.',
+      },
+      {
+        question: 'What size dumpster do I need for a Winnie home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage fits in a 10. If there is a barn too, a 30-yard usually costs less than a second haul.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Winnie?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, so confirm the included tons before the crew starts loading.',
+      },
+      {
+        question: 'Do you cover Stowell, Hamshire, Anahuac, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Winnie, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in Winnie?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask for the extra-day rate before you book. Permit reviews can stretch a remodel, so plan for it.',
+      },
+      {
+        question: 'Are there items I cannot put in a Winnie dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. The County stations take used oil, batteries, and up to 4 passenger tires a year with tire tags.',
+      },
+    ],
+    pricingPlacementNote:
+      'Chambers County charges $0.025 a pound at its landfill in Anahuac, which is $50 a ton. Use that to judge a quote’s overage rate, and give the exact Winnie address, since the drive from the hauler’s yard can change the price.',
+    latitude: 29.8189,
+    longitude: -94.3833,
+    localGuides: [
+      { label: 'Anahuac dumpster rental guide', href: '/locations/anahuac-tx-dumpster-rental' },
+      { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Dayton dumpster rental guide', href: '/locations/dayton-tx-dumpster-rental' },
+      { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'Chambers County solid waste and collection stations', href: 'https://www.chamberscountytx.gov/278', external: true },
+      { label: 'Chambers County flood protection rules', href: 'https://www.chamberscountytx.gov/520', external: true },
+    ],
+  },
+
+  // ─── ANAHUAC ──────────────────────────────────────────────
+  {
+    slug: 'anahuac-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Anahuac',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Anahuac, TX: City Rules, Sizes & Costs',
+    metaDescription:
+      'Anahuac dumpster rental: what the City trash contract covers, permits through City Hall, the County landfill on Highway 65, and sizes for roofs and remodels.',
+    primaryKeyword: 'dumpster rental anahuac tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental anahuac tx',
+      '20 yard dumpster rental anahuac',
+      'residential dumpster rental anahuac',
+      'anahuac dumpster rental',
+      'anahuac construction dumpster rental',
+      'roll off dumpster anahuac',
+      'rolloff dumpsters anahuac',
+      'roll offs anahuac tx',
+    ],
+    heroH1: 'Dumpster Rental in Anahuac, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Anahuac for roofing, remodels, storm cleanup, and home cleanouts, from downtown and Lake Anahuac to Trinity Bay and the rest of Chambers County.',
+    introParagraphs: [
+      'Anahuac is the Chambers County seat, a city of 1,980 people at the 2020 census on the north end of Trinity Bay. State Highway 61 runs 12 miles up to Interstate 10. The City calls itself the Alligator Capital of Texas, and Gatorfest fills Fort Anahuac Park every year. It is a small town with a short list of trash options, so it pays to know them before you rent.',
+      'Inside city limits, start with the City’s hauler. A 2018 City notice said Hotchkiss Disposal Service would take over garbage collection, with one 96-gallon City cart per account picked up on Wednesdays. The same notice told front-load dumpster and roll-off customers to call Hotchkiss directly. The City’s ordinances were not available for us to check, so ask City Hall at 409-267-6681 whether another roll-off company may serve your address.',
+      'Cart service will not take a remodel. The City’s notice rules out construction, remodeling, and building repair debris, plus dirt, concrete, brick, scrap metal, tires, and anything over 50 pounds. Limbs must be under 3 inches thick and 4 feet long. A new roof or a gutted bathroom needs a container.',
+      'Permits go through City Hall at 501 Miller Street. The City asks for a driver’s license, a master license, and proof of insurance with every permit except burning, and you can email them to permits@anahuac.us. Outside city limits, Chambers County Permitting handles it at 409-267-2700. Rolloff Dumpster Finder lists roll-off companies that cover Anahuac from Mont Belvieu, Cove, and Baytown.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts, storm debris', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, storm repairs, outbuilding teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, commercial cleanup, large demolition jobs', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'City cart service does not take building repair debris, and the County stations do not take shingles. A 20-yard covers most residential tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '02',
+        name: 'Storm Cleanup',
+        description:
+          'Anahuac sits on the bay, and Gulf wind takes down fences, limbs, and roofs. Big limbs go past the City’s 3-inch, 4-foot rule. A 20-yard handles most single-lot storm cleanups.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'The City cart takes nothing over 50 pounds, so furniture and appliances need another route. Residents with a County sticker can use the Anahuac station on Belton Lane. A full house moves faster in one 15 or 20-yard bin.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Remodeling debris is on the City’s unacceptable list. Tile and brick are dense, so tell the provider before they quote. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '05',
+        name: 'Construction Debris',
+        description:
+          'New houses and shops produce framing scrap, drywall, and packaging. Contractors can use the County landfill on Highway 65 at $0.025 a pound, or keep a roll-off on site.',
+      },
+      {
+        number: '06',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements on the coast, so the garage holds everything. A 10-yard covers most one-car garages. Scrap metal is not allowed in City carts, so ask the roll-off company whether it takes it.',
+      },
+      {
+        number: '07',
+        name: 'Estate Cleanouts',
+        description:
+          'Long-held family homes in a county seat often come with a shop or a second building. A 20 or 30-yard keeps the job to one delivery and one pull.',
+      },
+      {
+        number: '08',
+        name: 'Fence Replacement',
+        description:
+          'County stations refuse wood fencing wider than 4 feet. A backyard fence fits a 10-yard. A long run with posts may need a 15.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Limbs',
+        description:
+          'Small limbs cut under 4 feet can go out with City trash. A tree removal or lot clearing needs a bin. Ask whether the disposal site takes green waste before loading.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Anahuac depends on your lot, neighborhood, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default for most Anahuac homes.',
+      'Ask City Hall at 409-267-6681 before a container goes in a city street or right-of-way.',
+      'Leave room at the curb for your City cart. Carts go out by 7 a.m. on Wednesday.',
+      'Lots near the bay and Lake Anahuac stay soft after heavy rain. A loaded roll-off on wet ground leaves ruts, so ask for a firm spot.',
+      'Put boards under the container on a concrete driveway.',
+      'Outside city limits, Chambers County rules apply. For a County road right-of-way question, call Road & Bridge at 409-267-2708.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Downtown Anahuac',
+      'Miller Street area',
+      'Lake Anahuac',
+      'Fort Anahuac Park area',
+      'Trinity Bay shoreline',
+      'SH 61 corridor',
+      'Highway 65 corridor',
+    ],
+    nearbyCities: [
+      'Wallisville',
+      'Hankamer',
+      'Winnie',
+      'Stowell',
+      'Double Bayou',
+      'Oak Island',
+      'Smith Point',
+      'Cove',
+      'Mont Belvieu',
+      'Baytown',
+      'Dayton',
+      'Liberty',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Anahuac?',
+        answer:
+          'Most companies quote a flat rate by address, covering delivery, pickup, a set number of days, and a weight allowance. Get the overage rate per ton in writing. For comparison, the County landfill charges $0.025 a pound, which is $50 a ton.',
+      },
+      {
+        question: 'Can I use any roll-off company inside Anahuac city limits?',
+        answer:
+          'Ask City Hall first. The City’s 2018 trash notice sent roll-off customers to Hotchkiss Disposal Service, the City’s hauler. We could not check whether the City’s ordinances make that exclusive, so call 409-267-6681 before you book. Outside city limits, private companies work as usual.',
+      },
+      {
+        question: 'Will City trash pickup take my remodel debris?',
+        answer:
+          'No. The City’s notice lists construction, remodeling, and building repair debris as unacceptable, along with dirt, concrete, brick, and anything over 50 pounds. Those jobs need a roll-off or a trip to the County landfill.',
+      },
+      {
+        question: 'Do I need a permit for a roof or remodel in Anahuac?',
+        answer:
+          'Ask City Hall at 409-267-6681. The City wants a driver’s license, a master license, and proof of insurance with every permit except burning. You can email them to permits@anahuac.us and pay by phone.',
+      },
+      {
+        question: 'Where can I haul debris myself?',
+        answer:
+          'The County landfill on Highway 65 is open Monday through Saturday, 8 a.m. to 3:30 p.m., and takes contractor loads at $0.025 a pound. Residents with a $50 County sticker can use the Anahuac station at 1811 Belton Lane for household trash and brush. The station does not take shingles or paint.',
+      },
+      {
+        question: 'What size dumpster do I need for an Anahuac home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Anahuac?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, so confirm the included tons before the crew starts loading.',
+      },
+      {
+        question: 'Do you cover Wallisville, Winnie, Cove, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Anahuac, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'How long can I keep a dumpster rental in Anahuac?',
+        answer:
+          'Rental periods vary by provider, from a few days to a week or more. Ask for the extra-day rate before you book. Storm cleanup and remodels almost always run long.',
+      },
+      {
+        question: 'Are there items I cannot put in an Anahuac dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. County stations take used oil, batteries, and up to 4 passenger tires a year with tire tags.',
+      },
+    ],
+    pricingPlacementNote:
+      'Inside city limits, ask City Hall whether a private roll-off company may serve your address. The County landfill on Highway 65 charges $0.025 a pound, or $50 a ton, if you haul it yourself.',
+    localGuides: [
+      { label: 'Winnie dumpster rental guide', href: '/locations/winnie-tx-dumpster-rental' },
+      { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Dayton dumpster rental guide', href: '/locations/dayton-tx-dumpster-rental' },
+      { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'City of Anahuac permits and inspections', href: 'https://anahuac.us/departments/building-and-planning/permits-and-inspections/', external: true },
+      { label: 'Chambers County solid waste and collection stations', href: 'https://www.chamberscountytx.gov/278', external: true },
+    ],
   },
   // ─── AUSTIN ───────────────────────────────────────────────
   {

@@ -11,6 +11,9 @@ type Props = {
 // Standalone sponsored banner section, placed between two text sections of a city page.
 export default function PartnerBanner({ provider, cityName, pageSlug }: Props) {
   const { banner } = provider
+  const disclaimer =
+    banner.disclaimer?.textBySlug?.[pageSlug] ??
+    (banner.disclaimer?.citySlugs.includes(pageSlug) ? banner.disclaimer.text : null)
   return (
     <section aria-label={`${provider.name}, preferred partner`} className="bg-white py-10 px-6 sm:px-8">
       <div className="max-w-[760px] mx-auto">
@@ -33,8 +36,8 @@ export default function PartnerBanner({ provider, cityName, pageSlug }: Props) {
             className="block w-full h-auto"
           />
         </a>
-        {banner.disclaimer?.citySlugs.includes(pageSlug) && (
-          <p className="text-center mt-3 text-[11px] leading-[1.5] text-[#9CA3AF]">{banner.disclaimer.text}</p>
+        {disclaimer && (
+          <p className="text-center mt-3 text-[11px] leading-[1.5] text-[#9CA3AF]">{disclaimer}</p>
         )}
         {provider.callTrackingPhone && (
           <p className="text-center mt-4 text-[15px] text-charcoal">

@@ -35,7 +35,8 @@ export interface Provider {
     utmCampaign: string
     citySlugs: string[]
     /** Small note rendered directly below the banner on the listed city pages. */
-    disclaimer?: { text: string; citySlugs: string[] }
+    /** Note under the banner on the listed pages; textBySlug gives a page its own wording. */
+    disclaimer?: { text: string; citySlugs: string[]; textBySlug?: Record<string, string> }
   }
 }
 
@@ -6438,8 +6439,9 @@ export const texasProviders: Provider[] = [
       width: 1672,
       height: 941,
       utmCampaign: 'no_bull_preferred_partner',
-      // Only RDF pages inside the partner's confirmed service area.
-      // Mont Belvieu is intentionally excluded (City C&D hauler permit); leave unchanged.
+      // Only RDF pages inside the partner's advertised service area.
+      // Mont Belvieu added 2026-12-04 with its own clarification (City runs construction
+      // roll-offs; private C&D haulers need a City permit). See disclaimer.textBySlug.
       citySlugs: [
         'houston-tx-dumpster-rental',
         'baytown-tx-dumpster-rental',
@@ -6447,8 +6449,13 @@ export const texasProviders: Provider[] = [
         'la-porte-tx-dumpster-rental',
         'crosby-tx-dumpster-rental',
         'dayton-tx-dumpster-rental',
+        'mont-belvieu-tx-dumpster-rental',
+        'huffman-tx-dumpster-rental',
+        'winnie-tx-dumpster-rental',
+        'anahuac-tx-dumpster-rental',
       ],
-      // Pasadena and Dayton have City hauler arrangements (Waste Management; Frontier).
+      // Pasadena, Dayton and Anahuac have City hauler arrangements (Waste Management; Frontier;
+      // Hotchkiss per the City of Anahuac's 2018 trash notice).
       // No Bull advertises both as service areas; the note tells readers to confirm availability.
       // The East Houston resource articles cover cities with hauler restrictions (including
       // Mont Belvieu), so their banners carry the same note. Keyed by page slug.
@@ -6457,10 +6464,16 @@ export const texasProviders: Provider[] = [
         citySlugs: [
           'pasadena-tx-dumpster-rental',
           'dayton-tx-dumpster-rental',
+          'anahuac-tx-dumpster-rental',
           'east-houston-dumpster-rental-cost',
           '20-yard-dumpster-rental-houston',
           'residential-dumpster-rental-east-houston',
         ],
+        // Page-specific wording that replaces `text` on that page.
+        textBySlug: {
+          'mont-belvieu-tx-dumpster-rental':
+            'Contact No Bull Waste Solutions to confirm service availability for your project location. Local municipal requirements and service restrictions may apply.',
+        },
       },
     },
   },

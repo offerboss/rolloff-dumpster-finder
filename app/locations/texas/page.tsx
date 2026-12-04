@@ -137,6 +137,21 @@ const cityCards = [
     desc: 'Dayton dumpster rental for new home construction near the Grand Parkway, roofing, remodels, and cleanouts in Liberty County.',
   },
   {
+    city: 'Huffman',
+    slug: 'huffman-tx-dumpster-rental',
+    desc: 'Huffman dumpster rental for roofing, remodels, pine and storm debris, and cleanouts on the east side of Lake Houston in unincorporated Harris County.',
+  },
+  {
+    city: 'Winnie',
+    slug: 'winnie-tx-dumpster-rental',
+    desc: 'Winnie dumpster rental for roofing, remodels, flood repairs, and cleanouts, including Chambers County permit rules and the I-10 collection station.',
+  },
+  {
+    city: 'Anahuac',
+    slug: 'anahuac-tx-dumpster-rental',
+    desc: 'Anahuac dumpster rental for roofing, remodels, storm cleanup, and cleanouts, including what the City trash contract covers inside city limits.',
+  },
+  {
     city: 'Austin',
     slug: 'austin-tx-dumpster-rental',
     desc: 'Austin dumpster rental for home cleanouts, kitchen and bath remodels, construction debris, and renovation projects across the rapidly growing Austin metro.',

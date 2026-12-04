@@ -10546,7 +10546,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Then do the math for your actual debris. A cheaper base price with 1 ton included can lose to a pricier one with 2 tons on a roof job. On a light cleanout, it is the other way around.</p>
 
-<p>Check the address too. Inside Mont Belvieu city limits, the City provides construction roll-offs, and private companies need a City C&amp;D hauler permit. Pasadena points residents to Waste Management for roll-offs on residential construction. Dayton contracts its trash service to Frontier Waste Solutions. Ask any company whether it serves inside your city limits before you compare prices. The <a href="/providers/texas">Texas provider directory</a> lists companies by area.</p>
+<p>Check the address too. Inside Mont Belvieu city limits, the City provides construction roll-offs, and private companies need a City C&amp;D hauler permit. Pasadena points residents to Waste Management for roll-offs on residential construction. Dayton contracts its trash service to Frontier Waste Solutions. In Anahuac, a 2018 City notice sends roll-off customers to the City's hauler, Hotchkiss Disposal. The <a href="/locations/anahuac-tx-dumpster-rental">Anahuac guide</a> has the details. Ask any company whether it serves inside your city limits before you compare prices. The <a href="/providers/texas">Texas provider directory</a> lists companies by area.</p>
 
 <figure class="my-8">
   <img src="/RDF-Images/construction-site-roll-off-dumpster.webp" alt="Roll-off dumpster on a new home construction site, the kind of job where included tons decide the final cost" width="1260" height="750" loading="lazy" class="w-full rounded-lg" />
@@ -10564,7 +10564,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Mont Belvieu:</strong> City utility customers can rent the 8-yard Litter Critter for $50 plus tax. See the <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu guide</a>.</li>
 </ul>
 
-<p>Crosby has no city service, so check your MUD or HOA. The <a href="/locations/crosby-tx-dumpster-rental">Crosby guide</a> and the <a href="/locations/dayton-tx-dumpster-rental">Dayton guide</a> cover what applies there.</p>
+<p>Crosby and Huffman have no city service, so check your MUD or HOA. Winnie has none either, but residents with a $50 County sticker can use the Chambers County collection station on I-10. The <a href="/locations/crosby-tx-dumpster-rental">Crosby</a>, <a href="/locations/huffman-tx-dumpster-rental">Huffman</a>, <a href="/locations/winnie-tx-dumpster-rental">Winnie</a>, and <a href="/locations/dayton-tx-dumpster-rental">Dayton</a> guides cover what applies there.</p>
 
 <p>Rule of thumb: a couch, a mattress, and a carpet do not need a roll-off. A roof, a tiled bathroom, or a flood gut-out does.</p>
 
@@ -10767,7 +10767,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Street placement:</strong> call your city first. Each one handles it differently.</li>
 </ul>
 
-<p>Your city guide has the local placement rules: <a href="/locations/baytown-tx-dumpster-rental">Baytown</a>, <a href="/locations/pasadena-tx-dumpster-rental">Pasadena</a>, <a href="/locations/la-porte-tx-dumpster-rental">La Porte</a>, <a href="/locations/crosby-tx-dumpster-rental">Crosby</a>, <a href="/locations/dayton-tx-dumpster-rental">Dayton</a>, <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu</a>, and <a href="/locations/houston-tx-dumpster-rental">Houston</a>.</p>
+<p>Your city guide has the local placement rules: <a href="/locations/baytown-tx-dumpster-rental">Baytown</a>, <a href="/locations/pasadena-tx-dumpster-rental">Pasadena</a>, <a href="/locations/la-porte-tx-dumpster-rental">La Porte</a>, <a href="/locations/crosby-tx-dumpster-rental">Crosby</a>, <a href="/locations/dayton-tx-dumpster-rental">Dayton</a>, <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu</a>, <a href="/locations/huffman-tx-dumpster-rental">Huffman</a>, <a href="/locations/winnie-tx-dumpster-rental">Winnie</a>, <a href="/locations/anahuac-tx-dumpster-rental">Anahuac</a>, and <a href="/locations/houston-tx-dumpster-rental">Houston</a>.</p>
 
 <h2 id="wrong-size">When a 20-yard is the wrong size</h2>
 
@@ -10942,7 +10942,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Mont Belvieu:</strong> the City's 8-yard Litter Critter for $50 plus tax for utility customers</li>
 </ul>
 
-<p>Your city guide has the details: <a href="/locations/houston-tx-dumpster-rental">Houston</a>, <a href="/locations/baytown-tx-dumpster-rental">Baytown</a>, <a href="/locations/la-porte-tx-dumpster-rental">La Porte</a>, <a href="/locations/pasadena-tx-dumpster-rental">Pasadena</a>, <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu</a>, <a href="/locations/crosby-tx-dumpster-rental">Crosby</a>, and <a href="/locations/dayton-tx-dumpster-rental">Dayton</a>. For pricing, read the <a href="/resources/east-houston-dumpster-rental-cost">East Houston dumpster rental cost guide</a>.</p>
+<p>Your city guide has the details: <a href="/locations/houston-tx-dumpster-rental">Houston</a>, <a href="/locations/baytown-tx-dumpster-rental">Baytown</a>, <a href="/locations/la-porte-tx-dumpster-rental">La Porte</a>, <a href="/locations/pasadena-tx-dumpster-rental">Pasadena</a>, <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu</a>, <a href="/locations/crosby-tx-dumpster-rental">Crosby</a>, <a href="/locations/dayton-tx-dumpster-rental">Dayton</a>, <a href="/locations/huffman-tx-dumpster-rental">Huffman</a>, <a href="/locations/winnie-tx-dumpster-rental">Winnie</a>, and <a href="/locations/anahuac-tx-dumpster-rental">Anahuac</a>. For pricing, read the <a href="/resources/east-houston-dumpster-rental-cost">East Houston dumpster rental cost guide</a>.</p>
 
 <h2 id="driveway">Protecting your driveway and prepping for delivery</h2>
 
