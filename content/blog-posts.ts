@@ -34,6 +34,12 @@ export interface BlogPost {
   midSurvey?: SurveyConfig
   /** Bottom-article survey. Rendered after the FAQ section, before the page CTA. */
   bottomSurvey?: SurveyConfig
+  /**
+   * Paid partner banner. Place <!--partner-banner--> in body HTML where it should render.
+   * providerSlug must match a featured provider with a banner; areaName feeds the image alt text.
+   * The banner link uses the post slug as utm_content.
+   */
+  partnerBanner?: { providerSlug: string; areaName: string }
 }
 
 export const blogPosts: BlogPost[] = [
@@ -7293,6 +7299,8 @@ export const blogPosts: BlogPost[] = [
 
 <p> The Houston area generates substantial roll-off demand from residential construction, estate cleanouts, and storm-related debris — particularly in years with significant Gulf Coast weather activity.</p>
 
+<p>For published prices on the east side of the metro, including Baytown, Pasadena, La Porte, and the City of Mont Belvieu's own roll-off rates, see the <a href="/resources/east-houston-dumpster-rental-cost" class="text-orange hover:underline">East Houston dumpster rental cost guide</a>.</p>
+
 <p>Before you pay for a container, check what City of Houston heavy trash pickup will take for free. The <a href="/locations/houston-tx-dumpster-rental" class="text-orange hover:underline">Houston dumpster rental guide</a> covers the heavy trash limits, flood gut-out sizing, and driveway placement.</p>
 
 <p>For construction contractors or large residential projects in the Houston area, the <a href="/resources/renting-a-construction-dumpster" class="text-orange hover:underline">construction dumpster rental guide</a> covers site logistics, weight limits, and planning multiple pulls on longer jobs.</p>
@@ -10351,5 +10359,606 @@ export const blogPosts: BlogPost[] = [
       { "id": "faq", "title": "Straight Answers" }
     ],
   },
+  // ─── EAST HOUSTON REGIONAL CLUSTER ─────────────────────────
+  {
+    slug: 'east-houston-dumpster-rental-cost',
+    title: 'Dumpster Rental Cost in East Houston: The Real Numbers',
+    metaTitle: 'Dumpster Rental Cost in East Houston',
+    excerpt:
+      'What a roll-off actually costs in Baytown, Pasadena, La Porte, Crosby, and the rest of east Harris County: the published prices we could verify, the fees that move the invoice, and when to skip the rental.',
+    category: 'Geo Guide',
+    coverImage: '/RDF-Images/roll-off-dumpster-size-comparison.webp',
+    coverImageAlt: 'Four roll-off dumpster sizes lined up on a gravel lot, used to compare dumpster rental cost in East Houston',
+    date: '2026-12-04',
+    author: 'Jake Harlow',
+    metaDescription:
+      'Dumpster rental cost in Houston and Baytown: published 20-yard prices, included tons, overage and extra-day fees, Mont Belvieu City rates, and how to compare.',
+    readingTime: 8,
+    keywords: [
+      'dumpster rental cost houston',
+      'dumpster rental prices houston',
+      'dumpster rental cost baytown tx',
+      'roll-off dumpster rental prices houston',
+      'affordable dumpster rental east houston',
+      'east houston dumpster rental cost',
+    ],
+    partnerBanner: { providerSlug: 'no-bull-waste-solutions', areaName: 'East Houston' },
+    midSurvey: {
+      headline: 'Get a Free Dumpster Rental Quote in East Houston',
+      description:
+        "Tell us what you're hauling, where the bin goes, and when. We'll help connect you with a local roll-off provider serving your address.",
+    },
+    toc: [
+      { id: 'published-prices', title: 'The published prices I could verify' },
+      { id: 'what-a-quote-includes', title: 'What a flat-rate quote actually covers' },
+      { id: 'fees', title: 'The fees that turn a quote into an invoice' },
+      { id: 'compare-quotes', title: 'How to compare two East Houston quotes' },
+      { id: 'skip-it', title: 'When you should not rent a dumpster at all' },
+      { id: 'save-money', title: 'Five ways to spend less on the bin' },
+    ],
+    faq: [
+      {
+        question: 'How much does a dumpster rental cost in Houston?',
+        answer:
+          'There is no single Houston price, because most companies quote by address and do not publish rates. The two published east-side prices I could verify are $499 for a 7-day 20-yard with 2 tons included (No Bull Waste Solutions, a sponsored partner) and $452.63 per pull plus tax for a City of Mont Belvieu 20-yard inside Mont Belvieu city limits. Get the included tons and the overage rate in writing before you compare.',
+      },
+      {
+        question: 'How much does a dumpster rental cost in Baytown, TX?',
+        answer:
+          'Baytown quotes are usually flat-rate for a set number of days and tons. No Bull, which lists Baytown as its lead service city, publishes $399 for 3 days or $499 for 7 days on its 20-yard, with 2 tons included. Before you rent, check whether the Green Center or City pickup already covers your job.',
+      },
+      {
+        question: 'What fees get added to a dumpster rental?',
+        answer:
+          'The usual ones are weight overage per ton, extra days, a dry-run fee when the driver cannot set or pull the bin, an overfill fee for debris above the rim, and fees for prohibited items found in the load. Ask for each one in writing. Overage is the one that shows up most.',
+      },
+      {
+        question: 'Is a 10-yard dumpster cheaper than a 20-yard in Houston?',
+        answer:
+          'Usually the sticker is lower, but not always by much, and some companies only rent one size. If your debris would overflow a 10-yard, the second haul costs more than renting the 20 in the first place. Price both sizes for the same job.',
+      },
+      {
+        question: 'Why do dumpster prices differ between Houston and Mont Belvieu?',
+        answer:
+          'Inside Mont Belvieu city limits, the City runs construction roll-offs and publishes its own rates. Private companies need a City permit to haul construction debris there. Outside those limits, private companies set their own prices, so quotes vary by company, distance, and tons.',
+      },
+      {
+        question: 'Can I get same-day dumpster delivery in East Houston?',
+        answer:
+          'Some local companies offer it on most orders in a normal week. No Bull, for example, says it drops the same or next day in most cases. After a storm, lead times stretch across the whole area, so book as soon as you know the scope.',
+      },
+      {
+        question: 'Do I pay extra for a dumpster permit in Houston-area cities?',
+        answer:
+          'Not for a bin on your own driveway in most cases. Street placement can need a permit, and some jobs need one regardless of the bin. Pasadena charges $40 for a residential roofing permit when more than 25% of a roof is replaced or repaired. Check your city before the driver arrives.',
+      },
+    ],
+    body: `
+<p>The honest answer on dumpster rental cost in Houston's east side: most companies will not tell you until you give them an address. The prices I could verify run from <strong>$399 to $612.38</strong> before tax and overage, depending on size, rental days, and whether a city is the one renting it to you. (Yes, in one town the city rents the dumpster. I'll get to Mont Belvieu. It's the plot twist of this article.)</p>
 
+<p>I spent ten years driving roll-offs before I started this site. The bin was never the expensive part. The invoice was. This guide covers Baytown, Pasadena, La Porte, Crosby, Dayton, Mont Belvieu, and the east side of Houston: what the published prices say, which fees move the number, and when you should keep your money.</p>
+
+<div class="not-prose my-8 rounded-lg border border-orange-200 bg-orange-50 p-6">
+  <p class="text-sm font-semibold uppercase tracking-wide text-orange-700 mb-2">TL;DR</p>
+  <p class="text-charcoal text-sm leading-relaxed">Two published east-side prices: $399 for 3 days or $499 for 7 days on a 20-yard with 2 tons included (No Bull Waste Solutions, a sponsored partner), and $452.63 per pull plus tax for a City of Mont Belvieu 20-yard inside city limits. Compare quotes on included tons, overage per ton, and extra-day rates, not the headline price. Small jobs may fit free or cheap City pickup instead.</p>
+</div>
+
+<h2 id="published-prices">The published prices I could verify</h2>
+
+<p>Most east Houston roll-off companies quote by phone or form. That is not a conspiracy. Distance, landfill, and debris type all change their cost. But it means any "average price" you read online is somebody's estimate, and I'm not going to pass one off as fact.</p>
+
+<p>Here is what I could confirm from published sources in December 2026. Two lists, kept separate on purpose: one from a city, one from a paid partner of this site.</p>
+
+<div class="not-prose overflow-x-auto my-8">
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-charcoal text-white">
+        <th class="px-4 py-3 text-left font-semibold">Source</th>
+        <th class="px-4 py-3 text-left font-semibold">Size</th>
+        <th class="px-4 py-3 text-left font-semibold">Price</th>
+        <th class="px-4 py-3 text-left font-semibold">Weight</th>
+        <th class="px-4 py-3 text-left font-semibold">Where it applies</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="border-b border-gray-200 bg-white">
+        <td class="px-4 py-3 font-medium">City of Mont Belvieu (municipal)</td>
+        <td class="px-4 py-3">20-yard</td>
+        <td class="px-4 py-3">$452.63 per pull, plus tax</td>
+        <td class="px-4 py-3">10-ton maximum</td>
+        <td class="px-4 py-3">Construction roll-offs inside Mont Belvieu city limits</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-gray-50">
+        <td class="px-4 py-3 font-medium">City of Mont Belvieu (municipal)</td>
+        <td class="px-4 py-3">30-yard</td>
+        <td class="px-4 py-3">$532.50 per pull, plus tax</td>
+        <td class="px-4 py-3">10-ton maximum</td>
+        <td class="px-4 py-3">Same</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-white">
+        <td class="px-4 py-3 font-medium">City of Mont Belvieu (municipal)</td>
+        <td class="px-4 py-3">40-yard</td>
+        <td class="px-4 py-3">$612.38 per pull, plus tax</td>
+        <td class="px-4 py-3">10-ton maximum</td>
+        <td class="px-4 py-3">Same</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-gray-50">
+        <td class="px-4 py-3 font-medium">No Bull Waste Solutions (sponsored)</td>
+        <td class="px-4 py-3">20-yard, 3 days</td>
+        <td class="px-4 py-3">$399</td>
+        <td class="px-4 py-3">2 tons included, $85 per ton over</td>
+        <td class="px-4 py-3">Its listed service areas; confirm your address</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-white">
+        <td class="px-4 py-3 font-medium">No Bull Waste Solutions (sponsored)</td>
+        <td class="px-4 py-3">20-yard, 7 days</td>
+        <td class="px-4 py-3">$499</td>
+        <td class="px-4 py-3">2 tons included, $85 per ton over</td>
+        <td class="px-4 py-3">Same</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Sources: the <a href="https://www.montbelvieu.net/575/Roll-Off-Dumpsters" target="_blank" rel="noopener noreferrer">City of Mont Belvieu roll-off page</a> and No Bull's published rates on its own website. No Bull pays for placement on this site. That does not change the numbers; it is why I'm telling you.</p>
+
+<!--partner-banner-->
+
+<h2 id="what-a-quote-includes">What a flat-rate quote actually covers</h2>
+
+<p>Most east-side quotes are flat-rate. One price covers delivery, a set number of rental days, the pull, and disposal up to an included weight. Anything past that weight or those days costs extra.</p>
+
+<p>The two lists above show why the headline number is only half the story. The City of Mont Belvieu price is per pull with a 10-ton ceiling. No Bull's price includes 2 tons, with delivery, pickup, and driveway boards included, and charges $85 for each ton over. Same container size. Very different math once the scale gets involved.</p>
+
+<p>Run one example. A 7-day No Bull 20-yard is $499. Load it with 3 tons of shingles and you pay for 1 ton over: $499 plus $85, so $584. Load 2 tons of furniture and boxes and you pay $499. The bin does not care what you paid for the sofa. The landfill scale only cares what it weighs.</p>
+
+<p>For the general mechanics of a quote, the <a href="/resources/what-does-a-dumpster-rental-cost">national dumpster rental cost guide</a> covers how companies build prices. The <a href="/resources/texas-dumpster-rental-cost">Texas dumpster rental cost guide</a> covers DFW, Austin, and San Antonio.</p>
+
+<!--survey-mid-->
+
+<h2 id="fees">The fees that turn a quote into an invoice</h2>
+
+<p>Every company names these differently. Ask for each one by name, in writing, before the bin lands. Here are the ones No Bull publishes, as a worked example of what to ask any company for:</p>
+
+<ul>
+  <li><strong>Weight overage:</strong> $85 per ton over the 2 included tons</li>
+  <li><strong>Extra days:</strong> $30 per day past the rental period</li>
+  <li><strong>Overloaded bin:</strong> $150 for debris above the rim or an overweight load</li>
+  <li><strong>Dry run:</strong> $150 when the driver shows up and cannot set or pull the bin, like a blocked driveway or a locked gate</li>
+  <li><strong>Prohibited items:</strong> $200 for each one found in the load, such as tires, batteries, mattresses, or concrete</li>
+</ul>
+
+<p>The dry-run fee is the one I watched people pay most often in my driving years. Somebody's brother-in-law parks across the driveway the morning of the pull. Nobody tells the brother-in-law. (There is always a brother-in-law.)</p>
+
+<p>Mattresses on that prohibited list surprise people. Houston heavy trash and Pasadena's bulk pickup in Frontier areas both take them, so put them out on bulk day instead of in the bin.</p>
+
+<h2 id="compare-quotes">How to compare two East Houston quotes</h2>
+
+<p>Line them up on the same five numbers. If a company will not give you one of them, that is your answer about the company.</p>
+
+<ol>
+  <li>Price for the size you need, for the days you need</li>
+  <li>Included tons</li>
+  <li>Overage per ton</li>
+  <li>Extra-day rate</li>
+  <li>Dry-run, overfill, and prohibited-item fees</li>
+</ol>
+
+<p>Then do the math for your actual debris. A cheaper base price with 1 ton included can lose to a pricier one with 2 tons on a roof job. On a light cleanout, it is the other way around.</p>
+
+<p>Check the address too. Inside Mont Belvieu city limits, the City provides construction roll-offs, and private companies need a City C&amp;D hauler permit. Pasadena points residents to Waste Management for roll-offs on residential construction. Dayton contracts its trash service to Frontier Waste Solutions. Ask any company whether it serves inside your city limits before you compare prices. The <a href="/providers/texas">Texas provider directory</a> lists companies by area.</p>
+
+<figure class="my-8">
+  <img src="/RDF-Images/construction-site-roll-off-dumpster.webp" alt="Roll-off dumpster on a new home construction site, the kind of job where included tons decide the final cost" width="1260" height="750" loading="lazy" class="w-full rounded-lg" />
+</figure>
+
+<h2 id="skip-it">When you should not rent a dumpster at all</h2>
+
+<p>This is the part a rental company's website will not lead with. Several east-side cities already haul a lot of what people rent bins for.</p>
+
+<ul>
+  <li><strong>Houston:</strong> heavy trash runs every other month for homes on City curbside service, up to 8 cubic yards, including up to 4 cubic yards of resident-generated building material. See the <a href="/locations/houston-tx-dumpster-rental">Houston dumpster rental guide</a>.</li>
+  <li><strong>La Porte:</strong> heavy trash takes building debris up to 10 cubic yards a pile, but not tile, brick, or concrete. See the <a href="/locations/la-porte-tx-dumpster-rental">La Porte guide</a>.</li>
+  <li><strong>Baytown:</strong> the Green Center takes a pickup load of household debris and brush from residents for $10, cash. See the <a href="/locations/baytown-tx-dumpster-rental">Baytown guide</a>.</li>
+  <li><strong>Pasadena:</strong> residents get one 2-cubic-yard load a month at the City landfill with an original water bill. See the <a href="/locations/pasadena-tx-dumpster-rental">Pasadena guide</a>.</li>
+  <li><strong>Mont Belvieu:</strong> City utility customers can rent the 8-yard Litter Critter for $50 plus tax. See the <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu guide</a>.</li>
+</ul>
+
+<p>Crosby has no city service, so check your MUD or HOA. The <a href="/locations/crosby-tx-dumpster-rental">Crosby guide</a> and the <a href="/locations/dayton-tx-dumpster-rental">Dayton guide</a> cover what applies there.</p>
+
+<p>Rule of thumb: a couch, a mattress, and a carpet do not need a roll-off. A roof, a tiled bathroom, or a flood gut-out does.</p>
+
+<h2 id="save-money">Five ways to spend less on the bin</h2>
+
+<ol>
+  <li><strong>Keep heavy debris separate.</strong> Concrete, brick, and dirt hit weight limits at a fraction of the volume. Many companies want them in their own bin, or not at all.</li>
+  <li><strong>Book the days you need, not the days you hope.</strong> A 3-day rental that runs 7 days at $30 a day costs more than booking 7 days up front.</li>
+  <li><strong>Load flat and low.</strong> Break down furniture and cabinets. Air is the most expensive thing people throw away.</li>
+  <li><strong>Clear the driveway the night before.</strong> A $150 dry run buys you nothing.</li>
+  <li><strong>Pick the right size once.</strong> The <a href="/resources/20-yard-dumpster-rental-houston">20-yard dumpster guide for the Houston area</a> covers when a 20 is enough, and the <a href="/resources/residential-dumpster-rental-east-houston">residential dumpster guide for East Houston</a> covers sizing by project.</li>
+</ol>
+
+<p>Before you load anything with a can on it, check <a href="https://oce.harriscountytx.gov/Services/Household-Hazardous-Waste/FAQ" target="_blank" rel="noopener noreferrer">Harris County's household hazardous waste program</a>, which is free for unincorporated residents, or your city's collection day. Paint and chemicals do not belong in a roll-off, and finding them costs you more than finding a collection day.</p>
+
+<p>Get the included tons in writing, keep the driveway clear, and leave the concrete out. Do those three things and the invoice will match the quote, which in this business counts as a happy ending.</p>
+`,
+  },
+  {
+    slug: '20-yard-dumpster-rental-houston',
+    title: '20 Yard Dumpster Rental in Houston: Size, Weight & Price',
+    metaTitle: '20 Yard Dumpster Rental in Houston',
+    excerpt:
+      'A 20-yard roll-off handles most Houston-area roofs, remodels, and cleanouts. Here are the real dimensions, the 2-ton question, published prices, and when to size down or up.',
+    category: 'Geo Guide',
+    coverImage: '/RDF-Images/roofing-job-site-dumpster-rental.webp',
+    coverImageAlt: '20 yard roll-off dumpster in a driveway during a roof tear-off on a Houston-area house',
+    date: '2026-12-04',
+    author: 'Jake Harlow',
+    metaDescription:
+      '20 yard dumpster rental in Houston and Baytown: real dimensions, included tons, published prices, what fits, driveway placement, and when to size up or down.',
+    readingTime: 8,
+    keywords: [
+      '20 yard dumpster rental houston',
+      '20 yard dumpster rental baytown',
+      '20 yard dumpster rental cost houston',
+      '20 yard roll off dumpster houston',
+      '20 yard dumpster dimensions houston',
+    ],
+    partnerBanner: { providerSlug: 'no-bull-waste-solutions', areaName: 'Houston-area' },
+    midSurvey: {
+      headline: 'Get a 20-Yard Dumpster Quote in the Houston Area',
+      description:
+        "Tell us what you're hauling and where the bin goes. We'll help connect you with a local roll-off provider serving your address.",
+    },
+    toc: [
+      { id: 'dimensions', title: 'How big a 20-yard actually is' },
+      { id: 'what-fits', title: 'Houston-area jobs that fit a 20-yard' },
+      { id: 'weight', title: 'The 2-ton question' },
+      { id: 'prices', title: 'Published 20-yard prices on the east side' },
+      { id: 'placement', title: 'Getting a 20-yard onto a Houston driveway' },
+      { id: 'wrong-size', title: 'When a 20-yard is the wrong size' },
+    ],
+    faq: [
+      {
+        question: 'How much does a 20 yard dumpster rental cost in Houston?',
+        answer:
+          'Most companies quote by address. Two published east-side prices: No Bull Waste Solutions, a sponsored partner, lists $399 for 3 days or $499 for 7 days with 2 tons included. The City of Mont Belvieu charges $452.63 per pull plus tax for a 20-yard inside its city limits, with a 10-ton maximum.',
+      },
+      {
+        question: 'What are the dimensions of a 20 yard dumpster?',
+        answer:
+          'The City of Mont Belvieu publishes its 20-yard at 22 feet 6 inches long, 7 feet 8 inches wide, and 4 feet 4 inches high. Other companies run close to that, but measurements vary by container. Confirm the length if your driveway is short.',
+      },
+      {
+        question: 'How much weight can a 20 yard dumpster hold?',
+        answer:
+          'The included weight is set by the rental company, not the container. No Bull includes 2 tons on its 20-yard. The City of Mont Belvieu sets a 10-ton maximum. Ask for the included tons and the per-ton overage before you book.',
+      },
+      {
+        question: 'Is a 20 yard dumpster big enough for a roof?',
+        answer:
+          'For most single-story Houston-area houses, yes by volume. Weight is the catch. Shingles are heavy, and RDF\'s roofing guide puts a medium residential tear-off at 3 to 5 tons, so a 2-ton allowance will likely mean overage. Price the overage before the crew starts.',
+      },
+      {
+        question: 'Can I rent a 20 yard dumpster in Baytown?',
+        answer:
+          'Yes. Several companies serve Baytown, and No Bull lists Baytown as its lead service city. Check whether City pickup or the Green Center covers your job first, since a few large items do not need a roll-off.',
+      },
+      {
+        question: 'Can I put concrete in a 20 yard dumpster?',
+        answer:
+          'Usually not in a standard 20-yard rental. Concrete and dirt hit weight limits at a fraction of the volume, and some companies, No Bull included, do not accept them at all. Ask for a separate heavy-debris bin.',
+      },
+      {
+        question: 'How much space do I need for a 20 yard dumpster?',
+        answer:
+          'Plan on about 23 feet of flat length for the container, plus room for the truck to back in straight. Clear overhead wires and branches. Tell the company about gates, ditches, or soft ground before delivery day.',
+      },
+    ],
+    body: `
+<p>A 20 yard dumpster rental in Houston is the size most east-side homeowners should book first. It handles a typical roof, a kitchen gut, or a full house cleanout in one pull. (I have tried to think of a 20-yard pun for years. Nothing fits. Which, for once, is not a problem with the 20-yard.)</p>
+
+<p>The size is rarely the problem. The included weight is. This guide covers the real dimensions, what fits, the published east-side prices, and when a 20 is the wrong call, for Houston, Baytown, Pasadena, La Porte, Crosby, and Dayton.</p>
+
+<div class="not-prose my-8 rounded-lg border border-orange-200 bg-orange-50 p-6">
+  <p class="text-sm font-semibold uppercase tracking-wide text-orange-700 mb-2">TL;DR</p>
+  <p class="text-charcoal text-sm leading-relaxed">A 20-yard is about 22.5 feet long, under 8 feet wide, and just over 4 feet tall. It fits most Houston-area roofs, kitchen remodels, flood gut-outs, and cleanouts by volume. Weight decides the bill: ask how many tons are included and what each extra ton costs. Keep concrete and dirt out of it.</p>
+</div>
+
+<h2 id="dimensions">How big a 20-yard actually is</h2>
+
+<p>The City of Mont Belvieu publishes its 20-yard at <strong>22 feet 6 inches long, 7 feet 8 inches wide, and 4 feet 4 inches high</strong>. That is the only official set of dimensions I found for a Houston-area roll-off. Private companies run close to that, but each container is a little different. If your driveway is short, ask for the exact length.</p>
+
+<p>Twenty cubic yards is roughly eight pickup-truck loads. That comparison works for furniture and framing scrap. It falls apart with tile and shingles, which fill the weight allowance long before they fill the bin.</p>
+
+<p>The <a href="/resources/20-yard-dumpster-rental">national 20-yard dumpster guide</a> covers the general mechanics. This one sticks to what changes on the east side of Houston.</p>
+
+<!--partner-banner-->
+
+<h2 id="what-fits">Houston-area jobs that fit a 20-yard</h2>
+
+<div class="not-prose overflow-x-auto my-8">
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-charcoal text-white">
+        <th class="px-4 py-3 text-left font-semibold">Job</th>
+        <th class="px-4 py-3 text-left font-semibold">Fits a 20-yard?</th>
+        <th class="px-4 py-3 text-left font-semibold">Watch for</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="border-b border-gray-200 bg-white">
+        <td class="px-4 py-3 font-medium">Single-story roof tear-off</td>
+        <td class="px-4 py-3">Yes, by volume</td>
+        <td class="px-4 py-3">Shingle weight; two layers weigh more</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-gray-50">
+        <td class="px-4 py-3 font-medium">Kitchen gut</td>
+        <td class="px-4 py-3">Yes</td>
+        <td class="px-4 py-3">Tile floors and stone counters</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-white">
+        <td class="px-4 py-3 font-medium">Single-story flood gut-out</td>
+        <td class="px-4 py-3">Usually</td>
+        <td class="px-4 py-3">Wet drywall and carpet are heavy</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-gray-50">
+        <td class="px-4 py-3 font-medium">Full-house or estate cleanout</td>
+        <td class="px-4 py-3">Yes for most homes</td>
+        <td class="px-4 py-3">Add a shop or barn and size up</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-white">
+        <td class="px-4 py-3 font-medium">Fence replacement</td>
+        <td class="px-4 py-3">More than enough</td>
+        <td class="px-4 py-3">A 10-yard often does it</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-gray-50">
+        <td class="px-4 py-3 font-medium">Two-story flood gut-out</td>
+        <td class="px-4 py-3">Often not</td>
+        <td class="px-4 py-3">Consider a 30-yard or a second pull</td>
+      </tr>
+      <tr class="border-b border-gray-200 bg-white">
+        <td class="px-4 py-3 font-medium">Patio slab or driveway removal</td>
+        <td class="px-4 py-3">No</td>
+        <td class="px-4 py-3">Use a smaller heavy-debris bin</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Roofs are the big one out here. Gulf storms take shingles off east-side houses most years. Pasadena requires a permit when more than 25% of a roof is replaced or repaired, at $40 for a residential job. The <a href="/resources/roofing-dumpster-rental">roofing dumpster rental guide</a> covers tear-off weights in detail.</p>
+
+<!--survey-mid-->
+
+<h2 id="weight">The 2-ton question</h2>
+
+<p>Container size and included weight are two different numbers. The company sets the weight, not the steel.</p>
+
+<p>No Bull Waste Solutions, a sponsored partner of this site that rents only 20-yards, includes 2 tons and charges $85 for each ton over. The City of Mont Belvieu sets a 10-ton maximum on its 20-yard. Other companies land somewhere else. Ask before you book.</p>
+
+<p>Here is how that plays out. RDF's roofing guide puts a medium residential tear-off at 3 to 5 tons. On a 2-ton allowance at $85 a ton, that is $85 to $255 in overage. Furniture and boxes from a cleanout often stay under 2 tons in the same bin. Same container. Different invoice.</p>
+
+<p>Rule of thumb: if the job is shingles, tile, plaster, or wet drywall, plan on overage and price it up front. If it is furniture, cabinets, and framing scrap, the included tons usually hold.</p>
+
+<h2 id="prices">Published 20-yard prices on the east side</h2>
+
+<p>Most companies do not publish prices. These are the two I could verify in December 2026:</p>
+
+<ul>
+  <li><strong>No Bull Waste Solutions (sponsored):</strong> $399 for 3 days or $499 for 7 days, 2 tons included, $85 per ton over, $30 per extra day. Delivery, pickup, and driveway boards are included.</li>
+  <li><strong>City of Mont Belvieu (municipal):</strong> $452.63 per pull plus tax, 10-ton maximum. This applies to construction roll-offs inside Mont Belvieu city limits, where the City is the provider. See the <a href="https://www.montbelvieu.net/575/Roll-Off-Dumpsters" target="_blank" rel="noopener noreferrer">City's roll-off page</a>.</li>
+</ul>
+
+<p>For the fees that sit on top of those prices, read the <a href="/resources/east-houston-dumpster-rental-cost">East Houston dumpster rental cost guide</a>. Check your city limits too. Inside Mont Belvieu, Pasadena, and Dayton, ask whether a private company can serve your address. Each of those cities has its own hauling arrangement.</p>
+
+<figure class="my-8">
+  <img src="/RDF-Images/apartment-turnover-dumpster-rental.webp" alt="20 yard dumpster set on a residential driveway in front of a garage during a cleanout" width="1260" height="750" loading="lazy" class="w-full rounded-lg" />
+</figure>
+
+<h2 id="placement">Getting a 20-yard onto a Houston driveway</h2>
+
+<p>Most east-side neighborhoods have no alleys, so the bin goes on the driveway. A few things to sort out before the driver shows up:</p>
+
+<ul>
+  <li><strong>Length:</strong> about 23 feet of flat surface for the container, plus room for the truck to back in straight.</li>
+  <li><strong>Boards:</strong> ask whether the company puts boards under the bin. No Bull includes them. Newer concrete and pavers need them most.</li>
+  <li><strong>Overhead:</strong> clear wires and low branches. The truck tilts its bed to set the container.</li>
+  <li><strong>Soft ground:</strong> lots near the bay and the San Jacinto River stay soft after rain. A loaded bin on wet grass leaves ruts, and a stuck truck costs extra.</li>
+  <li><strong>Street placement:</strong> call your city first. Each one handles it differently.</li>
+</ul>
+
+<p>Your city guide has the local placement rules: <a href="/locations/baytown-tx-dumpster-rental">Baytown</a>, <a href="/locations/pasadena-tx-dumpster-rental">Pasadena</a>, <a href="/locations/la-porte-tx-dumpster-rental">La Porte</a>, <a href="/locations/crosby-tx-dumpster-rental">Crosby</a>, <a href="/locations/dayton-tx-dumpster-rental">Dayton</a>, <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu</a>, and <a href="/locations/houston-tx-dumpster-rental">Houston</a>.</p>
+
+<h2 id="wrong-size">When a 20-yard is the wrong size</h2>
+
+<p><strong>Go smaller</strong> for a single bathroom, a garage, or a fence line. A 10-yard often does it. Sometimes no bin does: Houston heavy trash takes up to 8 cubic yards every other month for homes on City curbside service. La Porte heavy trash takes up to 10 cubic yards of building debris, minus tile, brick, and concrete.</p>
+
+<p><strong>Go bigger</strong> for a two-story flood gut-out, a whole-house remodel, or new construction. A 30-yard or a second pull makes more sense. Compare the second-pull price against a 30-yard before you book.</p>
+
+<p><strong>Go separate</strong> for concrete, brick, and dirt. Those need a small heavy-debris bin, and some companies do not take them at all. Check the <a href="https://www.epa.gov/smm/sustainable-management-construction-and-demolition-materials" target="_blank" rel="noopener noreferrer">EPA's guidance on construction and demolition materials</a> if you have clean concrete. It can often be recycled instead of landfilled.</p>
+
+<p>For the full project-by-project breakdown, the <a href="/resources/residential-dumpster-rental-east-houston">residential dumpster guide for East Houston</a> covers remodels, cleanouts, roofs, and storm debris.</p>
+
+<p>Book the 20, ask about the tons, and leave the concrete for its own bin. It is the most popular size for a reason, and the reason is not that it photographs well.</p>
+`,
+  },
+  {
+    slug: 'residential-dumpster-rental-east-houston',
+    title: 'Residential Dumpster Rental in East Houston: Size It Right',
+    metaTitle: 'Residential Dumpster Rental in Houston',
+    excerpt:
+      'Remodels, roofs, cleanouts, rental turnovers, and storm debris on the east side of Houston: which size each job needs, what the city will haul for free, and how to keep your driveway intact.',
+    category: 'Geo Guide',
+    coverImage: '/RDF-Images/estate-cleanout-dumpster-rental.webp',
+    coverImageAlt: 'Residential roll-off dumpster in a driveway during a home cleanout and renovation in East Houston',
+    date: '2026-12-04',
+    author: 'Jake Harlow',
+    metaDescription:
+      'Residential dumpster rental in Houston and Baytown: sizes for remodels, roofs, cleanouts, rental turnovers, and storm debris, plus how to protect your driveway.',
+    readingTime: 8,
+    keywords: [
+      'residential dumpster rental houston',
+      'home renovation dumpster rental houston',
+      'dumpster rental for home cleanout houston',
+      'roofing dumpster rental east houston',
+      'residential dumpster rental baytown',
+    ],
+    partnerBanner: { providerSlug: 'no-bull-waste-solutions', areaName: 'East Houston' },
+    midSurvey: {
+      headline: 'Get a Free Quote for Your Home Project',
+      description:
+        "Tell us about the job and the address. We'll help connect you with a local roll-off provider serving your area.",
+    },
+    toc: [
+      { id: 'sizes-by-job', title: 'Dumpster size by home project' },
+      { id: 'cleanouts', title: 'Garage, household, and estate cleanouts' },
+      { id: 'remodels', title: 'Kitchen and bathroom remodels' },
+      { id: 'roofs-storms', title: 'Roofs and storm debris' },
+      { id: 'rental-turnovers', title: 'Rental property turnovers' },
+      { id: 'skip-it', title: 'When the city hauls it for you' },
+      { id: 'driveway', title: 'Protecting your driveway and prepping for delivery' },
+    ],
+    faq: [
+      {
+        question: 'What size dumpster do I need for a home cleanout in Houston?',
+        answer:
+          'A 20-yard handles most full-house cleanouts. A garage or one room fits in a 10-yard. If the property has a shop or barn too, a 30-yard is safer. When you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'What size dumpster do I need for a kitchen remodel?',
+        answer:
+          'A 20-yard covers most full kitchens. A 10 or 15-yard is usually enough for one bathroom. Tile and stone counters are heavy, so tell the company before it quotes.',
+      },
+      {
+        question: 'Can I put roofing shingles in a residential dumpster?',
+        answer:
+          'Yes, in most roll-offs. City pickup in Houston, Baytown, and La Porte will not take shingles, so a roof needs a bin. Shingles are heavy, so ask how many tons are included and what each extra ton costs.',
+      },
+      {
+        question: 'Will a dumpster damage my driveway?',
+        answer:
+          'It can, especially on new concrete or pavers. Ask the company to set boards under the container; some include them. Keep the bin off soft grass after rain and do not overload it.',
+      },
+      {
+        question: 'Do I need a permit for a dumpster on my driveway in East Houston?',
+        answer:
+          'Usually not for a bin on your own driveway. The street is different, so call your city first. The job itself may need a permit: Pasadena requires one when more than 25% of a roof is replaced or repaired.',
+      },
+      {
+        question: 'Is junk removal cheaper than a dumpster for a small cleanout?',
+        answer:
+          'Sometimes. For a few large items, City bulk pickup is cheapest. For a partial load you do not want to lift yourself, junk removal can make sense. For a full house or a remodel, a dumpster is usually the better price per load.',
+      },
+      {
+        question: 'What should I do before the dumpster is delivered?',
+        answer:
+          'Clear the driveway, move cars, unlock gates, and mark the spot. Check overhead wires and low branches. If the driver cannot set the bin, many companies charge a dry-run fee.',
+      },
+    ],
+    body: `
+<p>Residential dumpster rental in Houston's east side comes down to one decision: what size bin your project needs. Most homes need a 10, 15, or 20-yard. (I once watched a homeowner rent a 40-yard for a bathroom. It was the most spacious bathroom renovation in the history of Harris County.)</p>
+
+<p>This guide covers the jobs I see most on the east side: cleanouts, remodels, roofs, rental turnovers, and storm debris. It also covers what Houston, Baytown, Pasadena, La Porte, and the rest of the area will haul for free, because sometimes the right size is no bin at all.</p>
+
+<div class="not-prose my-8 rounded-lg border border-orange-200 bg-orange-50 p-6">
+  <p class="text-sm font-semibold uppercase tracking-wide text-orange-700 mb-2">TL;DR</p>
+  <p class="text-charcoal text-sm leading-relaxed">A 10-yard handles a garage, a bathroom, or a fence. A 20-yard handles most kitchens, roofs, and full-house cleanouts. Size up for two-story flood gut-outs and whole-house remodels. Check City bulk pickup before renting for furniture-only jobs, and get boards under the bin on new concrete.</p>
+</div>
+
+<h2 id="sizes-by-job">Dumpster size by home project</h2>
+
+<div class="not-prose overflow-x-auto my-8">
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-charcoal text-white">
+        <th class="px-4 py-3 text-left font-semibold">Project</th>
+        <th class="px-4 py-3 text-left font-semibold">Usual size</th>
+        <th class="px-4 py-3 text-left font-semibold">Why</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="border-b border-gray-200 bg-white"><td class="px-4 py-3 font-medium">Garage cleanout</td><td class="px-4 py-3">10-yard</td><td class="px-4 py-3">No basements here, so the garage holds everything</td></tr>
+      <tr class="border-b border-gray-200 bg-gray-50"><td class="px-4 py-3 font-medium">Bathroom remodel</td><td class="px-4 py-3">10 or 15-yard</td><td class="px-4 py-3">Small volume, heavy tile</td></tr>
+      <tr class="border-b border-gray-200 bg-white"><td class="px-4 py-3 font-medium">Kitchen remodel</td><td class="px-4 py-3">20-yard</td><td class="px-4 py-3">Cabinets and counters take space</td></tr>
+      <tr class="border-b border-gray-200 bg-gray-50"><td class="px-4 py-3 font-medium">Roof tear-off</td><td class="px-4 py-3">20-yard</td><td class="px-4 py-3">Volume fits; watch the weight</td></tr>
+      <tr class="border-b border-gray-200 bg-white"><td class="px-4 py-3 font-medium">Full-house or estate cleanout</td><td class="px-4 py-3">20-yard</td><td class="px-4 py-3">One delivery, one pull for most homes</td></tr>
+      <tr class="border-b border-gray-200 bg-gray-50"><td class="px-4 py-3 font-medium">Rental property turnover</td><td class="px-4 py-3">10 to 20-yard</td><td class="px-4 py-3">Depends on what the last tenant left</td></tr>
+      <tr class="border-b border-gray-200 bg-white"><td class="px-4 py-3 font-medium">Storm or flood gut-out</td><td class="px-4 py-3">20 to 30-yard</td><td class="px-4 py-3">Wet drywall and carpet are bulky and heavy</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p>When you are between two sizes, take the bigger one. A second haul costs more than the upgrade. The <a href="/resources/how-to-choose-the-right-dumpster-size">dumpster size guide</a> covers the general math, and the <a href="/resources/20-yard-dumpster-rental-houston">Houston 20-yard guide</a> covers the most common size in detail.</p>
+
+<!--partner-banner-->
+
+<h2 id="cleanouts">Garage, household, and estate cleanouts</h2>
+
+<p>Cleanouts are mostly light and bulky. Furniture, boxes, clothes, and old exercise equipment that has been a coat rack since 2009. A 10-yard handles most one-car garages. A 20-yard handles most full houses.</p>
+
+<p>Estate cleanouts in older east-side neighborhoods run bigger than people expect. Long-held houses in Baytown, Pasadena, and La Porte often have a full garage, an attic, and a shed. Plan on a 20. If there is a shop or barn on an acreage lot near Crosby or Dayton, plan on a 30.</p>
+
+<p>Pull out mattresses, tires, paint, and anything with refrigerant before you load. Those are banned from most roll-offs. The <a href="/resources/estate-cleanout-dumpster-rental">estate cleanout dumpster guide</a> covers sorting a full house.</p>
+
+<!--survey-mid-->
+
+<h2 id="remodels">Kitchen and bathroom remodels</h2>
+
+<p>Remodels are the opposite of cleanouts: small volume, heavy weight. Tile, mortar beds, cast-iron tubs, and stone counters fill the weight allowance long before they fill the bin.</p>
+
+<p>Many east-side homes date from the 1950s through the 1970s and are on their second or third kitchen. Pasadena grew from 22,483 people in 1950 to 89,957 in 1970, and plenty of those kitchens have not been touched since. If your home was built before 1978, test for lead paint before you demo. The <a href="https://www.epa.gov/lead/renovation-repair-and-painting-program" target="_blank" rel="noopener noreferrer">EPA's Renovation, Repair and Painting rule</a> covers what contractors must do.</p>
+
+<p>The <a href="/resources/kitchen-remodel-dumpster-rental">kitchen remodel dumpster guide</a> and the <a href="/resources/bathroom-remodel-dumpster-rental">bathroom remodel dumpster guide</a> cover each job in detail.</p>
+
+<figure class="my-8">
+  <img src="/RDF-Images/storm-cleanup-dumpster-rental.webp" alt="Residential dumpster in a driveway filled with storm debris and branches after a Gulf storm" width="1260" height="750" loading="lazy" class="w-full rounded-lg" />
+</figure>
+
+<h2 id="roofs-storms">Roofs and storm debris</h2>
+
+<p>Gulf storms keep east Houston roofers busy. A 20-yard fits most single-story tear-offs by volume. Weight is the catch: RDF's <a href="/resources/roofing-dumpster-rental">roofing dumpster guide</a> puts a medium tear-off at 3 to 5 tons. Ask about included tons before the crew starts.</p>
+
+<p>City pickup in Houston, Baytown, and La Porte does not take shingles. Neither does Harris County's household hazardous waste program. A roof needs a roll-off.</p>
+
+<p>Flood gut-outs are their own animal. Wet drywall, insulation, carpet, and cabinets come out fast and weigh more than they look. A 20-yard handles most single-story homes, and a 30 handles a two-story. In Crosby and other unincorporated areas near the San Jacinto River, check the <a href="https://oce.harriscountytx.gov/Services/Permits/Floodplain-Management" target="_blank" rel="noopener noreferrer">Harris County floodplain permit rules</a> before rebuilding.</p>
+
+<p>Keep storm brush separate from building debris. Cities and landfills treat them differently, and mixing them can cost you.</p>
+
+<h2 id="rental-turnovers">Rental property turnovers</h2>
+
+<p>A tenant moves out and leaves a couch, a mattress, and 40 bags of something. Landlords on the east side face this often. A 10-yard handles most apartment or small-house turnovers. A 20 makes sense when the turnover includes new flooring or cabinets.</p>
+
+<p>Check timing. Houston heavy trash runs every other month. Pasadena bulk pickup runs every two weeks in Frontier areas. If the next tenant moves in Friday, a bin you control beats a pickup date you do not.</p>
+
+<h2 id="skip-it">When the city hauls it for you</h2>
+
+<p>Not every job needs a bin. If yours is mostly furniture and boxes, check these first:</p>
+
+<ul>
+  <li><strong>Houston:</strong> heavy trash every other month, up to 8 cubic yards, including up to 4 cubic yards of resident building material</li>
+  <li><strong>Baytown:</strong> 1 or 2 large items per collection day, and the Green Center takes a pickup load from residents for $10</li>
+  <li><strong>La Porte:</strong> heavy trash up to 10 cubic yards, including building debris but not tile, brick, or concrete</li>
+  <li><strong>Pasadena:</strong> bulk pickup every two weeks in Frontier areas, plus one free 2-cubic-yard load a month at the City landfill</li>
+  <li><strong>Mont Belvieu:</strong> the City's 8-yard Litter Critter for $50 plus tax for utility customers</li>
+</ul>
+
+<p>Your city guide has the details: <a href="/locations/houston-tx-dumpster-rental">Houston</a>, <a href="/locations/baytown-tx-dumpster-rental">Baytown</a>, <a href="/locations/la-porte-tx-dumpster-rental">La Porte</a>, <a href="/locations/pasadena-tx-dumpster-rental">Pasadena</a>, <a href="/locations/mont-belvieu-tx-dumpster-rental">Mont Belvieu</a>, <a href="/locations/crosby-tx-dumpster-rental">Crosby</a>, and <a href="/locations/dayton-tx-dumpster-rental">Dayton</a>. For pricing, read the <a href="/resources/east-houston-dumpster-rental-cost">East Houston dumpster rental cost guide</a>.</p>
+
+<h2 id="driveway">Protecting your driveway and prepping for delivery</h2>
+
+<p>Most east-side homes have no alley, so the bin goes on the driveway. A loaded roll-off weighs a lot, and the steel rails on the bottom are not gentle.</p>
+
+<ol>
+  <li><strong>Ask for boards.</strong> Some companies include them. Newer concrete, stamped concrete, and pavers need them most.</li>
+  <li><strong>Pick a firm spot.</strong> Lots near the bay and the river stay soft after rain. Grass is a bad idea in a wet week.</li>
+  <li><strong>Clear the path.</strong> Move cars the night before. Open the gates. Plan on about 23 feet of length for a 20-yard plus room for the truck.</li>
+  <li><strong>Look up.</strong> Wires and low branches stop deliveries. The truck tilts its bed to set the bin.</li>
+  <li><strong>Check the HOA.</strong> Many east-side subdivisions limit how long a bin can sit in view.</li>
+</ol>
+
+<p>If the driver cannot set the bin, expect a dry-run fee. I have seen it charged for a single parked Camry. The Camry was not sorry.</p>
+
+<p>Size it once, keep heavy debris separate, and put boards down. Your driveway will outlast the remodel, which is more than most kitchens from 1972 can say.</p>
+`,
+  },
 ]

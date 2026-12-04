@@ -6450,9 +6450,17 @@ export const texasProviders: Provider[] = [
       ],
       // Pasadena and Dayton have City hauler arrangements (Waste Management; Frontier).
       // No Bull advertises both as service areas; the note tells readers to confirm availability.
+      // The East Houston resource articles cover cities with hauler restrictions (including
+      // Mont Belvieu), so their banners carry the same note. Keyed by page slug.
       disclaimer: {
         text: 'Contact No Bull Waste Solutions directly to confirm dumpster availability at your project address. Local service restrictions may apply.',
-        citySlugs: ['pasadena-tx-dumpster-rental', 'dayton-tx-dumpster-rental'],
+        citySlugs: [
+          'pasadena-tx-dumpster-rental',
+          'dayton-tx-dumpster-rental',
+          'east-houston-dumpster-rental-cost',
+          '20-yard-dumpster-rental-houston',
+          'residential-dumpster-rental-east-houston',
+        ],
       },
     },
   },

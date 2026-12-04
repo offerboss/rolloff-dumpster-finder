@@ -247,6 +247,27 @@ const resourceCards = [
   },
   {
     badge: 'Geo Guide',
+    title: 'Dumpster Rental Cost in East Houston: The Real Numbers',
+    excerpt:
+      'The published roll-off prices I could verify for Baytown, Pasadena, La Porte, and Mont Belvieu, plus the fees that move the invoice and when to skip the rental.',
+    href: '/resources/east-houston-dumpster-rental-cost',
+  },
+  {
+    badge: 'Geo Guide',
+    title: '20 Yard Dumpster Rental in Houston: Size, Weight & Price',
+    excerpt:
+      'Real dimensions, the 2-ton question, published east-side prices, and when a 20-yard is the wrong size for a Houston-area job.',
+    href: '/resources/20-yard-dumpster-rental-houston',
+  },
+  {
+    badge: 'Geo Guide',
+    title: 'Residential Dumpster Rental in East Houston: Size It Right',
+    excerpt:
+      'Sizes for remodels, roofs, cleanouts, rental turnovers, and storm debris, plus what the city hauls for free and how to keep the driveway intact.',
+    href: '/resources/residential-dumpster-rental-east-houston',
+  },
+  {
+    badge: 'Geo Guide',
     title: '20 Yard Dumpster Rental in Colorado: Cost, Size & Best Uses',
     excerpt:
       'What a 20-yard holds, how it is priced across Colorado markets from Pueblo to Denver to the mountains, and when to size up or down.',

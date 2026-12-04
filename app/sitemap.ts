@@ -881,6 +881,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://www.rolloffdumpsterfinder.com/resources/east-houston-dumpster-rental-cost',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/resources/20-yard-dumpster-rental-houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/resources/residential-dumpster-rental-east-houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://www.rolloffdumpsterfinder.com/resources/20-yard-dumpster-rental-colorado',
       lastModified: new Date(),
       changeFrequency: 'monthly',

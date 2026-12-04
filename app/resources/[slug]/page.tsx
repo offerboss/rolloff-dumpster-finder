@@ -4,6 +4,8 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { blogPosts } from '@/content/blog-posts'
 import RDFLeadSurvey from '@/components/RDFLeadSurvey'
+import PartnerBanner from '@/components/PartnerBanner'
+import { allProviders } from '@/content/providers'
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -136,6 +138,14 @@ export default async function ResourcePostPage({ params }: Props) {
   // One survey anchor per article: the mid-article survey when configured,
   // otherwise the bottom survey (a default one when the post has none).
   const hasMidSurvey = Boolean(post.midSurvey && post.body?.includes('<!--survey-mid-->'))
+
+  // Paid partner banner, rendered at <!--partner-banner--> in the body.
+  const bannerPartner = post.partnerBanner
+    ? allProviders.find(
+        (p) => p.slug === post.partnerBanner!.providerSlug && p.featured && p.website && p.banner,
+      )
+    : undefined
+  const hasBanner = Boolean(bannerPartner && post.body?.includes('<!--partner-banner-->'))
   const bottomSurvey = post.bottomSurvey ?? (hasMidSurvey ? null : {
     headline: 'Get a Free Dumpster Rental Quote',
     description: "Tell us about your project and we'll help connect you with a local dumpster rental provider serving your area.",
@@ -267,11 +277,9 @@ export default async function ResourcePostPage({ params }: Props) {
           .
         </p>
 
-        {/* Body — split around <!--survey-mid--> if a mid-article survey is configured */}
+        {/* Body — split around <!--partner-banner--> and <!--survey-mid--> markers when configured */}
         {post.body ? (
           (() => {
-            const SPLIT_MARKER = '<!--survey-mid-->'
-            const hasSplit = hasMidSurvey
             const proseClasses = `prose prose-lg max-w-none
               prose-headings:text-charcoal prose-headings:font-bold
               prose-h2:text-2xl prose-h2:mt-12 prose-h2:mb-4
@@ -281,26 +289,45 @@ export default async function ResourcePostPage({ params }: Props) {
               prose-strong:text-charcoal
               prose-ul:text-gray-700 prose-li:my-1
               prose-table:text-sm`
-            if (hasSplit && post.midSurvey) {
-              const [part1, part2] = post.body.split(SPLIT_MARKER)
-              return (
-                <>
-                  <div className={proseClasses} dangerouslySetInnerHTML={{ __html: part1 }} />
-                  <RDFLeadSurvey
-                    headline={post.midSurvey.headline}
-                    description={post.midSurvey.description}
-                    placement="mid_article"
-                    sourcePage={`/resources/${post.slug}`}
-                    sourceTitle={post.title}
-                    className="my-12"
-                    anchorId="get-quote"
-                  />
-                  <div className={proseClasses} dangerouslySetInnerHTML={{ __html: part2 }} />
-                </>
-              )
+            const markers: string[] = []
+            if (hasBanner) markers.push('<!--partner-banner-->')
+            if (hasMidSurvey) markers.push('<!--survey-mid-->')
+            if (markers.length === 0) {
+              return <div className={proseClasses} dangerouslySetInnerHTML={{ __html: post.body }} />
             }
+            // Unused markers are HTML comments and render as nothing.
+            const parts = post.body.split(new RegExp(`(${markers.join('|')})`))
             return (
-              <div className={proseClasses} dangerouslySetInnerHTML={{ __html: post.body }} />
+              <>
+                {parts.map((part, i) => {
+                  if (part === '<!--partner-banner-->' && bannerPartner) {
+                    return (
+                      <PartnerBanner
+                        key={i}
+                        provider={{ ...bannerPartner, banner: bannerPartner.banner!, website: bannerPartner.website! }}
+                        cityName={post.partnerBanner!.areaName}
+                        pageSlug={post.slug}
+                      />
+                    )
+                  }
+                  if (part === '<!--survey-mid-->' && post.midSurvey) {
+                    return (
+                      <RDFLeadSurvey
+                        key={i}
+                        headline={post.midSurvey.headline}
+                        description={post.midSurvey.description}
+                        placement="mid_article"
+                        sourcePage={`/resources/${post.slug}`}
+                        sourceTitle={post.title}
+                        className="my-12"
+                        anchorId="get-quote"
+                      />
+                    )
+                  }
+                  if (!part.trim()) return null
+                  return <div key={i} className={proseClasses} dangerouslySetInnerHTML={{ __html: part }} />
+                })}
+              </>
             )
           })()
         ) : (
