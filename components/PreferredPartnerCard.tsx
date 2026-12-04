@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Provider } from '@/content/providers'
 import { partnerLink, telHref } from '@/lib/partner-links'
+import { CONTENT_CONTAINER } from '@/lib/layout'
 
 type Props = {
   provider: Provider
@@ -12,16 +13,16 @@ type Props = {
 
 export default function PreferredPartnerCard({ provider, cityName, placement, directoryHref }: Props) {
   return (
-    <section className="bg-white py-16 px-8 border-b border-[#E8E4DE]" aria-labelledby="preferred-partner-heading">
-      <div className="max-w-[1200px] mx-auto">
+    <section className="bg-white py-14 sm:py-16 border-b border-[#E8E4DE]" aria-labelledby="preferred-partner-heading">
+      <div className={CONTENT_CONTAINER}>
         <div className="w-10 h-[3px] bg-orange rounded-sm mb-5" />
         <h2
           id="preferred-partner-heading"
-          className="text-[clamp(22px,3vw,30px)] font-extrabold text-charcoal tracking-tight mb-3"
+          className="text-2xl sm:text-3xl font-extrabold text-charcoal tracking-tight leading-[1.2] mb-4"
         >
           {cityName}-area preferred partner
         </h2>
-        <p className="text-[15px] text-[#6B7280] max-w-[680px] leading-[1.65] mb-8">
+        <p className="text-[16px] text-[#444F5A] leading-[1.75] mb-8">
           Preferred partners pay for this placement. Other {cityName}-area roll-off companies are
           listed in the{' '}
           <Link href={directoryHref} className="text-orange underline underline-offset-2 hover:no-underline">
