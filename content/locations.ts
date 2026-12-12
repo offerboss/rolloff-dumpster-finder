@@ -4241,6 +4241,8 @@ export const cityLocations: CityLocation[] = [
       { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
       { label: 'Huffman dumpster rental guide', href: '/locations/huffman-tx-dumpster-rental' },
       { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
+      { label: 'Deer Park dumpster rental guide', href: '/locations/deer-park-tx-dumpster-rental' },
+      { label: 'Channelview dumpster rental guide', href: '/locations/channelview-tx-dumpster-rental' },
       { label: 'City of Houston heavy trash rules', href: 'https://www.houstontx.gov/solidwaste/heavytrash', external: true },
     ],
   },
@@ -4462,6 +4464,8 @@ export const cityLocations: CityLocation[] = [
     localGuides: [
       { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
       { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
+      { label: 'Channelview dumpster rental guide', href: '/locations/channelview-tx-dumpster-rental' },
+      { label: 'Highlands dumpster rental guide', href: '/locations/highlands-tx-dumpster-rental' },
       { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
       { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
       { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
@@ -4919,6 +4923,8 @@ export const cityLocations: CityLocation[] = [
       { label: 'Houston dumpster rental guide', href: '/locations/houston-tx-dumpster-rental' },
       { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
       { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Deer Park dumpster rental guide', href: '/locations/deer-park-tx-dumpster-rental' },
+      { label: 'Channelview dumpster rental guide', href: '/locations/channelview-tx-dumpster-rental' },
       { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
       { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
       { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
@@ -5145,6 +5151,9 @@ export const cityLocations: CityLocation[] = [
     localGuides: [
       { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
       { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Deer Park dumpster rental guide', href: '/locations/deer-park-tx-dumpster-rental' },
+      { label: 'Seabrook dumpster rental guide', href: '/locations/seabrook-tx-dumpster-rental' },
+      { label: 'Kemah dumpster rental guide', href: '/locations/kemah-tx-dumpster-rental' },
       { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
       { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
       { label: 'Southeast Texas roll-off companies', href: '/providers/texas' },
@@ -6187,6 +6196,904 @@ export const cityLocations: CityLocation[] = [
       { label: 'Chambers County solid waste and collection stations', href: 'https://www.chamberscountytx.gov/278', external: true },
     ],
   },
+  // ─── DEER PARK ────────────────────────────────────────────
+  {
+    slug: 'deer-park-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Deer Park',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Deer Park, TX: City Rules, Sizes & Costs',
+    metaDescription:
+      'Deer Park, TX dumpster rental: what City heavy trash will not take, the free Saturday transfer station, permits for roofs and remodels, and which bin size fits.',
+    primaryKeyword: 'dumpster rental deer park tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental deer park tx',
+      '20 yard dumpster rental deer park',
+      'residential dumpster rental deer park',
+      'construction dumpster rental deer park',
+      'dumpster rental cost deer park tx',
+      'deer park dumpster rental',
+      'roll off dumpster deer park',
+    ],
+    heroH1: 'Dumpster Rental in Deer Park, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Deer Park for roofing, remodels, storm cleanup, and home cleanouts, from the Ship Channel side down to the La Porte line.',
+    introParagraphs: [
+      'Deer Park is a city of 34,495 people at the 2020 census in southeast Harris County. The Houston Ship Channel bounds it on the north and La Porte wraps the south and east. The plants along the channel get the headlines. Most of the dumpster work is ordinary: roofs, kitchens, flooded floors, and garages full of 30 years of stuff.',
+      'The City runs its own trash crews. The Sanitation Division collects bagged household trash on Monday, Tuesday, Thursday, and Friday, and keeps Wednesday for heavy trash. Heavy trash takes yard waste, limbs, small furniture, and appliances. Limbs must be under 4 feet long and under 6 inches thick. The City’s heavy trash page also says it is not responsible for debris from private contracted jobs. When a roofer or remodeler does the work, plan for a container.',
+      'Residents get one more option before renting. The City transfer station at 610 Old Underwood Road is open Saturdays from 9 a.m. to 4:30 p.m., and it is free with a current utility bill and a driver’s license. It takes fencing, appliances, furniture, and electronics. For a garage cleanout you can load into a pickup, that may beat a rental.',
+      'Roofs, demolition, and remodels need a City permit. The Public Works Permit Office is at 710 E. San Augustine, 281-479-2394, and you can apply online through the City’s Citizen Self Service portal. Working without a permit costs a $500 penalty and a triple permit fee. The City’s website does not say whether private roll-off companies need a City permit, so ask the permit office before a bin goes anywhere but your own driveway. Rolloff Dumpster Finder lists roll-off companies that cover Deer Park from Pasadena, La Porte, and Baytown.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts, storm debris', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, flood tear-outs, outbuilding teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, commercial cleanup, large demolition jobs', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Deer Park requires a permit for re-roofing, and City heavy trash does not pick up a contractor’s debris. A 20-yard covers most single-family tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '02',
+        name: 'Flood & Water Damage Tear-Outs',
+        description:
+          'Tropical Storm Allison and Hurricane Harvey both dumped heavy rain across this area. Wet drywall, carpet, and pad weigh far more than dry. A 30-yard handles most whole-floor tear-outs, so tell the provider the material is wet.',
+      },
+      {
+        number: '03',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Remodels need a City permit, and tile is dense. A 15-yard handles a bathroom. A full kitchen with cabinets and counters usually needs a 20.',
+      },
+      {
+        number: '04',
+        name: 'Home Cleanouts',
+        description:
+          'Wednesday heavy trash takes small furniture and appliances, and the Saturday transfer station takes more if you can haul it. A full house in one weekend goes faster in a 15 or 20-yard bin.',
+      },
+      {
+        number: '05',
+        name: 'Storm & Tornado Cleanup',
+        description:
+          'An EF3 tornado hit downtown Deer Park in January 2023. Limbs over 6 inches thick and broken fencing go past the curb rules. A 20-yard handles most single-lot cleanups.',
+      },
+      {
+        number: '06',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements on the coast, so the garage and shed hold everything. A 10-yard covers most one-car garages. Remove the gas from a lawnmower before it goes anywhere.',
+      },
+      {
+        number: '07',
+        name: 'Fence Replacement',
+        description:
+          'The transfer station takes fencing for residents who haul it themselves. A contractor tearing out a full backyard run will want a 10 or 15-yard on site.',
+      },
+      {
+        number: '08',
+        name: 'Construction Debris',
+        description:
+          'Additions and new houses produce framing scrap, drywall, and packaging from the first load to final cleanup. Ask for the swap price along with the first delivery.',
+      },
+      {
+        number: '09',
+        name: 'Commercial Cleanouts',
+        description:
+          'Office and shop cleanouts near the SH 225 corridor often run to a 30-yard. Commercial building remodels and demolitions need a City permit too.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Deer Park depends on your lot, your street, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default for most Deer Park homes.',
+      'Ask the Public Works Permit Office at 281-479-2394 before a container goes in a city street or right-of-way.',
+      'Keep the curb clear on Wednesdays. Heavy trash goes behind the curb line by 8 a.m., and a bin blocking the pile slows the crew.',
+      'Put boards under the container on a newer concrete driveway.',
+      'Mark sprinkler heads and low wires before the truck backs in. A roll-off truck tilts its bed to set the container.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Center Street area',
+      'San Augustine area',
+      'Old Underwood Road area',
+      'SH 225 corridor',
+      'Beltway 8 corridor',
+      'La Porte line',
+    ],
+    nearbyCities: [
+      'Pasadena',
+      'La Porte',
+      'Channelview',
+      'Highlands',
+      'Baytown',
+      'Seabrook',
+      'Shoreacres',
+      'Galena Park',
+      'South Houston',
+      'Houston',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Deer Park?',
+        answer:
+          'Most companies quote a flat rate by address. It covers delivery, pickup, a set number of days, and a weight allowance. Get the overage rate per ton in writing, and add the City permit fee if your roof or remodel needs one.',
+      },
+      {
+        question: 'Will Deer Park heavy trash pick up my remodel debris?',
+        answer:
+          'Not if a contractor did the work. The City says it is not responsible for debris from private contracted jobs. Heavy trash takes yard waste, limbs under 4 feet and 6 inches thick, small furniture, and appliances.',
+      },
+      {
+        question: 'Can I use any roll-off company in Deer Park?',
+        answer:
+          'The City runs its own residential trash service, and its website does not say whether private roll-off companies need a City permit. Ask the Public Works Permit Office at 281-479-2394 before you book.',
+      },
+      {
+        question: 'Do I need a permit for a roof or remodel in Deer Park?',
+        answer:
+          'Yes. The City requires permits for re-roofing, remodels, additions, and demolition. Apply online through the Citizen Self Service portal or at 710 E. San Augustine. Working without one costs a $500 penalty and a triple permit fee.',
+      },
+      {
+        question: 'Where can I haul debris myself in Deer Park?',
+        answer:
+          'The City transfer station at 610 Old Underwood Road is open Saturdays, 9 a.m. to 4:30 p.m. It is free for residents with a current utility bill and driver’s license. It refuses large auto parts, solvents, and flammable liquids.',
+      },
+      {
+        question: 'What size dumpster do I need for a Deer Park home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Deer Park?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, and two layers weigh about twice as much as one, so confirm the included tons before loading.',
+      },
+      {
+        question: 'Do you cover Pasadena, La Porte, Channelview, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Deer Park, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'Are there items I cannot put in a Deer Park dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Harris County runs a household hazardous waste facility at 6900 Hahl Road in Houston, by appointment.',
+      },
+    ],
+    pricingPlacementNote:
+      'Before you rent, check what the City already covers. Wednesday heavy trash and the free Saturday transfer station handle a lot of household junk. Contractor debris is the part that needs a bin.',
+    localGuides: [
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'Channelview dumpster rental guide', href: '/locations/channelview-tx-dumpster-rental' },
+      { label: 'Seabrook dumpster rental guide', href: '/locations/seabrook-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'City of Deer Park heavy trash rules', href: 'https://deerparktx.gov/499/Heavy-Trash-Removal', external: true },
+      { label: 'City of Deer Park building permits', href: 'https://deerparktx.gov/509/Permit-Information', external: true },
+    ],
+  },
+
+  // ─── SEABROOK ─────────────────────────────────────────────
+  {
+    slug: 'seabrook-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Seabrook',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Seabrook, TX: City Rules, Sizes & Costs',
+    metaDescription:
+      'Seabrook, TX dumpster rental: the City’s Waste Management contract, what bulk pickup refuses, permits for roofs and demolition, and which bin size fits.',
+    primaryKeyword: 'dumpster rental seabrook tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental seabrook tx',
+      '20 yard dumpster rental seabrook',
+      'residential dumpster rental seabrook',
+      'construction dumpster rental seabrook',
+      'dumpster rental cost seabrook tx',
+      'seabrook dumpster rental',
+      'roll off dumpster seabrook',
+    ],
+    heroH1: 'Dumpster Rental in Seabrook, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Seabrook for roofing, remodels, storm repairs, and home cleanouts, on both sides of SH 146 from Clear Lake to Galveston Bay.',
+    introParagraphs: [
+      'Seabrook is a bay town of 13,618 people at the 2020 census, on Galveston Bay at Clear Lake in Harris County. Of the city’s 21.3 square miles, 15.9 are water. That shapes the dumpster work: storm repairs, raised-house remodels, and roofs built to a 150 mph design wind speed.',
+      'Start with the City’s hauler. Seabrook contracts with Waste Management for trash and recycling, and the City’s trash page sends residents to Waste Management for temporary roll-off rentals. The City’s pages do not say whether other roll-off companies may serve a Seabrook address. Ask the City at 281-291-5600 before you book with anyone else.',
+      'Bulk pickup will not take a renovation. It runs every other week with a two-item limit, and it refuses concrete, brick, asphalt, roofing, contractor construction debris, and anything over 200 pounds. Yard waste goes out on the same day, up to 2 cubic yards, with branches cut to 4 feet and bundled under 50 pounds. A new roof or a gutted kitchen needs a container.',
+      'Permits go through Community Development at 1100 Red Bluff Road, 281-291-5669. The City requires a permit for new roofs and roof repairs, demolition, siding, windows, and driveways. Contractors must register with the City and carry at least $100,000 per occurrence in insurance. Rolloff Dumpster Finder lists roll-off companies that cover the Clear Lake and Bay Area side of Harris County.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, deck teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts, storm debris', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, storm repairs, outbuilding teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, commercial cleanup, large demolition jobs', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Bulk pickup refuses roofing, and Seabrook requires a permit for new roofs and repairs. A 20-yard covers most single-family tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '02',
+        name: 'Hurricane & Storm Repairs',
+        description:
+          'Hurricane Ike damaged Seabrook’s library badly enough that it was rebuilt. Fences, siding, and soaked interiors after a storm go well past a two-item bulk limit. A 20 or 30-yard handles most single-lot cleanups.',
+      },
+      {
+        number: '03',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Contractor construction debris is on the bulk pickup refusal list. Tile is dense, so mention it when you ask for a quote. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '04',
+        name: 'Home Cleanouts',
+        description:
+          'Two bulk items every other week will not empty a house. A 15 or 20-yard clears most homes in a weekend. Break down moving boxes either way.',
+      },
+      {
+        number: '05',
+        name: 'Siding & Window Replacement',
+        description:
+          'Siding, windows, and doors all need a City permit in Seabrook. Old siding is bulky but light, so a 15 or 20-yard usually covers a full house.',
+      },
+      {
+        number: '06',
+        name: 'Deck & Dock Teardowns',
+        description:
+          'Waterfront lots come with decks, stairs, and boat sheds that the salt air wears out. Treated lumber fits in a standard roll-off. Cut long boards so they lie flat.',
+      },
+      {
+        number: '07',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements on the bay, so the garage holds everything. A 10-yard covers most one-car garages.',
+      },
+      {
+        number: '08',
+        name: 'Construction Debris',
+        description:
+          'New houses and additions produce framing scrap, drywall, and packaging. Commercial permit review takes about 14 to 21 business days, so book the bin after the permit, not before.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Limbs',
+        description:
+          'City yard waste pickup stops at 2 cubic yards and 6-inch branches. Tree removal or a cleared lot needs a bin. Ask whether the disposal site takes green waste before loading.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Seabrook depends on your lot, your street, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default for most Seabrook homes.',
+      'Ask Community Development at 281-291-5669 before a container goes in a city street or right-of-way.',
+      'Todville, Red Bluff, and Repsdorph Roads have Harris County right-of-way rules. Call Harris County Engineering at 713-274-3920 for work along those roads.',
+      'Leave room at the curb for your Waste Management carts and bulk pile.',
+      'Bayfront lots stay soft after heavy rain. A loaded roll-off on wet ground leaves ruts, so ask for a firm spot.',
+      'Put boards under the container on a newer concrete driveway.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Waterfront Drive area',
+      'Pine Gully area',
+      'Todville Road area',
+      'Red Bluff Road area',
+      'SH 146 corridor',
+      'Clear Lake shoreline',
+      'Galveston Bay shoreline',
+    ],
+    nearbyCities: [
+      'Kemah',
+      'La Porte',
+      'El Lago',
+      'Taylor Lake Village',
+      'Clear Lake Shores',
+      'Webster',
+      'Nassau Bay',
+      'League City',
+      'Pasadena',
+      'Shoreacres',
+      'Deer Park',
+      'Houston',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Seabrook?',
+        answer:
+          'Temporary roll-offs are quoted by the hauler, usually as a flat rate by address with a weight allowance. The City publishes Waste Management’s rates for permanent business roll-offs, not temporary rentals. Get the overage rate per ton in writing.',
+      },
+      {
+        question: 'Do I have to rent a roll-off from Waste Management in Seabrook?',
+        answer:
+          'The City contracts with Waste Management for trash and recycling, and its trash page points residents to Waste Management for temporary roll-offs. The City’s pages do not say whether other companies are allowed. Ask the City at 281-291-5600 before you book.',
+      },
+      {
+        question: 'Will Seabrook bulk pickup take my remodel debris?',
+        answer:
+          'No. Bulk pickup refuses concrete, brick, asphalt, roofing, contractor construction debris, and items over 200 pounds. It takes two items every other week, such as furniture, mattresses, and bundled carpet.',
+      },
+      {
+        question: 'Do I need a permit for a roof or demolition in Seabrook?',
+        answer:
+          'Yes. Seabrook requires a building permit for new roofs and roof repairs, building demolition, siding, and windows. Residential review takes about 7 to 10 business days. Call Community Development at 281-291-5669.',
+      },
+      {
+        question: 'What size dumpster do I need for a Seabrook home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Seabrook?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, so confirm the included tons before the crew starts loading.',
+      },
+      {
+        question: 'Do you cover Kemah, La Porte, El Lago, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Seabrook, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'Are there items I cannot put in a Seabrook dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. The City sends household hazardous waste to the Harris County facility at 6900 Hahl Road in Houston, by appointment.',
+      },
+    ],
+    pricingPlacementNote:
+      'Seabrook’s bulk pickup refuses roofing and contractor debris, so most renovation jobs need a bin. Ask the City whether a company other than Waste Management may serve your address before you book.',
+    localGuides: [
+      { label: 'Kemah dumpster rental guide', href: '/locations/kemah-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'Deer Park dumpster rental guide', href: '/locations/deer-park-tx-dumpster-rental' },
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'City of Seabrook trash and bulk pickup', href: 'https://seabrooktx.gov/300/Trash-Pick-Up', external: true },
+      { label: 'City of Seabrook building permits', href: 'https://seabrooktx.gov/152/Permits', external: true },
+    ],
+  },
+
+  // ─── KEMAH ────────────────────────────────────────────────
+  {
+    slug: 'kemah-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Kemah',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Kemah, TX: City Rules, Sizes & Costs',
+    metaDescription:
+      'Kemah, TX dumpster rental: the City’s AmeriWaste contract, heavy trash limits, construction debris fees, MyGov permits, and which bin size fits your job.',
+    primaryKeyword: 'dumpster rental kemah tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental kemah tx',
+      '20 yard dumpster rental kemah',
+      'residential dumpster rental kemah',
+      'construction dumpster rental kemah',
+      'dumpster rental cost kemah tx',
+      'kemah dumpster rental',
+      'roll off dumpster kemah',
+    ],
+    heroH1: 'Dumpster Rental in Kemah, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Kemah for roofing, remodels, storm repairs, and business cleanouts, from the Boardwalk and Clear Creek Channel along SH 146.',
+    introParagraphs: [
+      'Kemah is a small city that draws a big crowd. It had 1,807 residents at the 2020 census, in the northeast corner of Galveston County, and in 2012 it was ranked the top tourism spot in the Greater Houston area. Houston is 30 miles northwest. Seabrook sits across the Clear Creek Channel, and SH 146 runs through the middle of town.',
+      'The City contracts trash and recycling with AmeriWaste, 281-331-8400. Trash goes out Monday and Thursday by 7 a.m., and recycling on Tuesday. Heavy trash is Thursday, limited to 2 items, each under 50 pounds, and extra fees may apply. The City lists sheetrock, concrete, lumber, and bricks as construction debris that may carry extra fees too.',
+      'That makes the math simple. A couple of chairs go to the curb. A roof, a gutted kitchen, or a storm-damaged deck does not. The City’s pages do not say whether AmeriWaste’s contract covers roll-off containers or whether other companies may serve a Kemah address. Ask City Hall at 281-334-1611 before you book.',
+      'All permits, inspections, and contractor registrations go through the City’s MyGov portal. The Building Department is at City Hall, 1401 State Highway 146. Hurricane Ike made landfall in Galveston County on September 13, 2008, and it left Kemah streets piled with trees and debris. Rolloff Dumpster Finder lists roll-off companies that cover Kemah and the Clear Lake area.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, deck teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts, storm debris', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, restaurant and retail remodels, storm repairs', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, commercial cleanup, large demolition jobs', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'Heavy trash takes 2 items under 50 pounds, so shingles need a bin. A 20-yard covers most single-family tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '02',
+        name: 'Hurricane & Storm Repairs',
+        description:
+          'Ike left Kemah streets piled with trees and debris in 2008. Fences, siding, and soaked drywall after a storm fill a bin fast. A 20 or 30-yard handles most single-lot cleanups.',
+      },
+      {
+        number: '03',
+        name: 'Restaurant & Retail Remodels',
+        description:
+          'Tourism keeps Kemah’s storefronts and dining rooms busy, and remodels come with it. Old booths, counters, and flooring fill a 30-yard. Book drop-off and pickup around the busy weekend hours.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Sheetrock, lumber, and tile are construction debris on the City’s list. Tile is dense, so mention it when you ask for a quote. A 15-yard handles a bathroom, and a kitchen usually needs a 20.',
+      },
+      {
+        number: '05',
+        name: 'Home Cleanouts',
+        description:
+          'Two heavy trash items a week will not empty a house. A 15 or 20-yard clears most homes in a weekend.',
+      },
+      {
+        number: '06',
+        name: 'Deck & Dock Teardowns',
+        description:
+          'Salt air wears out decks, stairs, and boat sheds near the channel. Treated lumber fits in a standard roll-off. Cut long boards so they lie flat.',
+      },
+      {
+        number: '07',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements on the coast, so the garage holds everything. A 10-yard covers most one-car garages.',
+      },
+      {
+        number: '08',
+        name: 'Construction Debris',
+        description:
+          'New houses and additions produce framing scrap, drywall, and packaging. Contractors register through MyGov before the work starts. Ask the hauler for the swap price with the first delivery.',
+      },
+      {
+        number: '09',
+        name: 'Yard Waste & Limbs',
+        description:
+          'City green waste pickup stops at six cans, bags, or bundles a week. Tree removal or storm limbs need a bin. Ask whether the disposal site takes green waste before loading.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Kemah depends on your lot, your street, and whether the container goes on private property or a public right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default for most Kemah homes.',
+      'Ask City Hall at 281-334-1611 before a container goes in a city street or right-of-way.',
+      'The Boardwalk draws weekend crowds. Schedule delivery and pickup on a weekday morning when you can.',
+      'Lots near the bay and the channel stay soft after heavy rain. A loaded roll-off on wet ground leaves ruts, so ask for a firm spot.',
+      'Put boards under the container on a newer concrete driveway.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Kemah Boardwalk area',
+      'Clear Creek Channel waterfront',
+      'SH 146 corridor',
+      'FM 2094 corridor',
+      'Galveston Bay shoreline',
+    ],
+    nearbyCities: [
+      'Seabrook',
+      'Clear Lake Shores',
+      'League City',
+      'Bacliff',
+      'San Leon',
+      'Dickinson',
+      'Webster',
+      'El Lago',
+      'La Porte',
+      'Texas City',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Kemah?',
+        answer:
+          'Most companies quote a flat rate by address. It covers delivery, pickup, a set number of days, and a weight allowance. Get the overage rate per ton in writing.',
+      },
+      {
+        question: 'Can I use any roll-off company in Kemah?',
+        answer:
+          'Ask the City first. Kemah contracts trash and recycling with AmeriWaste, and the City’s pages do not say whether that contract covers roll-offs. Call City Hall at 281-334-1611 before you book.',
+      },
+      {
+        question: 'Will Kemah heavy trash pickup take my remodel debris?',
+        answer:
+          'Not much of it. Heavy trash is limited to 2 items, each under 50 pounds. The City lists sheetrock, concrete, lumber, and bricks as construction debris that may require extra fees. Call AmeriWaste at 281-331-8400 to ask.',
+      },
+      {
+        question: 'How do I get a building permit in Kemah?',
+        answer:
+          'Through the City’s MyGov portal. The City says all permits, inspections, and contractor registrations must go through it. The Building Department is at City Hall, 1401 State Highway 146.',
+      },
+      {
+        question: 'What size dumpster do I need for a Kemah home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Kemah?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, and two layers weigh about twice as much as one, so confirm the included tons before loading.',
+      },
+      {
+        question: 'Do you cover Seabrook, League City, Clear Lake Shores, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Kemah, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'Are there items I cannot put in a Kemah dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Ask your hauler for its full list before loading.',
+      },
+    ],
+    pricingPlacementNote:
+      'Kemah’s heavy trash takes 2 items under 50 pounds, and construction debris may carry extra fees. Ask City Hall whether a company other than AmeriWaste may serve your address before you book.',
+    localGuides: [
+      { label: 'Seabrook dumpster rental guide', href: '/locations/seabrook-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'Deer Park dumpster rental guide', href: '/locations/deer-park-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'City of Kemah trash and recycling', href: 'https://www.kemahtx.gov/778/Trash-and-Recycling', external: true },
+      { label: 'City of Kemah permits and inspections', href: 'https://kemahtx.gov/232/Permits-and-Inspections', external: true },
+    ],
+  },
+
+  // ─── CHANNELVIEW ──────────────────────────────────────────
+  {
+    slug: 'channelview-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Channelview',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Channelview, TX: Sizes, Costs & County Rules',
+    metaDescription:
+      'Channelview, TX dumpster rental in unincorporated Harris County: no city permit office, County floodplain rules near the San Jacinto, and which bin size fits.',
+    primaryKeyword: 'dumpster rental channelview tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental channelview tx',
+      '20 yard dumpster rental channelview',
+      'residential dumpster rental channelview',
+      'construction dumpster rental channelview',
+      'dumpster rental cost channelview tx',
+      'channelview dumpster rental',
+      'roll off dumpster channelview',
+    ],
+    heroH1: 'Dumpster Rental in Channelview, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Channelview for roofing, remodels, flood tear-outs, and home cleanouts, north of the Ship Channel along I-10 and the San Jacinto River.',
+    introParagraphs: [
+      'Channelview is unincorporated Harris County, 15 miles east of downtown Houston. It had 45,688 people at the 2020 census, more than many Texas cities, and still no city hall. It sits north of the Houston Ship Channel’s northeastern curve, which gave it the name, where the San Jacinto River forms the Old River.',
+      'No city means no city permit for a bin on your driveway and no city trash day. Trash service comes through a MUD, an HOA contract, or a hauler you hire yourself. Check yours for bulk pickup before you rent. A couch and a few boxes may not need a roll-off. A roof or a gutted kitchen does.',
+      'The rivers drive the paperwork. Harris County requires a floodplain development permit for any work in the floodplain, and that includes grading and filling, not only building. A house in the Special Flood Hazard Area needs a residential permit for any work at all. If your lot is near the San Jacinto or the Old River, call the County permit office at 713-274-3900 before demolition starts.',
+      'Rolloff Dumpster Finder lists roll-off companies that cover Channelview from Baytown, Crosby, and the Pasadena side of the channel. Give them the exact address. Unincorporated areas have fewer public rules on placement, so the hauler’s own rules and your HOA carry more weight.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts, storm debris', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, flood tear-outs, outbuilding teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, commercial cleanup, large demolition jobs', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'With no city service, nobody hauls shingles for you. A 20-yard covers most single-family tear-offs. Ask how many tons are included, because two layers weigh about twice as much as one.',
+      },
+      {
+        number: '02',
+        name: 'Flood Tear-Outs',
+        description:
+          'River-adjacent homes take the worst of heavy rain. Wet drywall, carpet, and pad weigh far more than dry. Check whether the house needs a County floodplain permit before rebuilding, and use a 30-yard for a full floor.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Without a city heavy trash day, a full house goes in a bin or a lot of truck trips. A 15 or 20-yard clears most homes in a weekend. Check your MUD or HOA first for bulk pickup.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Cabinets, counters, and tile pile up fast. Tile is dense, so mention it when you ask for a quote. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '05',
+        name: 'Storm Cleanup',
+        description:
+          'Channelview saw Houston’s only recorded F4 tornado in November 1992. Gulf storms still bring down fences, limbs, and roofs. A 20-yard handles most single-lot cleanups.',
+      },
+      {
+        number: '06',
+        name: 'Construction Debris',
+        description:
+          'New houses and additions produce framing scrap, drywall, and packaging. Ask for the swap price along with the first delivery.',
+      },
+      {
+        number: '07',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements here, so the garage and shed hold everything. A 10-yard covers most one-car garages.',
+      },
+      {
+        number: '08',
+        name: 'Fence Replacement',
+        description:
+          'A backyard fence fits a 10-yard. A long run with posts and concrete footings may need a 15, and the concrete adds weight fast.',
+      },
+      {
+        number: '09',
+        name: 'Rental Property Turnovers',
+        description:
+          'Tenant move-outs leave furniture, carpet, and trash in one shot. A 15-yard covers most single-family turnovers.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Channelview depends on your lot, your subdivision, and whether the container goes on private property or a county road right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default. Channelview has no city permit office, so a bin on your own driveway does not go through a city.',
+      'For a county road right-of-way or floodplain question, call the Harris County permit office at 713-274-3900.',
+      'Deed-restricted subdivisions often limit how long a bin can sit in view. Check the HOA rules before you book a long rental.',
+      'Low lots near the river stay soft after rain. A loaded bin on wet ground leaves ruts, so ask for a firm, level spot.',
+      'Put boards under the container on a newer concrete driveway.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Sheldon Road area',
+      'Market Street area',
+      'Lorenzo Street area',
+      'Old River Terrace',
+      'I-10 corridor',
+      'San Jacinto River area',
+    ],
+    nearbyCities: [
+      'Highlands',
+      'Sheldon',
+      'Cloverleaf',
+      'Galena Park',
+      'Baytown',
+      'Crosby',
+      'Huffman',
+      'Deer Park',
+      'Pasadena',
+      'Houston',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Channelview?',
+        answer:
+          'Most companies quote a flat rate by address. It covers delivery, pickup, a set number of days, and a weight allowance. Get the overage rate per ton in writing.',
+      },
+      {
+        question: 'Do I need a permit for a dumpster in Channelview?',
+        answer:
+          'Not from a city, because Channelview does not have one. A bin on your own driveway is between you, the hauler, and your HOA. If it has to sit in a county road right-of-way, call the Harris County permit office at 713-274-3900 first.',
+      },
+      {
+        question: 'Do I need a floodplain permit to remodel in Channelview?',
+        answer:
+          'Often, yes, near the San Jacinto or the Old River. Harris County requires a floodplain development permit for any work in the floodplain, including grading and filling. A home in the Special Flood Hazard Area needs a residential permit for any work.',
+      },
+      {
+        question: 'Who picks up trash in Channelview?',
+        answer:
+          'There is no city service. Most homes get trash pickup through a MUD, an HOA contract, or a private hauler. Ask yours whether bulk items are included before you rent a roll-off.',
+      },
+      {
+        question: 'What size dumpster do I need for a Channelview home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10. If you are between sizes, size up, because a second haul costs more than the upgrade.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Channelview?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, so confirm the included tons before the crew starts loading.',
+      },
+      {
+        question: 'Do you cover Highlands, Sheldon, Baytown, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Channelview, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'Are there items I cannot put in a Channelview dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Harris County household hazardous waste collection takes many of those free for unincorporated residents.',
+      },
+    ],
+    pricingPlacementNote:
+      'Channelview has no city rate card. Quotes are flat-rate by address, so give the exact address and ask what happens if the bin goes over its included tons.',
+    localGuides: [
+      { label: 'Highlands dumpster rental guide', href: '/locations/highlands-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'Deer Park dumpster rental guide', href: '/locations/deer-park-tx-dumpster-rental' },
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'Harris County floodplain permits', href: 'https://oce.harriscountytx.gov/Services/Permits/Floodplain-Management', external: true },
+      { label: 'Harris County household hazardous waste FAQ', href: 'https://oce.harriscountytx.gov/Services/Household-Hazardous-Waste/FAQ', external: true },
+    ],
+  },
+
+  // ─── HIGHLANDS ────────────────────────────────────────────
+  {
+    slug: 'highlands-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Highlands',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Highlands, TX: Sizes, Costs & County Rules',
+    metaDescription:
+      'Highlands, TX dumpster rental in unincorporated Harris County: no city permit, County floodplain rules by the San Jacinto, and bin sizes for roofs and cleanouts.',
+    primaryKeyword: 'dumpster rental highlands tx',
+    secondaryKeywords: [
+      'roll-off dumpster rental highlands tx',
+      '20 yard dumpster rental highlands',
+      'residential dumpster rental highlands',
+      'construction dumpster rental highlands',
+      'dumpster rental cost highlands tx',
+      'highlands tx dumpster rental',
+      'roll off dumpster highlands tx',
+    ],
+    heroH1: 'Dumpster Rental in Highlands, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Highlands for roofing, remodels, storm cleanup, and home cleanouts, from the San Jacinto River east to FM 2100.',
+    introParagraphs: [
+      'Highlands is a community of 8,612 people at the 2020 census on the east bank of the San Jacinto River. It is named for the higher ground on that side of the river. It sits north of Interstate 10 and west of FM 2100, in unincorporated Harris County. The town incorporated in 1930, but its charter was voided, and it has had no city government since.',
+      'That keeps the rules short. There is no city permit for a bin on your driveway and no city trash day. Trash service comes through a MUD, an HOA contract, or a hauler you hire yourself, so check yours for bulk pickup before you rent. A full roof, a remodel, or a cleared lot still needs a container.',
+      'Higher ground is relative on a river. Harris County requires a floodplain development permit for any work in the floodplain, including grading and filling. A house in the Special Flood Hazard Area needs a residential permit for any work at all. If your lot is close to the river or the Ship Channel, call the County permit office at 713-274-3900 before the crew starts.',
+      'Rolloff Dumpster Finder lists roll-off companies that cover Highlands from Baytown, Crosby, and Channelview. Give them the exact address when you ask for a quote.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small fence sections, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring removal, medium cleanouts, brush cleanup', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Residential roofing tear-offs, kitchen remodels, full-home cleanouts, storm debris', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, lot clearing, outbuilding teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, large land clearing, commercial cleanup', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roofing Tear-Offs',
+        description:
+          'No city service means nobody hauls shingles for you. A 20-yard covers most single-family tear-offs. Ask how many tons are included before the crew starts.',
+      },
+      {
+        number: '02',
+        name: 'Storm & Tree Debris',
+        description:
+          'Gulf storms bring down limbs, fences, and roof sections. Ask whether the disposal site takes green waste before you load branches, and cut long trunks so they lie flat.',
+      },
+      {
+        number: '03',
+        name: 'Home Cleanouts',
+        description:
+          'Without a city heavy trash day, a full house goes in a bin or a lot of truck trips. A 15 or 20-yard clears most homes in a weekend. Check your MUD or HOA first for bulk pickup.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Tile is dense, so mention it when you ask for a quote. A 15-yard handles a bathroom, and a full kitchen usually needs a 20.',
+      },
+      {
+        number: '05',
+        name: 'Riverside Renovations',
+        description:
+          'Homes near the San Jacinto may need a Harris County floodplain permit for grading, filling, and building work. Settle the permit question before demolition. A 20 or 30-yard handles most whole-floor renovations.',
+      },
+      {
+        number: '06',
+        name: 'Construction Debris',
+        description:
+          'New houses and additions produce framing scrap, drywall, and packaging. Ask for the swap price along with the first delivery.',
+      },
+      {
+        number: '07',
+        name: 'Garage & Shed Cleanouts',
+        description:
+          'No basements here, so the garage and the backyard shed hold everything. A 10-yard covers most one-car garages.',
+      },
+      {
+        number: '08',
+        name: 'Lot Clearing',
+        description:
+          'Clearing brush or a fence line on a bigger lot goes past any curb pile. Root balls and dirt are heavy, so tell the provider before they set the included tons.',
+      },
+    ],
+    placementIntro:
+      'Dumpster placement in Highlands depends on your lot, your road, and whether the container goes on private property or a county road right-of-way.',
+    placementNotes: [
+      'Driveway placement is the default. Highlands has no city permit office, so a bin on your own driveway does not go through a city.',
+      'For a county road right-of-way or floodplain question, call the Harris County permit office at 713-274-3900.',
+      'Look up before the truck backs in. Trees and power lines over a narrow drive can stop a roll-off truck, which tilts its bed to set the container.',
+      'Gravel and dirt drives go soft after rain. A loaded bin on wet ground leaves ruts, so ask for a firm, level spot.',
+      'Put boards under the container on a newer concrete driveway.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'FM 2100 corridor',
+      'Stratford Street area',
+      'Highlands Woods area',
+      'San Jacinto River area',
+      'Lynchburg area',
+      'I-10 corridor',
+    ],
+    nearbyCities: [
+      'Crosby',
+      'Channelview',
+      'Baytown',
+      'Huffman',
+      'Mont Belvieu',
+      'Sheldon',
+      'Deer Park',
+      'La Porte',
+      'Houston',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Highlands?',
+        answer:
+          'Most companies quote a flat rate by address. It covers delivery, pickup, a set number of days, and a weight allowance. Get the overage rate per ton in writing.',
+      },
+      {
+        question: 'Do I need a permit for a dumpster in Highlands?',
+        answer:
+          'Not from a city, because Highlands does not have one. A bin on your own driveway is between you, the hauler, and your HOA. If it has to sit in a county road right-of-way, call the Harris County permit office at 713-274-3900 first.',
+      },
+      {
+        question: 'Do I need a floodplain permit to remodel near the San Jacinto River?',
+        answer:
+          'Often, yes. Harris County requires a floodplain development permit for any work in the floodplain, including grading and filling. A home in the Special Flood Hazard Area needs a residential permit for any work. Check before demolition, not after.',
+      },
+      {
+        question: 'Who picks up trash in Highlands?',
+        answer:
+          'There is no city service. Most homes get trash pickup through a MUD, an HOA contract, or a private hauler. Ask yours whether bulk items are included before you rent a roll-off.',
+      },
+      {
+        question: 'What size dumpster do I need for a Highlands home cleanout?',
+        answer:
+          'A 20-yard handles most full-home cleanouts. A garage or one room fits in a 10. If there is a shop or barn on the lot too, a 30-yard is safer than paying for a second haul.',
+      },
+      {
+        question: 'Can I get a dumpster for roofing debris in Highlands?',
+        answer:
+          'Yes. A 20-yard is the usual size for a residential tear-off. Shingles are heavy, and two layers weigh about twice as much as one, so confirm the included tons first.',
+      },
+      {
+        question: 'Do you cover Crosby, Channelview, Baytown, and nearby communities?',
+        answer:
+          'Roll-off companies in our Texas directory cover communities around Highlands, but each company sets its own service area. Confirm your delivery address when you request a quote.',
+      },
+      {
+        question: 'Are there items I cannot put in a Highlands dumpster?',
+        answer:
+          'Yes. Paint, solvents, motor oil, batteries, tires, and appliances with refrigerant are not accepted in standard roll-offs. Harris County household hazardous waste collection takes many of those free for unincorporated residents.',
+      },
+    ],
+    pricingPlacementNote:
+      'Highlands has no city rate card. Quotes are flat-rate by address, so give the exact address and ask what happens if the bin goes over its included tons.',
+    localGuides: [
+      { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'Channelview dumpster rental guide', href: '/locations/channelview-tx-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Huffman dumpster rental guide', href: '/locations/huffman-tx-dumpster-rental' },
+      { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
+      { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
+      { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
+      { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
+      { label: 'Harris County floodplain permits', href: 'https://oce.harriscountytx.gov/Services/Permits/Floodplain-Management', external: true },
+      { label: 'Harris County household hazardous waste FAQ', href: 'https://oce.harriscountytx.gov/Services/Household-Hazardous-Waste/FAQ', external: true },
+    ],
+  },
+
   // ─── AUSTIN ───────────────────────────────────────────────
   {
     slug: 'austin-tx-dumpster-rental',

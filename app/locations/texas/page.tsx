@@ -152,6 +152,31 @@ const cityCards = [
     desc: 'Anahuac dumpster rental for roofing, remodels, storm cleanup, and cleanouts, including what the City trash contract covers inside city limits.',
   },
   {
+    city: 'Deer Park',
+    slug: 'deer-park-tx-dumpster-rental',
+    desc: 'Deer Park dumpster rental for roofing, remodels, flood tear-outs, and cleanouts, including City heavy trash limits and the free Saturday transfer station.',
+  },
+  {
+    city: 'Seabrook',
+    slug: 'seabrook-tx-dumpster-rental',
+    desc: 'Seabrook dumpster rental for roofing, storm repairs, remodels, and cleanouts, including the City’s Waste Management contract and bulk pickup limits.',
+  },
+  {
+    city: 'Kemah',
+    slug: 'kemah-tx-dumpster-rental',
+    desc: 'Kemah dumpster rental for roofing, storm repairs, business remodels, and cleanouts, including the City’s AmeriWaste contract and MyGov permits.',
+  },
+  {
+    city: 'Channelview',
+    slug: 'channelview-tx-dumpster-rental',
+    desc: 'Channelview dumpster rental for roofing, flood tear-outs, remodels, and cleanouts in unincorporated Harris County near the San Jacinto River.',
+  },
+  {
+    city: 'Highlands',
+    slug: 'highlands-tx-dumpster-rental',
+    desc: 'Highlands dumpster rental for roofing, storm debris, remodels, and cleanouts on the east bank of the San Jacinto in unincorporated Harris County.',
+  },
+  {
     city: 'Austin',
     slug: 'austin-tx-dumpster-rental',
     desc: 'Austin dumpster rental for home cleanouts, kitchen and bath remodels, construction debris, and renovation projects across the rapidly growing Austin metro.',

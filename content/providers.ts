@@ -6453,9 +6453,18 @@ export const texasProviders: Provider[] = [
         'huffman-tx-dumpster-rental',
         'winnie-tx-dumpster-rental',
         'anahuac-tx-dumpster-rental',
+        // Phase 2 markets requested by the partner (2026-12-12).
+        'deer-park-tx-dumpster-rental',
+        'seabrook-tx-dumpster-rental',
+        'kemah-tx-dumpster-rental',
+        'channelview-tx-dumpster-rental',
+        'highlands-tx-dumpster-rental',
       ],
       // Pasadena, Dayton and Anahuac have City hauler arrangements (Waste Management; Frontier;
       // Hotchkiss per the City of Anahuac's 2018 trash notice).
+      // Deer Park runs City sanitation crews; Seabrook contracts Waste Management and points
+      // residents to it for temporary roll-offs; Kemah contracts AmeriWaste. Exclusivity for
+      // private roll-offs is unconfirmed in all three, so they carry the note too.
       // No Bull advertises both as service areas; the note tells readers to confirm availability.
       // The East Houston resource articles cover cities with hauler restrictions (including
       // Mont Belvieu), so their banners carry the same note. Keyed by page slug.
@@ -6465,6 +6474,9 @@ export const texasProviders: Provider[] = [
           'pasadena-tx-dumpster-rental',
           'dayton-tx-dumpster-rental',
           'anahuac-tx-dumpster-rental',
+          'deer-park-tx-dumpster-rental',
+          'seabrook-tx-dumpster-rental',
+          'kemah-tx-dumpster-rental',
           'east-houston-dumpster-rental-cost',
           '20-yard-dumpster-rental-houston',
           'residential-dumpster-rental-east-houston',
