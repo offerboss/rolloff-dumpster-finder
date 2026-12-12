@@ -20,3 +20,18 @@ export function telHref(phone: string): string {
   const digits = phone.replace(/\D/g, '')
   return `tel:${digits.length === 10 ? `+1${digits}` : `+${digits}`}`
 }
+
+type CallTrackingFields = {
+  callTrackingEnabled?: boolean
+  displayPhone?: string | null
+  trackingPhone?: string | null
+}
+
+// Tracked call link for a partner: shows the partner's own number but dials the tracking number.
+// Returns null unless tracking is enabled and both numbers are valid US numbers.
+export function callTracking(p: CallTrackingFields): { display: string; href: string } | null {
+  if (!p.callTrackingEnabled || !p.displayPhone || !p.trackingPhone) return null
+  const valid = (n: string) => /^1?\d{10}$/.test(n.replace(/\D/g, ''))
+  if (!valid(p.displayPhone) || !valid(p.trackingPhone)) return null
+  return { display: p.displayPhone, href: telHref(p.trackingPhone) }
+}

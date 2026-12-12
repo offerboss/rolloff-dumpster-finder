@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { texasProviders } from '@/content/providers'
 import { partnerLink } from '@/lib/partner-links'
+import PartnerCallButton from '@/components/PartnerCallButton'
 import { cityLocations } from '@/content/locations'
 
 export const metadata: Metadata = {
@@ -366,6 +367,7 @@ export default function TexasProvidersPage() {
                                   Visit Website
                                 </a>
                               )}
+                              <PartnerCallButton provider={provider} size="sm" />
                               {provider.featuredCitySlugs?.map((slug) => (
                                 <Link
                                   key={slug}

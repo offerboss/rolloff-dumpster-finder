@@ -20,11 +20,14 @@ export interface Provider {
   listingStatus?: string
   sourceNote?: string
   /**
-   * Call tracking number for paid placements. When set, it renders as a click-to-call link on
-   * every featured placement (city page banner and preferred partner card). Leave null until the
-   * tracking number is purchased; null renders nothing new.
+   * Tracked call button for paid placements (partner banner, preferred partner card, directory
+   * featured listing). It renders only when callTrackingEnabled is true and both numbers are set.
+   * displayPhone is the partner's own number shown on the button; trackingPhone is the
+   * call tracking number the tel: link dials, which forwards to the partner.
    */
-  callTrackingPhone?: string | null
+  callTrackingEnabled?: boolean
+  displayPhone?: string | null
+  trackingPhone?: string | null
   /** City page slugs where a featured (paid) partner card renders. */
   featuredCitySlugs?: string[]
   /** Clickable partner banner shown below the intro on the listed city pages. */
@@ -6428,11 +6431,11 @@ export const texasProviders: Provider[] = [
     logoUrl: null, ctaLink: null, verified: true,
     listingStatus: 'Preferred Partner',
     sourceNote: 'Preferred Partner agreement signed 2026-11-27. Service areas from the partner website.',
-    // Single source for No Bull's call tracking number across all featured placements.
-    // A Houston-area tracking number will be purchased through the Rental Growth Systems
-    // GoHighLevel account. Do not fill in until the number is supplied. The current banner
-    // image still shows (281) 413-7303; a reusable banner without it is being redesigned.
-    callTrackingPhone: null,
+    // Call tracking for every No Bull placement. The button shows No Bull's own number and
+    // dials the Rental Growth Systems GoHighLevel tracking number, which forwards to it.
+    callTrackingEnabled: true,
+    displayPhone: '(281) 413-7303',
+    trackingPhone: '+13466797629',
     featuredCitySlugs: ['houston-tx-dumpster-rental'],
     banner: {
       src: '/RDF-Images/no-bull-houston-dumpster-rental-banner.webp',
