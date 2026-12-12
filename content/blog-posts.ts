@@ -10749,7 +10749,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>City of Mont Belvieu (municipal):</strong> $452.63 per pull plus tax, 10-ton maximum. This applies to construction roll-offs inside Mont Belvieu city limits, where the City is the provider. See the <a href="https://www.montbelvieu.net/575/Roll-Off-Dumpsters" target="_blank" rel="noopener noreferrer">City's roll-off page</a>.</li>
 </ul>
 
-<p>For the fees that sit on top of those prices, read the <a href="/resources/east-houston-dumpster-rental-cost">East Houston dumpster rental cost guide</a>. Check your city limits too. Inside Mont Belvieu, Pasadena, and Dayton, ask whether a private company can serve your address. Each of those cities has its own hauling arrangement.</p>
+<p>For the fees that sit on top of those prices, read the <a href="/resources/east-houston-dumpster-rental-cost">East Houston dumpster rental cost guide</a>. Check your city limits too. Inside Mont Belvieu, Pasadena, Dayton, and Anahuac, ask whether a private company can serve your address. Each of those cities has its own hauling arrangement.</p>
 
 <figure class="my-8">
   <img src="/RDF-Images/apartment-turnover-dumpster-rental.webp" alt="20 yard dumpster set on a residential driveway in front of a garage during a cleanout" width="1260" height="750" loading="lazy" class="w-full rounded-lg" />

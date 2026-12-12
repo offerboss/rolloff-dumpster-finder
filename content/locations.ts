@@ -4025,7 +4025,7 @@ export const cityLocations: CityLocation[] = [
     cityName: 'Houston',
     stateName: 'Texas',
     stateAbbr: 'TX',
-    metaTitle: 'Dumpster Rental in Houston, TX',
+    metaTitle: 'Dumpster Rental in Houston, TX: Heavy Trash Rules & Sizes',
     metaDescription:
       'Houston dumpster rental: sizes for flood gut-outs and roof tear-offs, what City heavy trash pickup will and will not take, and driveway placement tips.',
     primaryKeyword: 'houston dumpster rental',
@@ -4235,6 +4235,12 @@ export const cityLocations: CityLocation[] = [
       { label: 'Houston-area roll-off companies', href: '/providers/texas' },
       { label: '20 yard dumpster rentals in the Houston area', href: '/resources/20-yard-dumpster-rental-houston' },
       { label: 'Junk removal vs. dumpster rental', href: '/resources/junk-removal-vs-dumpster-rental' },
+      { label: 'Baytown dumpster rental guide', href: '/locations/baytown-tx-dumpster-rental' },
+      { label: 'Pasadena dumpster rental guide', href: '/locations/pasadena-tx-dumpster-rental' },
+      { label: 'La Porte dumpster rental guide', href: '/locations/la-porte-tx-dumpster-rental' },
+      { label: 'Crosby dumpster rental guide', href: '/locations/crosby-tx-dumpster-rental' },
+      { label: 'Huffman dumpster rental guide', href: '/locations/huffman-tx-dumpster-rental' },
+      { label: 'Mont Belvieu dumpster rental guide', href: '/locations/mont-belvieu-tx-dumpster-rental' },
       { label: 'City of Houston heavy trash rules', href: 'https://www.houstontx.gov/solidwaste/heavytrash', external: true },
     ],
   },
@@ -4248,7 +4254,7 @@ export const cityLocations: CityLocation[] = [
     stateAbbr: 'TX',
     metaTitle: 'Dumpster Rental in Baytown, TX: Sizes, Costs & City Rules',
     metaDescription:
-      'Baytown dumpster rental: what City trash pickup and the Green Center will not take, sizes for roofs and storm cleanup, permits, and driveway placement tips.',
+      'Baytown, TX roll-off dumpster rental: what Best Trash and the Green Center will not take, when a roof needs a permit, 20-yard sizing, and street placement.',
     primaryKeyword: 'baytown dumpster rental',
     secondaryKeywords: [
       'dumpster rental baytown tx',
@@ -4271,7 +4277,7 @@ export const cityLocations: CityLocation[] = [
       'Baytown is a refinery town that grew into a suburb. The ExxonMobil Baytown complex has run on the Houston Ship Channel for more than a century, and Goose Creek, Pelly, and old Baytown merged into one city in the late 1940s. A lot of the houses near Texas Avenue and Goose Creek date from that era. They are on their second or third remodel now. Newer subdivisions along Garth Road and out toward I-10 are reaching the age where roofs and kitchens come due.',
       'Storm cleanup is routine here. Baytown sits on Galveston Bay between Goose Creek and Cedar Bayou. Hurricane Ike pushed surge into bayfront homes in 2008. Harvey flooded homes across town in 2017. Beryl dropped trees and fences all over the city in 2024. The extreme case is Brownwood, a bayfront subdivision that sank from subsidence until Hurricane Alicia finished it in 1983. It is now the Baytown Nature Center, which is one way to clear a lot.',
       "Check what the City will haul before you rent. Baytown's trash contractor, Best Trash, takes 1 or 2 large items on a collection day. It does not take construction debris, shingles, sheetrock, insulation, concrete, brick, tile, or anything a private contractor tore out. The Green Center takes household debris and brush from Baytown residents for $10 a pickup load, cash only, with a driver's license and a City water bill. It does not take lumber, landscape timbers, or fencing.",
-      'So a couch and a recliner do not need a roll-off. A roof, a gut-out, or a fence line does. Rolloff Dumpster Finder lists roll-off companies that cover Baytown and east Harris County. Some are based in Baytown, Cove, or Mont Belvieu. Others run trucks from Houston. Confirm the delivery address and the included tons before you book.',
+      'So a couch and a recliner do not need a roll-off. A roof, a gut-out, or a fence line does. Rolloff Dumpster Finder lists roll-off companies that cover Baytown and east Harris County. Some are based in Baytown, Cove, or Mont Belvieu. Others run trucks from Houston. Baytown regulates private commercial solid waste collection in Chapter 86 of its code and has amended those rules. We could not read the current text, so ask the company whether a City permit applies to your job and whether it holds one. Confirm the delivery address and the included tons before you book.',
     ],
     pricingGuide: [
       {
@@ -4429,6 +4435,11 @@ export const cityLocations: CityLocation[] = [
         question: 'How quickly can I get dumpster delivery in Baytown?',
         answer:
           'It depends on the provider and the week. Some local companies deliver the same or next day in normal weeks. After a hurricane or a big storm, lead times stretch as every bin in east Harris County goes out at once. Book as soon as you know the scope.',
+      },
+      {
+        question: 'Does a roll-off company need a City permit to work in Baytown?',
+        answer:
+          'It may. Baytown regulates private commercial solid waste collection in Chapter 86 of its code and has amended those rules, and we could not confirm how they apply to a temporary roll-off. Ask the company whether a City permit applies and whether it holds one. For a bin in the street, call Building Services at 281-420-6537 first.',
       },
       {
         question: 'Do you cover Mont Belvieu, La Porte, Highlands, and nearby towns?',
@@ -4723,7 +4734,7 @@ export const cityLocations: CityLocation[] = [
       'Pasadena is a refinery town with 151,950 people. Refineries showed up on the Ship Channel by 1920, and the houses followed. The city went from 22,483 people in 1950 to 89,957 in 1970. That puts a lot of homes in Pasadena Gardens, Red Bluff Terrace, and Golden Acres at 55 to 75 years old. Original kitchens, second roofs, and garages full of somebody else\'s tools are the normal job here.',
       'Weather adds work. An EF3 tornado hit northwestern Pasadena in January 2023, and Gulf storms take out fences and shingles across town most years. Roofing is the job where the City rule matters. Pasadena requires a permit when you replace or repair more than 25% of a roof. The residential roofing permit is $40 per structure. Start the job without one and the fee doubles, plus a $25 administrative fee.',
       'Check what the City will haul before you rent. Pasadena has three trash collectors: City crews, Frontier Waste Solutions, and Waste Management. Frontier areas get bulk and brush pickup every two weeks, including furniture, mattresses, and fence material. None of them take debris from a contractor. Residents can also take one 2-cubic-yard load a month to the City landfill on Old Genoa-Red Bluff Road, with a driver\'s license and an original water bill. Bigger loads start at $140.',
-      'For roll-offs, the City\'s waste page points residents to Waste Management, which the City names its designated provider for commercial waste. It does not say other roll-off companies are barred. Ask the Permit Department at 713-475-5575 what your job needs, then confirm the company you hire serves inside Pasadena city limits. Rolloff Dumpster Finder lists roll-off companies that cover Pasadena and east Harris County.',
+      'For roll-offs, the City points to Waste Management. It names Waste Management its designated provider for all commercial waste, and the City\'s contract with the company, extended in 2024 through September 2029, sets roll-off rates with a 15% City fee built in. The City tells residents on construction projects to get their permits first, then call Waste Management for a roll-off. The City pages do not say whether another company may serve inside city limits. Ask the Permit Department at 713-475-5575 before you book, and confirm the company you hire may serve your address. Rolloff Dumpster Finder lists roll-off companies that cover Pasadena and east Harris County.',
     ],
     pricingGuide: [
       {
@@ -4864,7 +4875,7 @@ export const cityLocations: CityLocation[] = [
       {
         question: 'Can I use any roll-off company inside Pasadena city limits?',
         answer:
-          'The City\'s waste page sends residents to Waste Management for roll-offs on residential construction, and names Waste Management its designated provider for commercial waste. It does not say other companies are barred. Ask the Permit Department what applies to your job, and ask the rental company whether it serves inside city limits.',
+          'Check first. The City names Waste Management its designated provider for all commercial waste, its contract with the company includes roll-off rates, and it sends residents on construction projects to Waste Management for roll-offs. The City pages do not say whether other companies may serve inside city limits. Ask the Permit Department at 713-475-5575, and ask any other company whether it may serve your address.',
       },
       {
         question: 'Can I haul debris to the Pasadena landfill myself?',
@@ -4915,6 +4926,7 @@ export const cityLocations: CityLocation[] = [
       { label: 'Roofing dumpster rental guide', href: '/resources/roofing-dumpster-rental' },
       { label: 'City of Pasadena bulk pickup and roll-off guidance', href: 'https://www.pasadenatx.gov/926/Frontier-Waste-Solutions-Information', external: true },
       { label: 'City of Pasadena permit fee schedule', href: 'https://www.pasadenatx.gov/2002/Fee-Schedule', external: true },
+      { label: 'City of Pasadena commercial waste provider', href: 'https://www.pasadenatx.gov/2011/Commercial-Waste', external: true },
     ],
     pricingPlacementNote:
       'In Pasadena, add permit costs to the bin price when the job needs one: $40 for a residential roofing permit, and $50 for a residential demolition permit on top of the building permit fee.',
@@ -5108,6 +5120,11 @@ export const cityLocations: CityLocation[] = [
           'It depends on the provider and the week. Many companies deliver within a day or two in a normal week. After a Gulf storm, lead times stretch across the bay area. Book as soon as you know the scope.',
       },
       {
+        question: 'Can I hire any roll-off company in La Porte?',
+        answer:
+          'The City\'s heavy trash page lists several private roll-off companies for loads it will not take, and says commercial garbage collection is run by GFL Environmental. We could not check the City code on private haulers, so ask the company whether it serves inside city limits and whether a City permit applies.',
+      },
+      {
         question: 'Do you cover Pasadena, Deer Park, Seabrook, and nearby cities?',
         answer:
           'Roll-off companies in our Texas directory cover communities around La Porte, but each company sets its own service area. Confirm your delivery address when you request a quote.',
@@ -5149,7 +5166,7 @@ export const cityLocations: CityLocation[] = [
     stateAbbr: 'TX',
     metaTitle: 'Dumpster Rental in Crosby, TX: Sizes, Costs & County Rules',
     metaDescription:
-      'Crosby dumpster rental: no city trash service, Harris County floodplain permits near the San Jacinto River, HHW drop-off, and sizes for roofs and cleanouts.',
+      'Crosby, TX roll-off dumpster rental: no city trash or permit office, Harris County floodplain permits near the San Jacinto River, and 20-yard sizing for roofs.',
     primaryKeyword: 'crosby dumpster rental',
     secondaryKeywords: [
       'dumpster rental crosby tx',
@@ -5323,6 +5340,11 @@ export const cityLocations: CityLocation[] = [
         question: 'How quickly can I get dumpster delivery in Crosby?',
         answer:
           'It depends on the provider and the week. Companies based in east Harris County can often deliver within a day or two. After a flood, demand spikes across the area. Book as soon as you know the scope.',
+      },
+      {
+        question: 'Can any roll-off company serve Crosby?',
+        answer:
+          'As far as city rules go, yes. Crosby is unincorporated, so there is no city franchise or city hauler permit to check. Harris County floodplain rules still apply to the work itself. Each company sets its own service area, so confirm your address before you book.',
       },
       {
         question: 'Do you cover Huffman, Highlands, and nearby communities?',

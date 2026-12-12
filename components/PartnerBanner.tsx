@@ -11,6 +11,9 @@ type Props = {
 // Standalone sponsored banner section, placed between two text sections of a city page.
 export default function PartnerBanner({ provider, cityName, pageSlug }: Props) {
   const { banner } = provider
+  // Name the size when the partner rents only one, so the image text matches its actual offer.
+  const sizeLabel =
+    provider.dumpsterSizes.length === 1 ? `${provider.dumpsterSizes[0].toLowerCase().replace(' ', '-')} ` : ''
   const disclaimer =
     banner.disclaimer?.textBySlug?.[pageSlug] ??
     (banner.disclaimer?.citySlugs.includes(pageSlug) ? banner.disclaimer.text : null)
@@ -29,7 +32,7 @@ export default function PartnerBanner({ provider, cityName, pageSlug }: Props) {
         >
           <img
             src={banner.src}
-            alt={`${provider.name}: ${cityName} roll-off dumpster rentals, junk removal, and demolition`}
+            alt={`${provider.name}: ${cityName} ${sizeLabel}roll-off dumpster rentals, junk removal, and demolition`}
             width={banner.width}
             height={banner.height}
             loading="lazy"
