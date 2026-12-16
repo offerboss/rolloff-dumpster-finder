@@ -182,6 +182,31 @@ const cityCards = [
     desc: 'Austin dumpster rental for home cleanouts, kitchen and bath remodels, construction debris, and renovation projects across the rapidly growing Austin metro.',
   },
   {
+    city: 'Round Rock',
+    slug: 'round-rock-tx-dumpster-rental',
+    desc: 'Round Rock dumpster rental for remodels, roofs, commercial finish-outs, and cleanouts, including the City franchise rule for temporary roll-off haulers.',
+  },
+  {
+    city: 'Cedar Park',
+    slug: 'cedar-park-tx-dumpster-rental',
+    desc: 'Cedar Park dumpster rental for roofs, remodels, fence replacement, and cleanouts, including the 7-day roadway permit for roll-offs.',
+  },
+  {
+    city: 'Pflugerville',
+    slug: 'pflugerville-tx-dumpster-rental',
+    desc: 'Pflugerville dumpster rental for roofs, sheetrock and flooring tear-outs, and move-outs, including what Waste Connections bulk pickup refuses.',
+  },
+  {
+    city: 'Leander',
+    slug: 'leander-tx-dumpster-rental',
+    desc: 'Leander dumpster rental for new construction, roofs, and remodels, including the City list of authorized temporary roll-off providers.',
+  },
+  {
+    city: 'Lakeway',
+    slug: 'lakeway-tx-dumpster-rental',
+    desc: 'Lakeway dumpster rental for lake-house renovations, roofs, and cleanouts, including the annual City hauler license and steep-lot placement.',
+  },
+  {
     city: 'San Antonio',
     slug: 'san-antonio-tx-dumpster-rental',
     desc: 'San Antonio roll-off dumpster rental for home cleanouts, construction debris, roofing tear-offs, and renovation projects across Bexar County.',

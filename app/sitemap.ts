@@ -1325,5 +1325,47 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/locations/round-rock-tx-dumpster-rental',
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/locations/cedar-park-tx-dumpster-rental',
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/locations/pflugerville-tx-dumpster-rental',
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/locations/leander-tx-dumpster-rental',
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/locations/lakeway-tx-dumpster-rental',
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/resources/austin-area-dumpster-permits',
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.rolloffdumpsterfinder.com/resources/austin-area-dumpster-rental-cost',
+      lastModified: new Date('2026-12-15'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
 ]
 }

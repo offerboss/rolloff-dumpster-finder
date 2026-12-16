@@ -7294,8 +7294,873 @@ export const cityLocations: CityLocation[] = [
           'Hazardous materials — paint, solvents, motor oil, propane tanks, car batteries, and appliances with refrigerants — are not accepted in standard roll-off containers. Pre-1980 Austin homes may contain asbestos in floor tile, insulation, or ceiling texture. Test before you demo if the property is older than 1980.',
       },
     ],
+    localGuides: [
+      { label: 'Round Rock dumpster rental guide', href: '/locations/round-rock-tx-dumpster-rental' },
+      { label: 'Cedar Park dumpster rental guide', href: '/locations/cedar-park-tx-dumpster-rental' },
+      { label: 'Pflugerville dumpster rental guide', href: '/locations/pflugerville-tx-dumpster-rental' },
+      { label: 'Leander dumpster rental guide', href: '/locations/leander-tx-dumpster-rental' },
+      { label: 'Lakeway dumpster rental guide', href: '/locations/lakeway-tx-dumpster-rental' },
+      { label: 'Austin-area dumpster rules by city', href: '/resources/austin-area-dumpster-permits' },
+      { label: 'Austin-area dumpster rental costs', href: '/resources/austin-area-dumpster-rental-cost' },
+      { label: 'City of Austin private waste hauler license', href: 'https://www.austintexas.gov/development-services/private-waste-hauler', external: true },
+    ],
     latitude: 30.2672,
     longitude: -97.7431,
+  },
+
+  // ─── ROUND ROCK ───────────────────────────────────────────
+  {
+    slug: 'round-rock-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Round Rock',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Round Rock, TX: Franchise Rules & Sizes',
+    metaDescription:
+      'Round Rock, TX dumpster rental: the City franchise rule for roll-off haulers, what Republic Services curbside and bulk pickup refuse, brush drop-off, and right-of-way permits.',
+    primaryKeyword: 'dumpster rental round rock tx',
+    secondaryKeywords: [
+      'roll off dumpster rental round rock',
+      'round rock dumpster rental',
+      'construction dumpster round rock tx',
+      '20 yard dumpster round rock',
+      'roll off container round rock texas',
+      'round rock roofing dumpster',
+      'dumpster rental cost round rock',
+    ],
+    heroH1: 'Dumpster Rental in Round Rock, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Round Rock for remodels, roofs, new construction, and cleanouts, from downtown and Old Settlers Park out to the Teravista and Forest Creek areas.',
+    introParagraphs: [
+      'Round Rock had 119,468 residents at the 2020 census, which makes it the largest city in Williamson County. It sits on IH-35 just north of Austin, with Brushy Creek running through the middle. The work here splits two ways. Older homes near downtown get gutted and updated. Newer subdivisions on the north and east sides get roofs, patios, and garage cleanouts.',
+      'Start with who is allowed to haul. City Code Sec. 32-25 makes it unlawful to collect refuse from commercial establishments without a City contract or franchise, and the franchise fee is 10 percent of gross revenue. City Council records from 2024 go further: the City requires every temporary solid waste hauler doing business inside city limits to sign a franchise agreement. Ask the roll-off company if it holds a Round Rock temporary services franchise before you book. If it shrugs, keep shopping.',
+      'Republic Services runs residential trash for the City. Weekly pickup takes the cart plus up to 7 extra items, each under 40 pounds and no bigger than 4 feet on a side. The cart will not take concrete, dirt, rock, stone, masonry, wood, lumber, or construction debris. The City code says the same thing in longer words: rock, brick, tile, plaster, and scrap building material from a cleanup or a build are the owner’s problem, not the City’s. That is where a container comes in.',
+      'Before you rent for a household cleanout, use the free option. In-city residents whose water bill comes from the City get one free bulk pickup per calendar year, up to 5 cubic yards. Call Republic at 512-255-4980 a week before your regular collection day. Furniture, mattresses, scrap metal, non-Freon appliances, and lumber cut to 4 feet with the nails pulled all qualify. Demolition debris, brush, tires, TVs, paint, and Freon appliances do not. Residents in a Municipal Utility District should check with the MUD, because service there is different.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small patio or flatwork removal, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring tear-outs, mid-size cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Roof tear-offs, kitchen remodels, whole-house cleanouts, fence runs', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, additions, large estate cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New construction, commercial tenant finish-outs, large demolition', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Downtown & Older Home Remodels',
+        description:
+          'Houses near downtown and the original town grid are older than most of the city. Plaster, tile, and old cabinets come out heavy. Curbside will not take any of it, so a 15 or 20-yard handles most single-room jobs.',
+      },
+      {
+        number: '02',
+        name: 'Roof Replacements',
+        description:
+          'Roofing debris is construction debris, and both the cart and bulk pickup refuse it. A 20-yard is the usual size for a single-family tear-off. Ask how many tons are included, since a second layer roughly doubles the weight.',
+      },
+      {
+        number: '03',
+        name: 'Commercial Finish-Outs',
+        description:
+          'Office and retail space along the IH-35 and SH 45 corridors turns over steadily. A 30 or 40-yard is common for a gut job. Confirm the hauler holds a City franchise before the first pull.',
+      },
+      {
+        number: '04',
+        name: 'Storm & Brush Cleanup',
+        description:
+          'After a major ice storm, the City and its contractors picked up more than 437,000 cubic yards of brush from about 20,000 homes. The Brush Recycling Center takes limbs. Broken fencing and roof debris need a container.',
+      },
+      {
+        number: '05',
+        name: 'Patio, Flatwork & Landscaping',
+        description:
+          'Concrete, rock, and dirt are banned from the cart and from bulk pickup. They are also the fastest way to hit a weight limit. Use a 10-yard for broken concrete and keep it separate if the hauler offers a clean-load rate.',
+      },
+      {
+        number: '06',
+        name: 'Garage & Estate Cleanouts',
+        description:
+          'Use the free annual bulk pickup for furniture and appliances first. If the house still looks like a storage unit after that, a 15 or 20-yard finishes the job in a weekend.',
+      },
+      {
+        number: '07',
+        name: 'New Home Construction',
+        description:
+          'Builders in the newer subdivisions on the north and east sides run containers from framing to final clean. Ask for the swap price with the first delivery so the second haul is not a surprise.',
+      },
+      {
+        number: '08',
+        name: 'Rental Turnovers',
+        description:
+          'A tenant move-out with carpet, a mattress, and a garage full of leftovers fits a 15-yard. Rolled carpet blows past the 4-foot, 40-pound limit on extra curbside items, so plan on a bin.',
+      },
+    ],
+    placementIntro:
+      'Most Round Rock containers sit on a driveway. The rules change once a bin touches a street, sidewalk, or anything the City maintains.',
+    placementNotes: [
+      'The Transportation Department requires a Right-of-Way permit for work in City right-of-way, filed through its permit portal. The page does not name dumpsters, so call the Right-of-Way Manager at 512-218-3241 before a bin goes in the street.',
+      'Right-of-way applications ask for a traffic control plan and $1,000,000 in insurance, and list a $400 fee where it applies. That is why most residential jobs stay on the driveway.',
+      'Keep the bin clear of your cart spot. Carts go at the curb by 7 a.m., 3 feet apart, with wheels against the curb.',
+      'For businesses, City Code Sec. 32-23 keeps commercial trash containers at least 15 feet from single-family and two-family lots and out of yards that face a street. Ask the City whether a temporary roll-off on your site is held to the same spacing.',
+      'Lay boards under the rails on newer concrete, and leave room for the truck to tilt its bed.',
+      'Check HOA rules in the master-planned neighborhoods. Some limit how long a container can stay in view.',
+    ],
+    neighborhoods: [
+      'Downtown Round Rock',
+      'Old Settlers Park area',
+      'Teravista',
+      'Forest Creek',
+      'Behrens Ranch',
+      'Paloma Lake',
+      'La Frontera',
+      'IH-35 corridor',
+      'SH 45 corridor',
+    ],
+    nearbyCities: [
+      'Austin',
+      'Pflugerville',
+      'Cedar Park',
+      'Leander',
+      'Georgetown',
+      'Hutto',
+      'Brushy Creek',
+      'Taylor',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Round Rock?',
+        answer:
+          'Most companies quote a flat rate for your address that covers delivery, pickup, a set number of days, and a weight allowance. Get the overage rate per ton in writing. Our shared cost guide walks through each line of a quote.',
+      },
+      {
+        question: 'Does a roll-off company need a City franchise in Round Rock?',
+        answer:
+          'Yes, according to City records. Code Sec. 32-25 requires a contract or franchise to collect commercial refuse, and 2024 Council records say the City requires all temporary solid waste haulers working inside city limits to sign a franchise agreement. Ask the company before you book.',
+      },
+      {
+        question: 'Will Republic Services pick up my remodel debris?',
+        answer:
+          'No. Weekly curbside refuses concrete, dirt, rock, masonry, wood, lumber, and construction debris, and the annual bulk pickup refuses demolition and construction debris. Lumber cut to 4 feet with fasteners removed is the one building material bulk pickup accepts.',
+      },
+      {
+        question: 'How does the free bulk pickup work in Round Rock?',
+        answer:
+          'In-city residents billed for water by the City get one free pickup per calendar year, up to 5 cubic yards. Call Republic at 512-255-4980 a week before your collection day and set items at the curb by 7 a.m. Extra pickups in the same year are paid, priced by size.',
+      },
+      {
+        question: 'Where can I take brush in Round Rock?',
+        answer:
+          'The Brush Recycling Center at 310 Deepwood Drive is open 9 a.m. to 6 p.m., Monday through Saturday. City-tax-paying residents drop up to 2 cubic yards free with a water bill and driver’s license. It refuses stumps, treated wood, demolition debris, rock, and concrete.',
+      },
+      {
+        question: 'Do I need a permit to put a dumpster in a Round Rock street?',
+        answer:
+          'Work in City right-of-way needs a Right-of-Way permit through the Transportation Department portal. The City page does not mention dumpsters by name, so call 512-218-3241 to confirm before placing a bin on the street.',
+      },
+      {
+        question: 'What size dumpster fits a Round Rock roof tear-off?',
+        answer:
+          'A 20-yard handles most single-family roofs. Shingles are heavy, so confirm the included tons. A two-layer tear-off can run past the allowance before the bin looks full.',
+      },
+      {
+        question: 'Can any roll-off company deliver to my Round Rock address?',
+        answer:
+          'Each company sets its own service area, and inside city limits the franchise rule applies. Confirm both when you request a quote.',
+      },
+    ],
+    pricingPlacementNote:
+      'Use the free annual bulk pickup and the Brush Recycling Center first. What is left, the drywall, shingles, tile, and concrete, is the part that needs a container.',
+    localGuides: [
+      { label: 'Austin-area dumpster rules by city', href: '/resources/austin-area-dumpster-permits' },
+      { label: 'Austin-area dumpster rental costs', href: '/resources/austin-area-dumpster-rental-cost' },
+      { label: 'Pflugerville dumpster rental guide', href: '/locations/pflugerville-tx-dumpster-rental' },
+      { label: 'Cedar Park dumpster rental guide', href: '/locations/cedar-park-tx-dumpster-rental' },
+      { label: 'Leander dumpster rental guide', href: '/locations/leander-tx-dumpster-rental' },
+      { label: 'Austin dumpster rental guide', href: '/locations/austin-tx-dumpster-rental' },
+      { label: 'City of Round Rock garbage and bulk pickup rules', href: 'https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/', external: true },
+      { label: 'City of Round Rock right-of-way permits', href: 'https://www.roundrocktexas.gov/city-departments/transportation/transportation-permits/', external: true },
+    ],
+  },
+
+  // ─── CEDAR PARK ───────────────────────────────────────────
+  {
+    slug: 'cedar-park-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Cedar Park',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Cedar Park, TX: Street Permits & Rules',
+    metaDescription:
+      'Cedar Park, TX dumpster rental: the City franchise requirement, the 7-day roadway permit for roll-offs, what curbside bulk refuses, quiet hours for pickups, and permits.',
+    primaryKeyword: 'dumpster rental cedar park tx',
+    secondaryKeywords: [
+      'roll off dumpster rental cedar park',
+      'cedar park dumpster rental',
+      'construction dumpster cedar park tx',
+      '20 yard dumpster cedar park',
+      'cedar park roofing dumpster',
+      'roll off container cedar park texas',
+      'dumpster permit cedar park',
+    ],
+    heroH1: 'Dumpster Rental in Cedar Park, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Cedar Park for remodels, roofs, fence replacement, and cleanouts, from the US 183 corridor west toward the Hill Country edge of town.',
+    introParagraphs: [
+      'Cedar Park had 77,595 residents at the 2020 census. It straddles the Williamson and Travis county line northwest of Austin, along US 183 and the 183A toll road. Many neighborhoods are now old enough that kitchens, baths, fences, and roofs all come due around the same time.',
+      'Cedar Park does not hand roll-off work to one company. Article 18.10 of the City code lets the City Manager grant nonexclusive solid waste franchises, and each franchisee may serve customers anywhere in the city. The catch is in Sec. 18.10.004: nobody may run a garbage and refuse collection business in Cedar Park without a City franchise. Ask the roll-off company whether it holds one before you book.',
+      'Republic Services collects household trash for the City. You can set up to 7 items beside the cart each week. Brush goes in bundles under 4 feet long, 4 inches thick, and 40 pounds. Fencing is accepted the same way, bundled with the nails out. The bulk list refuses construction material, roofing shingles, concrete, rocks, dirt, and any construction debris. The City’s own bulk page points construction debris to a leased container.',
+      'A permit question comes up on most jobs. The City says non-structural roof covering, cabinets, carpet, and painting do not need a building permit. Remodels that move or remove interior walls, or touch electrical, plumbing, or mechanical work, do. So do demolition and accessory buildings. Call Building Permits & Inspections at 512-401-5100 if you are unsure.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small patio removal, single-room flooring', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, fence replacement, mid-size cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Roof tear-offs, kitchen remodels, whole-house cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, additions, large estate cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New commercial buildings, retail remodels, large demolition', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roof Covering Replacement',
+        description:
+          'A non-structural re-roof does not need a City building permit, but shingles are on the bulk no list. A 20-yard covers most single-family roofs. Confirm the included tons first.',
+      },
+      {
+        number: '02',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Moving a wall or touching the plumbing means a City permit. Tile and mortar are dense, so a 15-yard often fills by weight before it fills by volume.',
+      },
+      {
+        number: '03',
+        name: 'Fence Replacement',
+        description:
+          'Republic takes fencing in bundles, 4 feet and 40 pounds at a time, with the nails pulled. A full backyard run is a lot of bundles. A 15-yard on the driveway is usually less work.',
+      },
+      {
+        number: '04',
+        name: 'Rock, Patio & Landscaping',
+        description:
+          'Rocks, dirt, and concrete are refused at the curb. They also burn through a weight allowance fast. Ask for a 10-yard and tell the hauler exactly what is going in.',
+      },
+      {
+        number: '05',
+        name: 'Garage & Move-Out Cleanouts',
+        description:
+          'Furniture and appliances can go out with the weekly 7-item allowance over a few weeks. When the moving truck is already booked, a 15 or 20-yard clears it in one weekend.',
+      },
+      {
+        number: '06',
+        name: 'Commercial Remodels',
+        description:
+          'Retail and office space along US 183 and around the 1890 Ranch area gets refreshed between tenants. A 30 or 40-yard is typical. The franchise rule applies to the hauler either way.',
+      },
+      {
+        number: '07',
+        name: 'Accessory Buildings & Demolition',
+        description:
+          'Sheds, detached garages, and demolition all need a City permit. A shed teardown fits a 10 or 15-yard. A detached garage usually needs a 20 or 30.',
+      },
+      {
+        number: '08',
+        name: 'Storm Cleanup',
+        description:
+          'Small limbs can go out bundled with the weekly trash. Big limbs, broken fencing, and damaged roofing at the same address add up to a container job.',
+      },
+    ],
+    placementIntro:
+      'Cedar Park has an unusual rule for roll-offs on the street, and a quiet-hours rule that affects when the truck can come.',
+    placementNotes: [
+      'Driveways and private lots are the default. City Code Sec. 17.04.013 lets the Building Official issue a permit for a roll-off on a public roadway only when it is necessary for public health and safety purposes.',
+      'A roadway permit lasts no more than 7 consecutive days. The Building Official can grant more 7-day permits if still necessary. The owner or resident applies, and the bin must display a City sticker or tag showing the address and dates.',
+      'City Code Sec. 18.10.005 bans garbage and refuse collection between 6 p.m. and 7 a.m. in residential zones and within 300 feet of them. Plan swaps and pickups for daytime.',
+      'Hill Country lots can be steep. Tell the hauler about the driveway grade and any gate width before delivery day.',
+      'Keep the container off the spot where your cart and bulk items go out on trash day.',
+      'Put boards under the rails on newer concrete, and check HOA rules on how long a bin may stay in view.',
+    ],
+    neighborhoods: [
+      'Buttercup Creek',
+      'Twin Creeks',
+      'Ranch at Brushy Creek',
+      'Cypress Creek area',
+      'Lakeline area',
+      '1890 Ranch area',
+      'US 183 corridor',
+      '183A corridor',
+    ],
+    nearbyCities: [
+      'Leander',
+      'Austin',
+      'Round Rock',
+      'Brushy Creek',
+      'Jollyville',
+      'Liberty Hill',
+      'Lago Vista',
+      'Pflugerville',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Cedar Park?',
+        answer:
+          'Expect a flat quote for your address that bundles delivery, pickup, a set number of days, and a weight allowance. Get the overage per ton in writing. Our shared cost guide breaks down each line.',
+      },
+      {
+        question: 'Does a roll-off company need a franchise in Cedar Park?',
+        answer:
+          'Yes. City Code Sec. 18.10.004 bars anyone from operating a garbage and refuse collection business in the city without a City franchise. Franchises are nonexclusive, so more than one company can hold one.',
+      },
+      {
+        question: 'Can I put a dumpster on the street in Cedar Park?',
+        answer:
+          'Only with a permit from the Building Official, and only when it is necessary for public health and safety purposes. Each permit runs up to 7 consecutive days, and the bin must display the City tag. The owner or resident applies.',
+      },
+      {
+        question: 'Will Republic Services take remodel debris in Cedar Park?',
+        answer:
+          'No. Bulk pickup refuses construction material, construction debris, roofing shingles, concrete, rocks, and dirt. Fencing is the exception, if it is bundled under 4 feet and 40 pounds with the nails removed.',
+      },
+      {
+        question: 'Do I need a building permit to replace my roof in Cedar Park?',
+        answer:
+          'The City lists non-structural roof covering as work that does not need a permit. Structural roof work, remodels that move walls or touch electrical, plumbing, or mechanical systems, and demolition do. Call 512-401-5100 to confirm.',
+      },
+      {
+        question: 'What time can a roll-off truck come to my Cedar Park house?',
+        answer:
+          'Garbage and refuse collection is banned from 6 p.m. to 7 a.m. in residential zones and within 300 feet of them, under Sec. 18.10.005. Ask the hauler to schedule within daytime hours.',
+      },
+      {
+        question: 'What size dumpster do I need for a Cedar Park kitchen remodel?',
+        answer:
+          'A 15-yard handles most kitchens. Add cabinets, counters, and a tile backsplash from a large kitchen and a 20-yard is safer.',
+      },
+      {
+        question: 'Can any roll-off company deliver in Cedar Park?',
+        answer:
+          'Only franchised companies may operate in the city, and each one sets its own service area. Confirm both when you ask for a quote.',
+      },
+    ],
+    pricingPlacementNote:
+      'If the bin has to go on the street, the 7-day roadway permit limit matters. Plan the loading so the container is full and gone inside the permit window.',
+    localGuides: [
+      { label: 'Austin-area dumpster rules by city', href: '/resources/austin-area-dumpster-permits' },
+      { label: 'Austin-area dumpster rental costs', href: '/resources/austin-area-dumpster-rental-cost' },
+      { label: 'Leander dumpster rental guide', href: '/locations/leander-tx-dumpster-rental' },
+      { label: 'Round Rock dumpster rental guide', href: '/locations/round-rock-tx-dumpster-rental' },
+      { label: 'Lakeway dumpster rental guide', href: '/locations/lakeway-tx-dumpster-rental' },
+      { label: 'Austin dumpster rental guide', href: '/locations/austin-tx-dumpster-rental' },
+      { label: 'City of Cedar Park bulk trash rules', href: 'https://www.cedarparktexas.gov/276/Bulk-Trash', external: true },
+      { label: 'City of Cedar Park: do I need a permit?', href: 'https://www.cedarparktexas.gov/1473/Do-I-Need-a-Permit', external: true },
+    ],
+  },
+
+  // ─── PFLUGERVILLE ─────────────────────────────────────────
+  {
+    slug: 'pflugerville-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Pflugerville',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Pflugerville, TX: City Rules & Sizes',
+    metaDescription:
+      'Pflugerville, TX dumpster rental: what Waste Connections bulk pickup refuses, the City Recycle Center, commercial hauler franchises, reroof and remodel permits, and bin sizes.',
+    primaryKeyword: 'dumpster rental pflugerville tx',
+    secondaryKeywords: [
+      'roll off dumpster rental pflugerville',
+      'pflugerville dumpster rental',
+      'construction dumpster pflugerville tx',
+      '20 yard dumpster pflugerville',
+      'roll off container pflugerville texas',
+      'pflugerville roofing dumpster',
+      'commercial dumpster pflugerville',
+    ],
+    heroH1: 'Dumpster Rental in Pflugerville, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Pflugerville for roofs, remodels, sheetrock and flooring tear-outs, and cleanouts, from Old Town out to the SH 130 and SH 45 corridors.',
+    introParagraphs: [
+      'Pflugerville had 65,191 residents at the 2020 census. It sits in northeast Travis County between IH-35 and SH 130, with Lake Pflugerville on the east side of town. Old Town has the oldest buildings. Most of the city is newer subdivisions, which means a steady run of roofs, flooring swaps, and garage cleanouts.',
+      'Waste Connections handles residential trash under a franchise agreement City Council adopted in April 2026. City Code Sec. 52.02 says every residential customer inside city limits must use the City’s residential collection service. Bulk pickup lets you put up to six items at the curb on your normal day. The refused list is long: dirt, rock, tires, wood, pallets, concrete, fencing, carpeting, glass, mirrors, sheet rock, and construction debris or material. That covers most of what a remodel produces.',
+      'The City has also posted a warning. Waste Connections told the City that bulk collection is running behind, and not every item gets picked up every week. A pile of furniture can sit at the curb longer than planned. For a move-out on a deadline, a container is the predictable option.',
+      'Commercial work has its own rule. Sec. 52.08 makes it unlawful for a commercial service provider to serve commercial or industrial customers without a City franchise. The franchise is nonexclusive and costs the provider 6 percent of gross revenue. The City lists seven companies authorized to collect from commercial, condo, industrial, multifamily, and institutional sites. The code does not say how a one-time residential remodel bin is treated, so ask Utility Billing at 512-990-6100 if your hauler is not on the list.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small concrete or patio jobs, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, carpet and flooring tear-outs, fence runs', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Roof tear-offs, kitchen remodels, whole-house cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, additions, large move-outs', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'Commercial construction, multifamily turnovers, large demolition', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Roof Replacements',
+        description:
+          'The City’s residential permit page includes a Reroof Inspection Certificate, so check the permit side before the crew starts. A 20-yard handles most single-family tear-offs.',
+      },
+      {
+        number: '02',
+        name: 'Sheetrock & Flooring Tear-Outs',
+        description:
+          'Sheet rock and carpeting are both on the bulk refused list. A 15-yard handles most single-story flooring jobs. Water-damaged material is heavier, so tell the hauler.',
+      },
+      {
+        number: '03',
+        name: 'Fence Replacement',
+        description:
+          'Fencing is refused at the curb outright, bundled or not. A 10 or 15-yard covers most backyard runs, posts and concrete footings included if the weight allows.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'The City has an Addition-Remodel application for permitted work. Cabinets, tile, and fixtures fill a 15-yard fast. A full kitchen usually wants a 20.',
+      },
+      {
+        number: '05',
+        name: 'Move-Out Cleanouts',
+        description:
+          'Bulk pickup is six items a week, and the City warns it is running behind. A whole-house move-out on a closing date fits a 20-yard in one go.',
+      },
+      {
+        number: '06',
+        name: 'Commercial & Multifamily Work',
+        description:
+          'Warehouse, retail, and apartment projects along SH 130 and SH 45 fall under the commercial franchise rule. Start with a company on the City’s authorized list.',
+      },
+      {
+        number: '07',
+        name: 'Demolition',
+        description:
+          'The City has a separate demolition application. A shed or deck fits a 10 or 15-yard. A garage or a small house needs a 30 or 40, split by material if concrete is involved.',
+      },
+      {
+        number: '08',
+        name: 'Garage Cleanouts',
+        description:
+          'Take appliances, tires, and batteries to the Recycle Center first. What is left of a two-car garage usually fits a 10 or 15-yard.',
+      },
+    ],
+    placementIntro:
+      'Most Pflugerville bins go on a driveway. Anything that lands in a City street or easement goes through Engineering.',
+    placementNotes: [
+      'Right-of-way applications go to the Engineering Department at 512-990-6300. The form is built for construction work in the right-of-way and does not mention dumpsters, so call before a bin goes in the street.',
+      'Leave the curb clear on collection day. Carts go at the edge of the property by 7 a.m., and bulk items sit beside them.',
+      'The City code defines a roll-off as a 20 to 40 cubic yard container. Smaller bins are still roll-offs to everyone else, but ask your hauler about size if the City is involved.',
+      'Put boards under the rails on a newer driveway, and keep the truck path clear of low wires and sprinkler heads.',
+      'Check HOA rules in the newer subdivisions before a container sits out for more than a few days.',
+      'When in doubt, confirm placement requirements with your rental provider before scheduling delivery.',
+    ],
+    neighborhoods: [
+      'Old Town Pflugerville',
+      'Lake Pflugerville area',
+      'Falcon Pointe',
+      'Avalon',
+      'Blackhawk',
+      'Highland Park',
+      'SH 130 corridor',
+      'SH 45 corridor',
+    ],
+    nearbyCities: [
+      'Austin',
+      'Round Rock',
+      'Hutto',
+      'Manor',
+      'Wells Branch',
+      'Coupland',
+      'Cedar Park',
+      'Leander',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Pflugerville?',
+        answer:
+          'Most companies quote one flat price for your address, covering delivery, pickup, rental days, and a weight allowance. Ask for the overage rate per ton in writing. Our shared cost guide explains each line.',
+      },
+      {
+        question: 'Will Waste Connections pick up construction debris in Pflugerville?',
+        answer:
+          'No. Bulk pickup refuses construction debris or material, sheet rock, wood, pallets, concrete, fencing, carpeting, dirt, rock, glass, mirrors, tires, and hazardous waste.',
+      },
+      {
+        question: 'How many bulk items can I put out in Pflugerville?',
+        answer:
+          'Up to six items on your normal service day, mixing bags under 40 pounds, bundles under 48 inches, and large household items. The City notes bulk collection is running behind and every item may not go every week.',
+      },
+      {
+        question: 'Does a hauler need a City franchise in Pflugerville?',
+        answer:
+          'For commercial and industrial customers, yes. Sec. 52.08 requires a franchise, and the City lists seven authorized companies. The code does not address one-time residential bins, so call Utility Billing at 512-990-6100 to check.',
+      },
+      {
+        question: 'What does the Pflugerville Recycle Center take?',
+        answer:
+          'The City says some appliances, tires, and batteries are accepted there. It is at 15500 Sun Light Near Way, entered through the metro park, and open Monday, Friday, and Saturday, 8 a.m. to 5 p.m. Call 512-990-6437 about specific items.',
+      },
+      {
+        question: 'Do I need a permit for a roof or remodel in Pflugerville?',
+        answer:
+          'The City’s residential permit page has applications for remodels, additions, and demolition, plus a Reroof Inspection Certificate. Apply through the City permit portal or call Planning and Development Services at 512-990-6300.',
+      },
+      {
+        question: 'What size dumpster fits a Pflugerville flooring tear-out?',
+        answer:
+          'A 15-yard handles most single-story carpet and pad jobs. Tile over a whole floor is heavier, so ask how many tons the quote includes.',
+      },
+      {
+        question: 'Can any roll-off company deliver in Pflugerville?',
+        answer:
+          'Each company sets its own service area, and commercial jobs need a franchised hauler. Confirm both when you request a quote.',
+      },
+    ],
+    pricingPlacementNote:
+      'Use the Recycle Center for appliances, tires, and batteries before you size the bin. Sheet rock, fencing, flooring, and concrete are what the container is for.',
+    localGuides: [
+      { label: 'Austin-area dumpster rules by city', href: '/resources/austin-area-dumpster-permits' },
+      { label: 'Austin-area dumpster rental costs', href: '/resources/austin-area-dumpster-rental-cost' },
+      { label: 'Round Rock dumpster rental guide', href: '/locations/round-rock-tx-dumpster-rental' },
+      { label: 'Cedar Park dumpster rental guide', href: '/locations/cedar-park-tx-dumpster-rental' },
+      { label: 'Austin dumpster rental guide', href: '/locations/austin-tx-dumpster-rental' },
+      { label: 'City of Pflugerville bulk pickup rules', href: 'https://pflugervilletx.gov/bulk-pickup-service', external: true },
+      { label: 'City of Pflugerville authorized commercial haulers', href: 'https://pflugervilletx.gov/comm-condo-multi-family-solid-waste-providers', external: true },
+    ],
+  },
+
+  // ─── LEANDER ──────────────────────────────────────────────
+  {
+    slug: 'leander-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Leander',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Leander, TX: Authorized Haulers & Rules',
+    metaDescription:
+      'Leander, TX dumpster rental: the City list of authorized temporary roll-off providers, temporary services permit fees, Clawson Disposal limits, cleanup events, and permits.',
+    primaryKeyword: 'dumpster rental leander tx',
+    secondaryKeywords: [
+      'roll off dumpster rental leander',
+      'leander dumpster rental',
+      'construction dumpster leander tx',
+      '20 yard dumpster leander',
+      'roll off container leander texas',
+      'leander roofing dumpster',
+      'temporary dumpster leander',
+    ],
+    heroH1: 'Dumpster Rental in Leander, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Leander for new construction, remodels, roofs, and cleanouts, from Old Town and the rail station out to the newer subdivisions.',
+    introParagraphs: [
+      'Leander had 59,202 residents at the 2020 census. It is in western Williamson County, with a slice in Travis County, at the north end of the CapMetro Red Line. The city has grown fast, so a lot of the dumpster demand comes from new construction, finish-outs, and the first round of remodels in newer houses.',
+      'Leander is unusually clear about who can drop a roll-off. The City keeps non-exclusive franchise agreements for temporary services: short-term construction, remodeling, repair, and junk or debris removal using a roll-off or other container. The Garbage & Recycling page lists the authorized temporary service providers by name. Check that list before you book. If the company is not on it, ask why.',
+      'The City fee schedule sets the paperwork costs. A temporary services franchise application is $35. A temporary services permit is $35 to apply, then $35 for 30 days or $50 for 90 days. The City’s pages do not spell out who pulls the permit on a given job, so ask the hauler and the City before delivery.',
+      'Al Clawson Disposal handles residential and commercial trash. Residential service is a 95-gallon cart plus up to five bags of 30 pounds or less. Brush goes out in bundles under 4 feet and 35 pounds. Bulky items like furniture and water heaters are case by case for an extra fee through the Bag Tag Program, at 512-930-5490. Outside city limits, in the ETJ, the City only requires permits for signs and water and wastewater connections.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small landscaping and rock jobs, shed teardowns', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring tear-outs, mid-size cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Roof tear-offs, kitchen remodels, whole-house cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'New home construction, additions, large renovations', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'Commercial builds, multifamily projects, large demolition', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'New Home Construction',
+        description:
+          'Framing scrap, drywall, and packaging pile up from the first wall to final clean. A 30-yard is common for a single house. Builders should confirm the hauler is on the City’s temporary services list.',
+      },
+      {
+        number: '02',
+        name: 'Roof Replacements',
+        description:
+          'Shingles do not go in the cart. A 20-yard covers most single-family tear-offs. Ask how many tons are included before the crew starts loading.',
+      },
+      {
+        number: '03',
+        name: 'Remodels in Newer Homes',
+        description:
+          'Remodels that move walls or touch electrical, mechanical, or plumbing need a City permit. A 15-yard handles a bathroom. A kitchen with cabinets and counters often needs a 20.',
+      },
+      {
+        number: '04',
+        name: 'Garage & Move-Out Cleanouts',
+        description:
+          'Furniture and lumber can go to a City cleanup event if the timing works. When it does not, a 15-yard clears most two-car garages in a weekend.',
+      },
+      {
+        number: '05',
+        name: 'Fence Replacement',
+        description:
+          'Fencing is refused at the City cleanup events. A full backyard run fits a 10 or 15-yard on the driveway.',
+      },
+      {
+        number: '06',
+        name: 'Commercial Projects',
+        description:
+          'Retail and mixed-use projects near the rail station and the US 183 and 183A corridors run 30 and 40-yard containers. Temporary services rules apply to construction bins; ongoing business trash is a separate service.',
+      },
+      {
+        number: '07',
+        name: 'Landscaping & Rock Work',
+        description:
+          'Rock and soil are dense. A 10-yard filled with them can hit its weight limit before it looks half full. Tell the hauler exactly what is going in.',
+      },
+      {
+        number: '08',
+        name: 'Demolition',
+        description:
+          'Demolition needs a City permit inside city limits. A shed or deck fits a 10 or 15-yard. A garage teardown usually takes a 20 or 30.',
+      },
+    ],
+    placementIntro:
+      'In Leander, the first placement question is which company is dropping the bin. The second is where it sits.',
+    placementNotes: [
+      'Driveway placement is the default for most homes. Ask the City before a container goes in a street or right-of-way.',
+      'Confirm the hauler appears on the City’s authorized temporary service provider list before scheduling delivery.',
+      'Ask who obtains the temporary services permit and whether the 30-day or 90-day term fits your project.',
+      'Keep the bin away from your cart spot on collection day. Clawson picks up once a week, Monday through Friday, depending on your area.',
+      'Put boards under the rails on new concrete, and leave room for the truck to tilt its bed.',
+      'Check HOA rules in the newer subdivisions before a bin sits out for long.',
+    ],
+    neighborhoods: [
+      'Old Town Leander',
+      'Leander rail station area',
+      'Crystal Falls',
+      'Travisso',
+      'Mason Hills',
+      'Bryson',
+      'US 183 corridor',
+      '183A corridor',
+    ],
+    nearbyCities: [
+      'Cedar Park',
+      'Liberty Hill',
+      'Georgetown',
+      'Round Rock',
+      'Jonestown',
+      'Lago Vista',
+      'Austin',
+      'Brushy Creek',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Leander?',
+        answer:
+          'Quotes are usually one flat price that bundles delivery, pickup, rental days, and a weight allowance. Get the overage per ton in writing, and ask whether the temporary services permit fee is included. Our shared cost guide covers the rest.',
+      },
+      {
+        question: 'Which roll-off companies can work in Leander?',
+        answer:
+          'The City maintains non-exclusive franchise agreements for temporary services and publishes the list of authorized temporary service providers on its Garbage & Recycling page. Check the list before you book.',
+      },
+      {
+        question: 'Is there a City permit fee for a temporary dumpster in Leander?',
+        answer:
+          'The fee schedule lists a temporary services permit at $35 to apply, plus $35 for 30 days or $50 for 90 days. The City pages do not say who files it on a given job, so ask the hauler and the City.',
+      },
+      {
+        question: 'What will Clawson Disposal take in Leander?',
+        answer:
+          'Residential service covers a 95-gallon cart plus up to five bags of 30 pounds or less, and bundled brush under 4 feet and 35 pounds. Bulky items are case by case for an added fee. Call 512-930-5490 about the Bag Tag Program.',
+      },
+      {
+        question: 'Can I drop debris at the Leander cleanup events?',
+        answer:
+          'The spring and fall events at Public Works, 607 Municipal Drive, are for residents inside city limits with a City utility bill and Texas ID at the same address. Furniture, lumber, and scrap metal are accepted. Fencing, construction debris, brush, and contractors are not.',
+      },
+      {
+        question: 'Do I need a building permit for a remodel in Leander?',
+        answer:
+          'Inside city limits, yes, for remodels that move or remove walls or involve electrical, mechanical, or plumbing work, and for demolition and additions. In the ETJ, the City only requires permits for signs and water and wastewater connections.',
+      },
+      {
+        question: 'What size dumpster do I need for new construction in Leander?',
+        answer:
+          'A 30-yard is the common size for a single home build. Ask for the swap price up front, since most builds need more than one haul.',
+      },
+      {
+        question: 'Can any roll-off company deliver to my Leander address?',
+        answer:
+          'Each company sets its own service area, and inside city limits temporary roll-off work runs through the City’s authorized provider list. Confirm both when you request a quote.',
+      },
+    ],
+    pricingPlacementNote:
+      'Ask every quote whether the City temporary services permit is included or billed separately. On a long build, the 90-day term may be the cheaper paperwork.',
+    localGuides: [
+      { label: 'Austin-area dumpster rules by city', href: '/resources/austin-area-dumpster-permits' },
+      { label: 'Austin-area dumpster rental costs', href: '/resources/austin-area-dumpster-rental-cost' },
+      { label: 'Cedar Park dumpster rental guide', href: '/locations/cedar-park-tx-dumpster-rental' },
+      { label: 'Round Rock dumpster rental guide', href: '/locations/round-rock-tx-dumpster-rental' },
+      { label: 'Austin dumpster rental guide', href: '/locations/austin-tx-dumpster-rental' },
+      { label: 'City of Leander garbage and temporary services', href: 'https://www.leandertx.gov/517/Garbage-Recycling', external: true },
+      { label: 'City of Leander: do I need a permit?', href: 'https://www.leandertx.gov/340/Do-I-Need-a-Permit', external: true },
+    ],
+  },
+
+  // ─── LAKEWAY ──────────────────────────────────────────────
+  {
+    slug: 'lakeway-tx-dumpster-rental',
+    leadSurvey: true,
+    cityName: 'Lakeway',
+    stateName: 'Texas',
+    stateAbbr: 'TX',
+    metaTitle: 'Dumpster Rental in Lakeway, TX: Hauler License & Rules',
+    metaDescription:
+      'Lakeway, TX dumpster rental: the City hauler license, what Waste Connections and bulky pickup refuse, sloped lake lots, and the rules for new commercial buildings.',
+    primaryKeyword: 'dumpster rental lakeway tx',
+    secondaryKeywords: [
+      'roll off dumpster rental lakeway',
+      'lakeway dumpster rental',
+      'construction dumpster lakeway tx',
+      '20 yard dumpster lakeway',
+      'roll off container lakeway texas',
+      'lakeway remodel dumpster',
+      'lake travis dumpster rental',
+    ],
+    heroH1: 'Dumpster Rental in Lakeway, Texas',
+    heroSubheadline:
+      'Roll-off dumpster rental in Lakeway for remodels, roofs, lake-house renovations, and cleanouts on the south shore of Lake Travis.',
+    introParagraphs: [
+      'Lakeway had 19,189 residents at the 2020 census. It sits on the south shore of Lake Travis in western Travis County, along RM 620. The housing runs from older lake houses to large custom homes on sloped lots. That means a lot of remodels, deck and dock-side work, and roofs, plus some tight driveways for a roll-off truck.',
+      'Lakeway licenses haulers instead of franchising them. City Code Sec. 20.02.061 says anyone who makes scheduled or frequent pickups of solid waste in the city must hold a City license, renewed each year by October 1. The fee schedule puts the solid waste collector license at $25 a year. The code also bans carrying away solid waste from someone else’s property without a City license. Ask the roll-off company if it holds a current Lakeway license.',
+      'Waste Connections collects household trash under a City contract that started April 1, 2024. Each week you can set out a total of 8 bags and bundles beside the carts. Bags stay under 35 pounds, and bundles stay within 3 feet by 3 feet. Bulky pickup is two items a week, reserved through the City’s Solid Waste office at 512-314-7514 or solidwasteclerk@lakeway-tx.gov. Each item must weigh 100 pounds or less and stand no more than 6 feet tall or wide.',
+      'The bulky list refuses construction debris, TVs and electronics, wet paint, chemicals, tires, and fluorescent bulbs. Slots are limited and fill quickly, and requests must be in by 1 p.m. the weekday before pickup. For a remodel or a roof, a container is the only practical route. For a part-time lake house, the code describes gate access for homeowners who do not live in the city full time, at $10 each time it is used.',
+    ],
+    pricingGuide: [
+      { size: '10 Yard', uses: 'Garage cleanouts, small deck removal, landscaping rock', range: 'Flat-rate quote; ask included tons' },
+      { size: '15 Yard', uses: 'Bathroom remodels, flooring tear-outs, mid-size cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '20 Yard', uses: 'Roof tear-offs, kitchen remodels, whole-house cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '30 Yard', uses: 'Whole-house renovations, additions, large estate cleanouts', range: 'Flat-rate quote; ask included tons' },
+      { size: '40 Yard', uses: 'New custom homes, commercial builds, large demolition', range: 'Flat-rate quote; ask included tons' },
+    ],
+    projects: [
+      {
+        number: '01',
+        name: 'Lake House Renovations',
+        description:
+          'Older lake houses get gutted and opened up. Drywall, cabinets, tile, and flooring come out together. A 20 or 30-yard is typical for a whole-house job.',
+      },
+      {
+        number: '02',
+        name: 'Roof Replacements',
+        description:
+          'Construction debris is refused by bulky pickup, roofs included. A 20-yard handles most single-family tear-offs. Confirm the included tons, especially for tile or heavy architectural shingles.',
+      },
+      {
+        number: '03',
+        name: 'Deck & Outdoor Living Rebuilds',
+        description:
+          'Decks on sloped lots are big and heavy. Old framing and decking fit a 15 or 20-yard. Plan where the bin goes, since the deck side of the house is rarely the driveway side.',
+      },
+      {
+        number: '04',
+        name: 'Kitchen & Bath Remodels',
+        description:
+          'Stone counters and tile are dense. A 15-yard handles a bathroom. A large kitchen with islands and stone usually wants a 20 and a careful weight estimate.',
+      },
+      {
+        number: '05',
+        name: 'Estate & Downsizing Cleanouts',
+        description:
+          'Two bulky items a week does not move a full house. A 20-yard clears most homes in a weekend, after donations come out.',
+      },
+      {
+        number: '06',
+        name: 'New Custom Homes',
+        description:
+          'Custom builds run long and produce steady framing, drywall, and packaging waste. A 30 or 40-yard with scheduled swaps is common. The hauler needs a current City license.',
+      },
+      {
+        number: '07',
+        name: 'Commercial Buildings',
+        description:
+          'Under Sec. 20.02.009, plans for the location and access of trash bins on a new commercial or multifamily building must be approved before the building permit issues. Construction bins are a separate, temporary matter.',
+      },
+      {
+        number: '08',
+        name: 'Landscaping & Rock Removal',
+        description:
+          'Rock and soil hit weight limits fast. Use a 10-yard for dense material and tell the hauler what is going in.',
+      },
+    ],
+    placementIntro:
+      'Lakeway lots are the main placement challenge. Steep grades, narrow drives, and retaining walls all affect where a roll-off can land.',
+    placementNotes: [
+      'Driveway placement is the default. Tell the hauler about the slope, the width, and any tight turn before delivery day.',
+      'Ask Building & Development Services at 512-314-7540 before a container goes in a street or right-of-way.',
+      'A roll-off truck needs room to tilt its bed. Overhanging oaks and low wires on narrow lake roads can block it.',
+      'Put boards under the rails on finished concrete or pavers.',
+      'Keep the bin away from where your carts and bundles go out on collection day.',
+      'Check HOA and property owner association rules before a bin sits out for more than a few days.',
+    ],
+    neighborhoods: [
+      'Rough Hollow',
+      'Lakeway Highlands',
+      'Lohmans Crossing area',
+      'Lakeway Drive area',
+      'Flintrock Trace corridor',
+      'RM 620 corridor',
+    ],
+    nearbyCities: [
+      'The Hills',
+      'Bee Cave',
+      'Lago Vista',
+      'Briarcliff',
+      'Spicewood',
+      'Austin',
+      'Cedar Park',
+      'Dripping Springs',
+    ],
+    faq: [
+      {
+        question: 'How much does dumpster rental cost in Lakeway?',
+        answer:
+          'Most companies quote a flat price for your address that covers delivery, pickup, rental days, and a weight allowance. Steep or tight sites can change the quote, so describe the access. Our shared cost guide covers each line.',
+      },
+      {
+        question: 'Does a roll-off company need a license in Lakeway?',
+        answer:
+          'The City code requires an annual City license for anyone making scheduled or frequent solid waste pickups, renewed by October 1, and the fee schedule sets it at $25 a year. Ask the company for its current Lakeway license.',
+      },
+      {
+        question: 'Will Lakeway bulky pickup take remodel debris?',
+        answer:
+          'No. Construction debris is on the refused list, along with electronics, wet paint, chemicals, tires, and fluorescent bulbs. Bulky pickup is limited to two household items a week.',
+      },
+      {
+        question: 'How do I schedule bulky pickup in Lakeway?',
+        answer:
+          'Email solidwasteclerk@lakeway-tx.gov or call 512-314-7514 with your address and the two items, no later than 1 p.m. the weekday before pickup. Wait for confirmation before putting anything at the curb.',
+      },
+      {
+        question: 'How many bags can I put out with Lakeway trash?',
+        answer:
+          'A total of 8 bags and bundles a week beside the carts. Bags must be closed and under 35 pounds, and bundles must be tied and no larger than 3 feet by 3 feet.',
+      },
+      {
+        question: 'Can a roll-off fit on a steep Lakeway driveway?',
+        answer:
+          'Often, but not always. Send the hauler a photo and the driveway width. A smaller container may fit where a 30-yard will not.',
+      },
+      {
+        question: 'What size dumpster fits a Lakeway kitchen remodel?',
+        answer:
+          'A 15-yard handles most kitchens. Stone counters and tile add weight quickly, so a large kitchen often moves to a 20-yard.',
+      },
+      {
+        question: 'Can any roll-off company deliver in Lakeway?',
+        answer:
+          'Each company sets its own service area, and the City license rule applies inside city limits. Confirm both when you request a quote.',
+      },
+    ],
+    pricingPlacementNote:
+      'Access is the Lakeway wild card. A steep or narrow site can limit the container size, which can mean an extra haul.',
+    localGuides: [
+      { label: 'Austin-area dumpster rules by city', href: '/resources/austin-area-dumpster-permits' },
+      { label: 'Austin-area dumpster rental costs', href: '/resources/austin-area-dumpster-rental-cost' },
+      { label: 'Cedar Park dumpster rental guide', href: '/locations/cedar-park-tx-dumpster-rental' },
+      { label: 'Austin dumpster rental guide', href: '/locations/austin-tx-dumpster-rental' },
+      { label: 'City of Lakeway bulky waste service', href: 'https://www.lakeway-tx.gov/1370/Bulky-Waste-Service', external: true },
+      { label: 'City of Lakeway building and development', href: 'https://www.lakeway-tx.gov/67/Building-Development', external: true },
+    ],
   },
 
   // ─── SAN ANTONIO ──────────────────────────────────────────

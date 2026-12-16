@@ -420,6 +420,20 @@ const resourceCards = [
       'How roll-off quotes are built in Mead, Lochbuie, Kersey, Pierce, and Nunn: size, included tons, overage, rental days, rural delivery, and the Town fees and deadlines you can look up.',
     href: '/resources/weld-county-towns-dumpster-rental-cost',
   },
+  {
+    badge: 'Geo Guide',
+    title: 'Austin-Area Dumpster Rules by City',
+    excerpt:
+      'Round Rock and Cedar Park franchise roll-off haulers, Leander publishes an approved list, Lakeway licenses them, and Georgetown, Kyle, and Buda use one exclusive hauler.',
+    href: '/resources/austin-area-dumpster-permits',
+  },
+  {
+    badge: 'Geo Guide',
+    title: 'Austin-Area Dumpster Rental Cost',
+    excerpt:
+      'How roll-off quotes are built in Round Rock, Cedar Park, Pflugerville, Leander, and Lakeway, the contract rates two Cities publish, and the free drop-off options to use first.',
+    href: '/resources/austin-area-dumpster-rental-cost',
+  },
 ]
 
 export default function ResourcesPage() {
