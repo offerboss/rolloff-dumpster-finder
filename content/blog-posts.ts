@@ -650,7 +650,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Compare at least three quotes</h3>
 
-<p>Quotes from different companies for an identical container at the same address can differ. Rolloff Dumpster Finder exists specifically for this step: describe your project once and get prices from vetted local companies. The site doesn't upsell toward the company with the highest margin.</p>
+<p>Quotes from different companies for an identical container at the same address can differ. Rolloff Dumpster Finder exists specifically for this step: describe your project once and get prices from local companies. The site doesn't upsell toward the company with the highest margin.</p>
 
 <h3>Right-size the container</h3>
 
@@ -2921,7 +2921,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Independent local operators are built differently. They make decisions on the spot. A good one will tell you honestly within two minutes whether it can happen today — and that honest "no" saves you more time than a national company's "we'll check and call you back." (They will not call you back. Not the same day.)</p>
 
-<p>For vetted local operators by state, see <a href="/locations">the locations directory</a> — it covers Colorado, Texas, Arizona, Utah, Wyoming, and Oklahoma with local providers in each market.</p>
+<p>For local operators by state, see <a href="/locations">the locations directory</a> — it covers Colorado, Texas, Arizona, Utah, Wyoming, and Oklahoma with local providers in each market.</p>
 
 <p>The <a href="https://www.epa.gov/smm/solid-waste-management" target="_blank" rel="noopener noreferrer">EPA's solid waste management overview</a> shows independent and regional haulers handle the majority of residential roll-off volume in the US — which is one reason local calls produce better results on short timelines than national dispatch centers.</p>
 
@@ -2999,7 +2999,7 @@ export const blogPosts: BlogPost[] = [
 <p>It depends on the operator. Some add a rush fee to the standard rate, and some local operators charge no rush premium at all. Ask before you book.</p>
 
 <h3>Do national companies like Waste Management offer same day roll-off rental?</h3>
-<p>Not typically. National chains run pre-scheduled routes and their dispatch systems are not set up for same day residential requests. Independent local operators are the right call for urgent delivery. For vetted local operators in your area, see <a href="/locations">the locations directory</a>.</p>
+<p>Not typically. National chains run pre-scheduled routes and their dispatch systems are not set up for same day residential requests. Independent local operators are the right call for urgent delivery. For local operators in your area, see <a href="/locations">the locations directory</a>.</p>
 
 <h3>What is the deadline for calling to get same day dumpster delivery?</h3>
 <p>Noon is the practical cutoff in most markets. Before noon, many local operators can work a container into an afternoon route. After 2 PM, realistic odds drop significantly. If you miss the noon window, book for first thing tomorrow morning — most companies can have a container onsite by 7–9 AM.</p>

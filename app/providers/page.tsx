@@ -4,14 +4,14 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Dumpster Rental Provider Directory',
   description:
-    'Browse verified roll-off dumpster rental companies by state and service area. Rolloff Dumpster Finder lists local providers in Colorado with city coverage, container sizes, and direct contact information.',
+    'Browse roll-off dumpster rental companies by state and service area. Rolloff Dumpster Finder lists local providers in Colorado with city coverage, container sizes, and direct contact information.',
   alternates: {
     canonical: 'https://www.rolloffdumpsterfinder.com/providers',
   },
   openGraph: {
     title: 'Dumpster Rental Provider Directory | Rolloff Dumpster Finder',
     description:
-      'Browse verified roll-off dumpster rental companies by state and service area. Rolloff Dumpster Finder lists local providers in Colorado with city coverage, container sizes, and direct contact information.',
+      'Browse roll-off dumpster rental companies by state and service area. Rolloff Dumpster Finder lists local providers in Colorado with city coverage, container sizes, and direct contact information.',
     url: 'https://www.rolloffdumpsterfinder.com/providers',
     siteName: 'Rolloff Dumpster Finder',
     type: 'website',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Dumpster Rental Provider Directory | Rolloff Dumpster Finder',
     description:
-      'Browse verified roll-off dumpster rental companies by state and service area.',
+      'Browse roll-off dumpster rental companies by state and service area.',
     images: [
       'https://www.rolloffdumpsterfinder.com/home-page-images/commercial-construction-roll-off-dumpster-rental.png',
     ],
@@ -135,7 +135,7 @@ export default function ProvidersPage() {
             Dumpster Rental Companies by State
           </h1>
           <p className="text-[17px] text-white/[.58] max-w-[600px] leading-[1.65]">
-            Rolloff Dumpster Finder lists verified roll-off dumpster rental companies by state and
+            Rolloff Dumpster Finder lists roll-off dumpster rental companies by state and
             service area. This directory is for companies — if you are looking to rent a dumpster,
             see the{' '}
             <Link href="/locations" className="text-orange/80 hover:text-orange transition-colors underline underline-offset-2">
@@ -154,7 +154,7 @@ export default function ProvidersPage() {
             Browse Providers by State
           </h2>
           <p className="text-[15px] text-[#6B7280] leading-[1.6]">
-            Select a state to browse verified roll-off dumpster rental companies by city and service
+            Select a state to browse roll-off dumpster rental companies by city and service
             area.
           </p>
         </div>

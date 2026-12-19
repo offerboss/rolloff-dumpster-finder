@@ -557,7 +557,7 @@ export default function FortyYardDumpsterRentalPage() {
         <div className="mt-16 rounded-xl bg-charcoal text-white p-8 text-center">
           <h2 className="text-2xl font-bold mb-3">Ready to Find the Best Price?</h2>
           <p className="text-gray-300 mb-6 max-w-md mx-auto">
-            Compare quotes from vetted local companies. No hidden fees, no oversized containers.
+            Compare quotes from local roll-off companies. No hidden fees, no oversized containers.
           </p>
           <a
             href="#get-quote"
