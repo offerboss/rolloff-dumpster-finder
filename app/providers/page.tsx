@@ -81,36 +81,42 @@ const activeStates = [
     state: 'Arizona',
     href: '/providers/arizona',
     count: arizonaProviders.length,
+    featured: arizonaProviders.filter((p) => p.featured).length,
     desc: 'Roll-off dumpster rental companies serving Phoenix metro, Tucson, and markets across Arizona.',
   },
   {
     state: 'Colorado',
     href: '/providers/colorado',
     count: coloradoProviders.length,
+    featured: coloradoProviders.filter((p) => p.featured).length,
     desc: 'Roll-off dumpster rental companies serving the Front Range, Western Slope, and mountain communities.',
   },
   {
     state: 'Oklahoma',
     href: '/providers/oklahoma',
     count: oklahomaProviders.length,
+    featured: oklahomaProviders.filter((p) => p.featured).length,
     desc: 'Roll-off dumpster rental companies serving Oklahoma City, Tulsa, Norman, Edmond, Lawton, and communities statewide.',
   },
   {
     state: 'Texas',
     href: '/providers/texas',
     count: texasProviders.length,
+    featured: texasProviders.filter((p) => p.featured).length,
     desc: 'Roll-off dumpster rental companies serving Dallas–Fort Worth, Houston, Austin, San Antonio, and surrounding Texas markets.',
   },
   {
     state: 'Utah',
     href: '/providers/utah',
     count: utahProviders.length,
+    featured: utahProviders.filter((p) => p.featured).length,
     desc: 'Roll-off dumpster rental companies serving Salt Lake City, the Wasatch Front, Utah Valley, and surrounding communities.',
   },
   {
     state: 'Wyoming',
     href: '/providers/wyoming',
     count: wyomingProviders.length,
+    featured: wyomingProviders.filter((p) => p.featured).length,
     desc: 'Roll-off dumpster rental companies serving Cheyenne, Casper, Sheridan, Rock Springs, Laramie, and communities statewide.',
   },
 ]
@@ -176,7 +182,13 @@ export default function ProvidersPage() {
                 {card.state}
               </h3>
               <p className="text-[13px] font-bold text-orange mb-3">
-                {card.count.toLocaleString('en-US')} {card.count === 1 ? 'provider' : 'providers'} listed
+                {card.count.toLocaleString('en-US')} {card.count === 1 ? 'provider' : 'providers'} total
+                {card.featured > 0 && (
+                  <span className="block mt-1 text-[12px] font-semibold text-[#CBD5E1]">
+                    {(card.count - card.featured).toLocaleString('en-US')} standard listings plus{' '}
+                    {card.featured} featured {card.featured === 1 ? 'partner' : 'partners'}
+                  </span>
+                )}
               </p>
               <p className="text-[13px] text-white/[.48] leading-[1.65] flex-1 mb-7">
                 {card.desc}
