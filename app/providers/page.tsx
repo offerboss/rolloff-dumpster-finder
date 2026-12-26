@@ -1,17 +1,25 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import {
+  arizonaProviders,
+  coloradoProviders,
+  oklahomaProviders,
+  texasProviders,
+  utahProviders,
+  wyomingProviders,
+} from '@/content/providers'
 
 export const metadata: Metadata = {
-  title: 'Dumpster Rental Provider Directory',
+  title: 'Browse Roll-Off Dumpster Rental Providers by State',
   description:
-    'Browse roll-off dumpster rental companies by state and service area. Rolloff Dumpster Finder lists local providers in Colorado with city coverage, container sizes, and direct contact information.',
+    'Find roll-off dumpster rental companies in Arizona, Colorado, Oklahoma, Texas, Utah, and Wyoming. Choose a state to compare service areas and contact local providers.',
   alternates: {
     canonical: 'https://www.rolloffdumpsterfinder.com/providers',
   },
   openGraph: {
-    title: 'Dumpster Rental Provider Directory | Rolloff Dumpster Finder',
+    title: 'Browse Roll-Off Dumpster Rental Providers by State | Rolloff Dumpster Finder',
     description:
-      'Browse roll-off dumpster rental companies by state and service area. Rolloff Dumpster Finder lists local providers in Colorado with city coverage, container sizes, and direct contact information.',
+      'Find roll-off dumpster rental companies in Arizona, Colorado, Oklahoma, Texas, Utah, and Wyoming. Choose a state to compare service areas and contact local providers.',
     url: 'https://www.rolloffdumpsterfinder.com/providers',
     siteName: 'Rolloff Dumpster Finder',
     type: 'website',
@@ -26,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dumpster Rental Provider Directory | Rolloff Dumpster Finder',
+    title: 'Browse Roll-Off Dumpster Rental Providers by State | Rolloff Dumpster Finder',
     description:
-      'Browse roll-off dumpster rental companies by state and service area.',
+      'Find roll-off dumpster rental companies by state. Choose a state to compare service areas and contact local providers.',
     images: [
       'https://www.rolloffdumpsterfinder.com/home-page-images/commercial-construction-roll-off-dumpster-rental.png',
     ],
@@ -67,42 +75,49 @@ const steps = [
   },
 ]
 
+// Supported states, with provider counts taken from the same data the state directories render.
 const activeStates = [
-  {
-    state: 'Colorado',
-    href: '/providers/colorado',
-    desc: 'Roll-off dumpster rental companies serving the Front Range, Western Slope, and mountain communities. Now accepting provider listings.',
-    status: 'Accepting Listings',
-  },
   {
     state: 'Arizona',
     href: '/providers/arizona',
-    desc: 'Roll-off dumpster rental companies serving Phoenix metro, Tucson, and markets across Arizona. Now accepting provider listings.',
-    status: 'Accepting Listings',
+    count: arizonaProviders.length,
+    featured: arizonaProviders.filter((p) => p.featured).length,
+    desc: 'Roll-off dumpster rental companies serving Phoenix metro, Tucson, and markets across Arizona.',
   },
   {
-    state: 'Utah',
-    href: '/providers/utah',
-    desc: 'Roll-off dumpster rental companies serving Salt Lake City, the Wasatch Front, Utah Valley, and surrounding communities. Now accepting provider listings.',
-    status: 'Accepting Listings',
-  },
-  {
-    state: 'Texas',
-    href: '/providers/texas',
-    desc: 'Roll-off dumpster rental companies serving Dallas–Fort Worth, Houston, Austin, San Antonio, and surrounding Texas markets. Now accepting provider listings.',
-    status: 'Accepting Listings',
+    state: 'Colorado',
+    href: '/providers/colorado',
+    count: coloradoProviders.length,
+    featured: coloradoProviders.filter((p) => p.featured).length,
+    desc: 'Roll-off dumpster rental companies serving the Front Range, Western Slope, and mountain communities.',
   },
   {
     state: 'Oklahoma',
     href: '/providers/oklahoma',
-    desc: 'Roll-off dumpster rental companies serving Oklahoma City, Tulsa, Norman, Edmond, Lawton, and communities statewide. Now accepting provider listings.',
-    status: 'Accepting Listings',
+    count: oklahomaProviders.length,
+    featured: oklahomaProviders.filter((p) => p.featured).length,
+    desc: 'Roll-off dumpster rental companies serving Oklahoma City, Tulsa, Norman, Edmond, Lawton, and communities statewide.',
+  },
+  {
+    state: 'Texas',
+    href: '/providers/texas',
+    count: texasProviders.length,
+    featured: texasProviders.filter((p) => p.featured).length,
+    desc: 'Roll-off dumpster rental companies serving Dallas–Fort Worth, Houston, Austin, San Antonio, and surrounding Texas markets.',
+  },
+  {
+    state: 'Utah',
+    href: '/providers/utah',
+    count: utahProviders.length,
+    featured: utahProviders.filter((p) => p.featured).length,
+    desc: 'Roll-off dumpster rental companies serving Salt Lake City, the Wasatch Front, Utah Valley, and surrounding communities.',
   },
   {
     state: 'Wyoming',
     href: '/providers/wyoming',
-    desc: 'Roll-off dumpster rental companies serving Cheyenne, Casper, Sheridan, Rock Springs, Laramie, and communities statewide. Now accepting provider listings.',
-    status: 'Accepting Listings',
+    count: wyomingProviders.length,
+    featured: wyomingProviders.filter((p) => p.featured).length,
+    desc: 'Roll-off dumpster rental companies serving Cheyenne, Casper, Sheridan, Rock Springs, Laramie, and communities statewide.',
   },
 ]
 
@@ -132,53 +147,57 @@ export default function ProvidersPage() {
             Provider Directory
           </p>
           <h1 className="text-[clamp(30px,5vw,52px)] font-extrabold text-white leading-[1.08] tracking-tight mb-5">
-            Dumpster Rental Companies by State
+            Browse Roll-Off Dumpster Rental Providers
           </h1>
           <p className="text-[17px] text-white/[.58] max-w-[600px] leading-[1.65]">
-            Rolloff Dumpster Finder lists roll-off dumpster rental companies by state and
-            service area. This directory is for companies — if you are looking to rent a dumpster,
-            see the{' '}
-            <Link href="/locations" className="text-orange/80 hover:text-orange transition-colors underline underline-offset-2">
-              location guides
-            </Link>
-            .
+            Find roll-off dumpster rental companies by state. Choose your location to explore local
+            providers, compare service areas, and contact rental companies.
           </p>
         </div>
       </section>
 
-      {/* Active states */}
-      <section className="bg-[#F5F4F0] py-16 px-8">
+      {/* Choose your state */}
+      <section id="choose-state" aria-labelledby="choose-state-heading" className="bg-[#F5F4F0] py-16 px-8">
         <div className="max-w-[1200px] mx-auto mb-10">
           <div className="w-10 h-[3px] bg-orange rounded-sm mb-[14px]" />
-          <h2 className="text-[clamp(22px,3vw,30px)] font-extrabold text-charcoal tracking-tight mb-2">
-            Browse Providers by State
+          <h2
+            id="choose-state-heading"
+            className="text-[clamp(22px,3vw,30px)] font-extrabold text-charcoal tracking-tight mb-2"
+          >
+            Choose Your State
           </h2>
           <p className="text-[15px] text-[#6B7280] leading-[1.6]">
-            Select a state to browse roll-off dumpster rental companies by city and service
-            area.
+            Each state directory groups companies by region, with service areas, phone numbers, and
+            websites.
           </p>
         </div>
 
-        <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+        <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
           {activeStates.map((card) => (
             <article
               key={card.state}
               className="bg-charcoal border border-white/[.06] rounded-sm p-8 flex flex-col transition-all duration-200 hover:bg-[#1A2530] hover:shadow-[0_10px_36px_rgba(0,0,0,.3)]"
             >
-              <p className="text-[9px] font-bold uppercase tracking-[.12em] text-orange mb-[10px]">
-                ● {card.status}
-              </p>
-              <h2 className="text-[32px] font-extrabold text-white tracking-tight leading-[1.1] mb-3">
+              <h3 className="text-[32px] font-extrabold text-white tracking-tight leading-[1.1] mb-2">
                 {card.state}
-              </h2>
+              </h3>
+              <p className="text-[13px] font-bold text-orange mb-3">
+                {card.count.toLocaleString('en-US')} {card.count === 1 ? 'provider' : 'providers'} total
+                {card.featured > 0 && (
+                  <span className="block mt-1 text-[12px] font-semibold text-[#CBD5E1]">
+                    {(card.count - card.featured).toLocaleString('en-US')} standard listings plus{' '}
+                    {card.featured} featured {card.featured === 1 ? 'partner' : 'partners'}
+                  </span>
+                )}
+              </p>
               <p className="text-[13px] text-white/[.48] leading-[1.65] flex-1 mb-7">
                 {card.desc}
               </p>
               <Link
-                href={card.href}
-                className="inline-block bg-orange text-black font-bold text-[12px] px-[18px] py-[9px] rounded-full hover:opacity-90 transition-opacity self-start"
+                href={`${card.href}#providers`}
+                className="inline-block bg-orange text-black font-bold text-[13px] px-[20px] py-[10px] rounded-full hover:opacity-90 transition-opacity self-start"
               >
-                Browse {card.state} Providers
+                Browse Providers<span className="sr-only"> in {card.state}</span>
               </Link>
             </article>
           ))}
