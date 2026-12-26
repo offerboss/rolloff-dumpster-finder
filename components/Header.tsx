@@ -65,7 +65,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-white border-b border-[#E8E6E1]">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-10 min-h-[90px] sm:min-h-[170px] flex items-center justify-between gap-8">
 
-        <Link href="/" aria-label="Rolloff Dumpster Finder home">
+        <Link href="/" aria-label="Rolloff Dumpster Finder home" className="shrink-0">
           <Image
             src="https://assets.cdn.filesafe.space/v57xFnmYy49mB7csJulf/media/69f7f3d66b07ab33035b936b.png"
             alt="Rolloff Dumpster Finder"
@@ -78,7 +78,7 @@ export default function Header() {
 
         <nav
           aria-label="Main navigation"
-          className="hidden sm:flex flex-wrap justify-end items-center gap-x-5 gap-y-2 text-[16px] lg:gap-x-6 lg:text-[17px] xl:flex-nowrap xl:gap-9 xl:text-[20px]"
+          className="hidden sm:flex flex-wrap justify-end items-center gap-x-5 gap-y-2 text-[16px] lg:gap-x-6 lg:text-[17px] xl:flex-nowrap xl:gap-6 xl:text-[18px]"
         >
           <NavLink href="/">Home</NavLink>
           <NavLink href="/resources">Resources</NavLink>
