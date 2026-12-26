@@ -187,7 +187,10 @@ export default function WyomingProvidersPage() {
       </section>
 
       {/* Featured partner opportunities */}
-      <section className="bg-[#F5F4F0] py-16 px-8">
+      <section
+        id={featured.length > 0 ? 'providers' : undefined}
+        className="bg-[#F5F4F0] py-16 px-8 scroll-mt-[110px] sm:scroll-mt-[190px]"
+      >
         <div className="max-w-[1200px] mx-auto mb-10">
           <div className="w-10 h-[3px] bg-orange rounded-sm mb-[14px]" />
           <h2 className="text-[clamp(22px,3vw,30px)] font-extrabold text-charcoal tracking-tight mb-2">
@@ -281,7 +284,10 @@ export default function WyomingProvidersPage() {
       </section>
 
       {/* Standard listings by region — accordion */}
-      <section className="bg-white border-y border-[#E8E4DE] py-16 px-8">
+      <section
+        id={featured.length > 0 ? undefined : 'providers'}
+        className="bg-white border-y border-[#E8E4DE] py-16 px-8 scroll-mt-[110px] sm:scroll-mt-[190px]"
+      >
         <div className="max-w-[1200px] mx-auto">
           <div className="w-10 h-[3px] bg-orange rounded-sm mb-[14px]" />
           <h2 className="text-[clamp(22px,3vw,30px)] font-extrabold text-charcoal tracking-tight mb-2">

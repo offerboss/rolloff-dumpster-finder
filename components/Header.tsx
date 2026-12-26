@@ -30,7 +30,11 @@ function NavLink({
   }
 
   return (
-    <Link href={href} className={`${base} ${isActive ? active : inactive}`}>
+    <Link
+      href={href}
+      aria-current={isActive ? 'page' : undefined}
+      className={`${base} ${isActive ? active : inactive}`}
+    >
       {children}
     </Link>
   )
@@ -72,22 +76,27 @@ export default function Header() {
           />
         </Link>
 
-        <nav aria-label="Main navigation" className="hidden sm:flex items-center gap-9 text-[20px]">
+        <nav
+          aria-label="Main navigation"
+          className="hidden sm:flex flex-wrap justify-end items-center gap-x-5 gap-y-2 text-[16px] lg:gap-x-6 lg:text-[17px] xl:flex-nowrap xl:gap-9 xl:text-[20px]"
+        >
           <NavLink href="/">Home</NavLink>
           <NavLink href="/resources">Resources</NavLink>
           <NavLink href="/locations">Locations</NavLink>
+          <NavLink href="/providers">Providers</NavLink>
           <NavLink href="/#contact">Contact</NavLink>
           <NavLink href="/for-rental-companies">For Rental Companies</NavLink>
         </nav>
 
-        <BookNow className="hidden sm:inline-block bg-orange text-black font-bold text-[18px] px-[30px] py-[14px] rounded-full shrink-0 hover:opacity-90 transition-opacity" />
+        <BookNow className="hidden sm:inline-block whitespace-nowrap bg-orange text-black font-bold text-[15px] px-5 py-3 xl:text-[18px] xl:px-[30px] xl:py-[14px] rounded-full shrink-0 hover:opacity-90 transition-opacity" />
         <BookNow className="sm:hidden bg-orange text-black font-bold px-5 py-2 rounded-full text-sm hover:opacity-90 transition-opacity" />
 
       </div>
       {/* Mobile-only secondary nav */}
-      <div className="sm:hidden border-t border-[#E8E6E1] px-5 py-2 flex items-center">
+      <nav aria-label="Mobile navigation" className="sm:hidden border-t border-[#E8E6E1] px-5 py-2 flex items-center gap-6">
+        <NavLink href="/providers">Providers</NavLink>
         <NavLink href="/for-rental-companies">For Rental Companies</NavLink>
-      </div>
+      </nav>
     </header>
   )
 }
