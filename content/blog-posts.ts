@@ -10772,7 +10772,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="wrong-size">When a 20-yard is the wrong size</h2>
 
-<p><strong>Go smaller</strong> for a single bathroom, a garage, or a fence line. A 10-yard often does it. Sometimes no bin does: Houston heavy trash takes up to 8 cubic yards every other month for homes on City curbside service. La Porte heavy trash takes up to 10 cubic yards of building debris, minus tile, brick, and concrete.</p>
+<p><strong>Go smaller</strong> for a single bathroom, a garage, or a fence line. A 10-yard often does it. Sometimes no bin does: <a href="/locations/houston-tx-dumpster-rental">Houston heavy trash</a> takes up to 8 cubic yards every other month for homes on City curbside service. La Porte heavy trash takes up to 10 cubic yards of building debris, minus tile, brick, and concrete.</p>
 
 <p><strong>Go bigger</strong> for a two-story flood gut-out, a whole-house remodel, or new construction. A 30-yard or a second pull makes more sense. Compare the second-pull price against a 30-yard before you book.</p>
 
@@ -10929,7 +10929,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>A tenant moves out and leaves a couch, a mattress, and 40 bags of something. Landlords on the east side face this often. A 10-yard handles most apartment or small-house turnovers. A 20 makes sense when the turnover includes new flooring or cabinets.</p>
 
-<p>Check timing. Houston heavy trash runs every other month. Pasadena bulk pickup runs every two weeks in Frontier areas. If the next tenant moves in Friday, a bin you control beats a pickup date you do not.</p>
+<p>Check timing. <a href="/locations/houston-tx-dumpster-rental">Houston heavy trash</a> runs every other month. Pasadena bulk pickup runs every two weeks in Frontier areas. If the next tenant moves in Friday, a bin you control beats a pickup date you do not.</p>
 
 <h2 id="skip-it">When the city hauls it for you</h2>
 

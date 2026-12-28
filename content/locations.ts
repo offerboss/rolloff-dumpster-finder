@@ -4045,7 +4045,7 @@ export const cityLocations: CityLocation[] = [
     introParagraphs: [
       "Houston's Inner Loop neighborhoods have some of the most active renovation markets in Texas. The Heights has Victorian and Craftsman homes from the 1890s through the 1920s — many have been bought, gutted, and rebuilt in the past decade. Montrose, Midtown, and Timbergrove have mid-century bungalows hitting renovation age. Meyerland, Bellaire, and Spring Branch have 1950s and 1960s ranch houses turning over steadily as original owners downsize. And because Houston has no zoning law, teardowns and infill new builds happen constantly throughout established neighborhoods — no variance required.",
       'Hurricane Harvey dropped over 50 inches of rain on parts of Houston in 2017 — the highest rainfall total ever recorded from a U.S. tropical cyclone. Tens of thousands of homes were gutted and rebuilt. But Harvey was not a once-in-a-generation event here. Tropical Storm Allison in 2001, Imelda in 2019, and repeated Tax Day and Memorial Day flood events have inundated homes in Meyerland, Kashmere Gardens, and low-lying areas across the city. Post-flood gut-outs are a recurring demand driver in Houston that does not exist at the same scale anywhere else in Texas.',
-      'Rolloff Dumpster Finder connects Houston customers with roll-off containers sized for the job. Houston site access varies a lot between dense Inner Loop neighborhoods and suburban master-planned communities. Get a quote based on what you are hauling and where the container needs to land.',
+      'Houston-area roll-off companies do not all rent the same sizes. Some carry several sizes, and some rent one size. Compare quotes on the same container, the same number of rental days, and the same included tons, and get the price of each extra ton in writing. Site access matters too: a narrow Inner Loop street and a suburban cul-de-sac need different drop plans.',
       "Check City heavy trash before you rent. Houston collects heavy trash every other month, in even-numbered months, for homes on City curbside service. The limit is 8 cubic yards per set-out, which is most of a 10-yard bin. It takes furniture, carpet, mattresses, and up to 4 cubic yards of resident-generated building material. If your job is a couch, a mattress, and some carpet, wait for your month and keep the rental money.",
       'Heavy trash stops where most rentals start. The City does not take shingles, brick, plaster, concrete, dirt, or anything a contractor tore out. A crew-led flood gut-out, a roof, or a slab job still needs a roll-off. So does anything that cannot sit at the curb until your week comes around, which in Houston can be a long wait.',
     ],
@@ -4093,13 +4093,13 @@ export const cityLocations: CityLocation[] = [
         number: '03',
         name: 'Roofing Tear-Offs',
         description:
-          "Houston does not sit in Hail Alley the way Dallas does, but Gulf Coast storm seasons generate roof damage every year. A 20-yard handles most residential tear-offs. The city's flat topography means most homes have low-pitch roofs that still produce significant shingle volume on a strip job.",
+          "Houston does not sit in Hail Alley the way Dallas does, but Gulf Coast storm seasons generate roof damage every year. A 20-yard handles most residential tear-offs by volume. Shingles are heavy, so ask how many tons are included before the crew starts.",
       },
       {
         number: '04',
         name: 'Construction Debris',
         description:
-          'Framing lumber, drywall, concrete, and mixed C&D waste from constant new construction and infill development. Houston adds more new housing units per year than almost any other metro in the country — driven by population growth and a land-use environment that puts no restrictions on where or what you build.',
+          'Framing lumber, drywall, concrete, and mixed C&D waste from new construction and infill development. Houston has no zoning code, so new builds go up inside established neighborhoods as well as on the suburban edge. Tell the provider if the load includes concrete, because dense material hits the weight limit first.',
       },
       {
         number: '05',
@@ -4199,7 +4199,7 @@ export const cityLocations: CityLocation[] = [
       {
         question: 'Can I get a dumpster for roofing debris in Houston?',
         answer:
-          "Yes. A 20-yard handles most residential roofing tear-offs in Houston. Asphalt shingles weigh more than they look — confirm the weight allowance with your provider before loading. Houston's low-pitch roofs still generate significant shingle volume on a full strip job.",
+          "Yes. A 20-yard handles most residential roofing tear-offs in Houston. Asphalt shingles weigh more than they look — confirm the weight allowance with your provider before loading.",
       },
       {
         question: 'What about concrete, dirt, or heavy debris in Houston?',
@@ -4217,9 +4217,14 @@ export const cityLocations: CityLocation[] = [
           'Roll-off companies in our Texas directory cover communities across Greater Houston, but each company sets its own service area. Confirm your delivery address when you request a quote. The Texas provider directory lists Houston-area companies by region.',
       },
       {
+        question: 'Do Houston suburbs follow the same dumpster rules as the City of Houston?',
+        answer:
+          'No. City of Houston rules stop at the city limits. Pasadena routes construction roll-offs to its contracted hauler, and Mont Belvieu rents City roll-offs for construction debris and requires a City permit for private haulers. Unincorporated areas such as Crosby, Huffman, Channelview, and Highlands have no city permit, though floodplain construction may need a Harris County permit. Check the city guide for the town where the container will sit.',
+      },
+      {
         question: 'How long can I keep a dumpster rental in Houston?',
         answer:
-          'Standard rental periods run 7–10 days. Post-flood gut-outs often take longer than planned — ask about extended rental pricing when you book rather than extending mid-rental.',
+          'It depends on the company. Ask how many days the quote includes and what each extra day costs. Post-flood gut-outs often take longer than planned, so price a longer rental when you book rather than extending mid-rental.',
       },
       {
         question: 'Are there items I cannot put in a Houston dumpster?',
@@ -4230,6 +4235,7 @@ export const cityLocations: CityLocation[] = [
     latitude: 29.7604,
     longitude: -95.3698,
     localGuides: [
+      { label: 'Houston Core & North roll-off company directory', href: '/locations/texas/houston-core-north' },
       { label: 'Home renovation and cleanout dumpsters in East Houston', href: '/resources/residential-dumpster-rental-east-houston' },
       { label: 'East Houston dumpster rental costs', href: '/resources/east-houston-dumpster-rental-cost' },
       { label: 'Houston-area roll-off companies', href: '/providers/texas' },
