@@ -9,6 +9,7 @@ import RDFLeadSurvey from '@/components/RDFLeadSurvey'
 import CitySection from '@/components/CitySection'
 import { CONTENT_CONTAINER } from '@/lib/layout'
 import { quoteHref } from '@/lib/quote-link'
+import { isTexasRegionPublished, texasRegionForCity, texasRegionHref } from '@/content/texas-regions'
 
 const providerDirectoryByState: Record<string, string> = {
   CO: '/providers/colorado',
@@ -473,8 +474,20 @@ export default async function CityPage({ params }: Props) {
               CO: { label: 'Colorado', href: '/locations/colorado' },
             }
             const s = stateMap[city.stateAbbr] ?? stateMap['CO']
+            // Texas cities link to their regional hub only when that region is published.
+            const txRegion = city.stateAbbr === 'TX' ? texasRegionForCity(city.slug) : undefined
+            const region = txRegion && isTexasRegionPublished(txRegion.id) ? txRegion : undefined
             return (
               <>
+                {region && (
+                  <>
+                    {city.cityName} is part of the{' '}
+                    <Link href={texasRegionHref(region)} className={linkClasses}>
+                      {region.name} dumpster rental directory
+                    </Link>
+                    , which lists local roll-off companies by region.{' '}
+                  </>
+                )}
                 Looking for other {s.label} cities?{' '}
                 <Link href={s.href} className={linkClasses}>
                   Browse all {s.label} dumpster rental locations

@@ -48,14 +48,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description =
     published && copy
       ? `${count} roll-off dumpster ${count === 1 ? 'company' : 'companies'} listed in ${copy.summary}. Compare phones, websites and city guides, or get a quote.`
-      : `Roll-off dumpster rental listings for the ${region.name} region of Texas. No companies are listed here yet.`
+      : count > 0
+        ? `Roll-off dumpster rental listings for the ${region.name} region of Texas. Listings here are still being verified.`
+        : `Roll-off dumpster rental listings for the ${region.name} region of Texas. No companies are listed here yet.`
 
   return {
     title,
     description,
     alternates: { canonical: url },
-    // Regions with no live listings build as holding pages: kept out of search until
-    // approved providers are added (they also stay out of the sitemap and hub links).
+    // Unpublished regions (no live listings, or held) build as holding pages: kept out of
+    // search until ready (they also stay out of the sitemap and hub links).
     ...(published ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `${title} | Rolloff Dumpster Finder`,
@@ -164,8 +166,9 @@ export default async function TexasRegionPage({ params }: Props) {
             </>
           ) : (
             <p className="text-[17px] text-white/[.58] max-w-[640px] leading-[1.65]">
-              No roll-off dumpster rental companies are listed in this region yet. We are still
-              researching providers here.
+              {providers.length > 0
+                ? 'This region page is not ready yet. The companies we have found here are still being verified.'
+                : 'No roll-off dumpster rental companies are listed in this region yet. We are still researching providers here.'}
             </p>
           )}
         </div>
@@ -175,14 +178,14 @@ export default async function TexasRegionPage({ params }: Props) {
       <section className="bg-white border-b border-[#E8E4DE] py-14 px-8">
         <div className="max-w-[1200px] mx-auto flex flex-col lg:flex-row gap-12">
           <div className="max-w-[640px] space-y-4">
-            {(copy?.intro ?? []).map((para) => (
+            {(published ? (copy?.intro ?? []) : []).map((para) => (
               <p key={para.slice(0, 40)} className="text-[15px] text-[#566070] leading-[1.75]">
                 {para}
               </p>
             ))}
             {!published && (
               <p className="text-[15px] text-[#566070] leading-[1.75]">
-                Until companies are added, the statewide{' '}
+                Until this region page is ready, the statewide{' '}
                 <Link href="/providers/texas" className="text-orange font-semibold underline underline-offset-2 hover:no-underline">
                   Texas provider directory
                 </Link>{' '}

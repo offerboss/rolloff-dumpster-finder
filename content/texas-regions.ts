@@ -692,10 +692,21 @@ export function texasUnassignedProviders(): Provider[] {
 }
 
 /**
+ * Regions held back even though listings are assigned. TX07: its two listings are on HOLD
+ * with no confirmed city, so the page stays unpublished (owner decision 2026-12-27).
+ */
+const HELD_REGIONS: ReadonlySet<TexasRegionId> = new Set<TexasRegionId>(['TX07'])
+
+/**
  * A regional page is publication-ready (indexable, in the sitemap, linked from the hubs)
- * only when at least one live listing is assigned to it. Regions with no listings still
- * build, but as noindex pages that make no coverage claims.
+ * only when at least one live listing is assigned to it and it is not held. Other regions
+ * still build, but as noindex pages that show no listings and make no coverage claims.
  */
 export function isTexasRegionPublished(id: TexasRegionId): boolean {
-  return texasProvidersInRegion(id).length > 0
+  return !HELD_REGIONS.has(id) && texasProvidersInRegion(id).length > 0
+}
+
+/** The region whose framework city list includes this existing city guide, if any. */
+export function texasRegionForCity(citySlug: string): TexasRegion | undefined {
+  return TEXAS_REGIONS.find((r) => r.citySlugs.includes(citySlug))
 }
