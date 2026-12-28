@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { TEXAS_REGIONS, isTexasRegionPublished, texasRegionHref } from '@/content/texas-regions'
 
 export const dynamic = 'force-static'
 
@@ -220,6 +221,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
     },
+    // Texas regional pages: only regions with live listings (empty regions are noindex).
+    ...TEXAS_REGIONS.filter((r) => isTexasRegionPublished(r.id)).map((r) => ({
+      url: `https://www.rolloffdumpsterfinder.com${texasRegionHref(r)}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
     {
       url: 'https://www.rolloffdumpsterfinder.com/locations/dallas-tx-dumpster-rental',
       lastModified: new Date(),

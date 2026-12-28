@@ -1,6 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { quoteHref } from '@/lib/quote-link'
+import {
+  TEXAS_REGIONS,
+  isTexasRegionPublished,
+  texasProvidersInRegion,
+  texasRegionHref,
+} from '@/content/texas-regions'
 
 export const metadata: Metadata = {
   title: 'Texas Dumpster Rental Locations',
@@ -480,6 +486,48 @@ export default function TexasLocationsPage() {
           <p className="text-[15px] text-[#566070] leading-[1.75]">
             Rolloff Dumpster Finder is building out Texas city guides for Dallas, Houston, Austin, San Antonio, Fort Worth, and Plano. Pricing, provider coverage, and delivery lead times vary significantly across Texas markets. Give us a call to get matched with the right provider for your city and project.
           </p>
+        </div>
+      </section>
+
+      {/* Texas regions */}
+      <section id="regions" className="bg-white border-y border-[#E8E4DE] py-16 px-8">
+        <div className="max-w-[1200px] mx-auto">
+          <div className="w-10 h-[3px] bg-orange rounded-sm mb-[14px]" />
+          <h2 className="text-[clamp(22px,3vw,30px)] font-extrabold text-charcoal tracking-tight mb-2">
+            Texas Dumpster Rental by Region
+          </h2>
+          <p className="text-[15px] text-[#6B7280] leading-[1.6] mb-8 max-w-[720px]">
+            The directory splits Texas into 15 regions by county. Each region page lists the
+            companies we have found there and links to its city guides. Regions marked in progress
+            have no listings yet.
+          </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3">
+            {TEXAS_REGIONS.map((region) => {
+              const count = texasProvidersInRegion(region.id).length
+              return (
+                <li key={region.id} className="flex items-baseline justify-between gap-3 border-b border-[#EEEAE4] pb-3">
+                  {isTexasRegionPublished(region.id) ? (
+                    <>
+                      <Link
+                        href={texasRegionHref(region)}
+                        className="text-[14px] font-semibold text-orange hover:underline underline-offset-2"
+                      >
+                        {region.name}
+                      </Link>
+                      <span className="text-[12px] text-[#9CA3AF] shrink-0">
+                        {count} {count === 1 ? 'company' : 'companies'}
+                      </span>
+                    </>
+                  ) : (
+                    <>
+                      <span className="text-[14px] text-[#9CA3AF]">{region.name}</span>
+                      <span className="text-[12px] text-[#9CA3AF] shrink-0">In progress</span>
+                    </>
+                  )}
+                </li>
+              )
+            })}
+          </ul>
         </div>
       </section>
 
