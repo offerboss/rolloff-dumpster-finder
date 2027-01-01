@@ -26,21 +26,24 @@ export const metadata: Metadata = {
   },
 }
 
+const ORG_ID = 'https://www.rolloffdumpsterfinder.com/#organization'
+
 const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'Rolloff Dumpster Finder',
   url: 'https://www.rolloffdumpsterfinder.com',
+  publisher: { '@id': ORG_ID },
 }
 
+// The site is a multistate directory, not a local business: no storefront, service area
+// or public phone line of its own, so only identity fields are declared here.
 const orgSchema = {
   '@context': 'https://schema.org',
-  '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'],
+  '@type': 'Organization',
+  '@id': ORG_ID,
   name: 'Rolloff Dumpster Finder',
   url: 'https://www.rolloffdumpsterfinder.com',
-  telephone: '+19705686136',
-  email: 'adam@meetadamchandler.com',
-  areaServed: { '@type': 'State', name: 'Colorado' },
   logo: 'https://assets.cdn.filesafe.space/v57xFnmYy49mB7csJulf/media/69f7f3d66b07ab33035b936b.png',
 }
 
