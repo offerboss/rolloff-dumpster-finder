@@ -6,23 +6,23 @@ import { quoteHref } from '@/lib/quote-link'
 const QUOTE_URL = quoteHref('/')
 
 export const metadata: Metadata = {
-  title: 'Rolloff Dumpster Finder | Roll-Off Dumpster Rental in Colorado',
+  title: 'Roll-Off Dumpster Rentals by Location | Roll-Off Dumpster Finder',
   description:
-    'Find and book roll-off dumpster rentals in Colorado for home cleanouts, roofing, construction, and demolition. Right-sized containers, no hidden fees.',
+    'Find roll-off dumpster rental companies across Colorado, Texas, Arizona, Utah, Oklahoma and Wyoming. Explore local providers, dumpster sizes and rental guides.',
   alternates: { canonical: 'https://www.rolloffdumpsterfinder.com' },
   openGraph: {
-    title: 'Rolloff Dumpster Finder | Roll-Off Dumpster Rental in Colorado',
+    title: 'Roll-Off Dumpster Rentals by Location | Roll-Off Dumpster Finder',
     description:
-      'Find and book roll-off dumpster rentals in Colorado for home cleanouts, roofing, construction, and demolition. Right-sized containers, no hidden fees.',
+      'Find roll-off dumpster rental companies across Colorado, Texas, Arizona, Utah, Oklahoma and Wyoming. Explore local providers, dumpster sizes and rental guides.',
     url: 'https://www.rolloffdumpsterfinder.com',
     siteName: 'Rolloff Dumpster Finder',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Rolloff Dumpster Finder | Roll-Off Dumpster Rental in Colorado',
+    title: 'Roll-Off Dumpster Rentals by Location | Roll-Off Dumpster Finder',
     description:
-      'Find and book roll-off dumpster rentals in Colorado for home cleanouts, roofing, construction, and demolition. Right-sized containers, no hidden fees.',
+      'Find roll-off dumpster rental companies across Colorado, Texas, Arizona, Utah, Oklahoma and Wyoming. Explore local providers, dumpster sizes and rental guides.',
   },
 }
 
